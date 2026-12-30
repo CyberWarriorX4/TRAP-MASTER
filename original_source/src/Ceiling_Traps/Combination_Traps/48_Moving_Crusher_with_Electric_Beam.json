@@ -1,0 +1,201 @@
+{
+ "id": 48,
+ "name": "Moving Crusher with Electric Beam",
+ "image": "Combination_Traps/48_Moving_Crusher_with_Electric_Beam.png",
+ "sheet": "Animation_Frames/48_Moving_Crusher_with_Electric_Beam/48_Moving_Crusher_with_Electric_Beam_sheet.png",
+ "previewFrame": 5,
+ "frameSize": [
+  128,
+  128
+ ],
+ "pivot": [
+  64,
+  0
+ ],
+ "frames": [
+  {
+   "index": 0,
+   "phase": "idle",
+   "ms": 80,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "rect",
+     "x": 32,
+     "y": 28,
+     "w": 64,
+     "h": 32
+    },
+    {
+     "kind": "damage",
+     "shape": "rect",
+     "x": 9,
+     "y": 105,
+     "w": 110,
+     "h": 10
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "phase": "activation",
+   "ms": 80,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "rect",
+     "x": 49,
+     "y": 30,
+     "w": 64,
+     "h": 32
+    },
+    {
+     "kind": "damage",
+     "shape": "rect",
+     "x": 9,
+     "y": 105,
+     "w": 110,
+     "h": 10
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "phase": "movement",
+   "ms": 80,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "rect",
+     "x": 56,
+     "y": 36,
+     "w": 64,
+     "h": 32
+    },
+    {
+     "kind": "damage",
+     "shape": "rect",
+     "x": 9,
+     "y": 105,
+     "w": 110,
+     "h": 10
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "phase": "movement",
+   "ms": 80,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "rect",
+     "x": 49,
+     "y": 47,
+     "w": 64,
+     "h": 32
+    },
+    {
+     "kind": "damage",
+     "shape": "rect",
+     "x": 9,
+     "y": 105,
+     "w": 110,
+     "h": 10
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "phase": "attack",
+   "ms": 80,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "rect",
+     "x": 32,
+     "y": 62,
+     "w": 64,
+     "h": 32
+    },
+    {
+     "kind": "damage",
+     "shape": "rect",
+     "x": 9,
+     "y": 105,
+     "w": 110,
+     "h": 10
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "phase": "attack",
+   "ms": 80,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "rect",
+     "x": 15,
+     "y": 76,
+     "w": 64,
+     "h": 32
+    },
+    {
+     "kind": "damage",
+     "shape": "rect",
+     "x": 9,
+     "y": 105,
+     "w": 110,
+     "h": 10
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "phase": "retraction",
+   "ms": 80,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "rect",
+     "x": 8,
+     "y": 64,
+     "w": 64,
+     "h": 32
+    },
+    {
+     "kind": "damage",
+     "shape": "rect",
+     "x": 9,
+     "y": 105,
+     "w": 110,
+     "h": 10
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "phase": "deactivation",
+   "ms": 80,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "rect",
+     "x": 15,
+     "y": 40,
+     "w": 64,
+     "h": 32
+    },
+    {
+     "kind": "damage",
+     "shape": "rect",
+     "x": 9,
+     "y": 105,
+     "w": 110,
+     "h": 10
+    }
+   ]
+  }
+ ]
+}

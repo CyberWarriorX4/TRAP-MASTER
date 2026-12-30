@@ -1,0 +1,374 @@
+{
+ "id": 45,
+ "name": "Chaos Platform Sequence",
+ "category": "Nightmare_Combinations",
+ "tier": "Nearly Impossible",
+ "solution": "Track the tilting pad sequence.",
+ "image": "Individual_PNG/45_Chaos_Platform_Sequence.png",
+ "sheet": "Spritesheets/45_Chaos_Platform_Sequence.png",
+ "frameSize": [
+  320,
+  192
+ ],
+ "previewFrame": 4,
+ "pivot": [
+  160,
+  144
+ ],
+ "activation": "approach within 232 px of centre",
+ "settings": {
+  "speed": 1,
+  "delayMs": 90,
+  "reset": "cycle"
+ },
+ "frames": [
+  {
+   "index": 0,
+   "phase": "idle",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 30,
+     "y": 140,
+     "w": 50,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 156,
+     "y": 98,
+     "w": 50,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 220,
+     "y": 90,
+     "w": 50,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/45_Chaos_Platform_Sequence/00.png"
+  },
+  {
+   "index": 1,
+   "phase": "activation",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 42,
+     "y": 136,
+     "w": 50,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 148,
+     "y": 86,
+     "w": 50,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 214,
+     "y": 104,
+     "w": 50,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/45_Chaos_Platform_Sequence/01.png"
+  },
+  {
+   "index": 2,
+   "phase": "movement",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 50,
+     "y": 126,
+     "w": 50,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 136,
+     "y": 80,
+     "w": 50,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 216,
+     "y": 120,
+     "w": 50,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/45_Chaos_Platform_Sequence/02.png"
+  },
+  {
+   "index": 3,
+   "phase": "movement",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 54,
+     "y": 110,
+     "w": 50,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 124,
+     "y": 82,
+     "w": 50,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 222,
+     "y": 132,
+     "w": 50,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/45_Chaos_Platform_Sequence/03.png"
+  },
+  {
+   "index": 4,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 50,
+     "y": 96,
+     "w": 50,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 114,
+     "y": 92,
+     "w": 50,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 234,
+     "y": 140,
+     "w": 50,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/45_Chaos_Platform_Sequence/04.png"
+  },
+  {
+   "index": 5,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 42,
+     "y": 84,
+     "w": 50,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 110,
+     "y": 108,
+     "w": 50,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 246,
+     "y": 138,
+     "w": 50,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/45_Chaos_Platform_Sequence/05.png"
+  },
+  {
+   "index": 6,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 30,
+     "y": 80,
+     "w": 50,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 112,
+     "y": 122,
+     "w": 50,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 256,
+     "y": 130,
+     "w": 50,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/45_Chaos_Platform_Sequence/06.png"
+  },
+  {
+   "index": 7,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 18,
+     "y": 84,
+     "w": 50,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 120,
+     "y": 134,
+     "w": 50,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 262,
+     "y": 116,
+     "w": 50,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/45_Chaos_Platform_Sequence/07.png"
+  },
+  {
+   "index": 8,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 10,
+     "y": 94,
+     "w": 50,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 132,
+     "y": 140,
+     "w": 50,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 260,
+     "y": 100,
+     "w": 50,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/45_Chaos_Platform_Sequence/08.png"
+  },
+  {
+   "index": 9,
+   "phase": "inactive",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 6,
+     "y": 110,
+     "w": 50,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 144,
+     "y": 138,
+     "w": 50,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 254,
+     "y": 88,
+     "w": 50,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/45_Chaos_Platform_Sequence/09.png"
+  },
+  {
+   "index": 10,
+   "phase": "inactive",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 10,
+     "y": 126,
+     "w": 50,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 154,
+     "y": 128,
+     "w": 50,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 242,
+     "y": 80,
+     "w": 50,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/45_Chaos_Platform_Sequence/10.png"
+  },
+  {
+   "index": 11,
+   "phase": "reset",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 18,
+     "y": 136,
+     "w": 50,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 158,
+     "y": 112,
+     "w": 50,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 230,
+     "y": 82,
+     "w": 50,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/45_Chaos_Platform_Sequence/11.png"
+  }
+ ]
+}

@@ -1,0 +1,107 @@
+{
+ "id": 32,
+ "name": "Falling Wooden Blocks",
+ "image": "Environmental_Traps/32_Falling_Wooden_Blocks.png",
+ "sheet": "Animation_Frames/32_Falling_Wooden_Blocks/32_Falling_Wooden_Blocks_sheet.png",
+ "previewFrame": 4,
+ "frameSize": [
+  128,
+  128
+ ],
+ "pivot": [
+  64,
+  0
+ ],
+ "frames": [
+  {
+   "index": 0,
+   "phase": "idle",
+   "ms": 100,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "rect",
+     "x": 37,
+     "y": 14,
+     "w": 54,
+     "h": 56
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "phase": "activation",
+   "ms": 100,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "rect",
+     "x": 37,
+     "y": 18,
+     "w": 54,
+     "h": 56
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "phase": "movement",
+   "ms": 100,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "rect",
+     "x": 37,
+     "y": 32,
+     "w": 54,
+     "h": 56
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "phase": "attack",
+   "ms": 100,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "rect",
+     "x": 37,
+     "y": 49,
+     "w": 54,
+     "h": 56
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "phase": "retraction",
+   "ms": 100,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "rect",
+     "x": 37,
+     "y": 62,
+     "w": 54,
+     "h": 56
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "phase": "deactivation",
+   "ms": 100,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "rect",
+     "x": 37,
+     "y": 35,
+     "w": 54,
+     "h": 56
+    }
+   ]
+  }
+ ]
+}

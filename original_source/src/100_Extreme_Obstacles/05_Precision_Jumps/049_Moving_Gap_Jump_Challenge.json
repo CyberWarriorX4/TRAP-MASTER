@@ -1,0 +1,375 @@
+{
+ "id": 49,
+ "gameID": 199,
+ "name": "Moving Gap Jump Challenge",
+ "tier": "Nightmare",
+ "category": "05_Precision_Jumps",
+ "solution": "Stay above the roaming disc.",
+ "activation": "approach",
+ "settings": {
+  "reset": "cycle",
+  "speed": 1,
+  "delayMs": 120
+ },
+ "frameSize": [
+  320,
+  192
+ ],
+ "pivot": [
+  160,
+  144
+ ],
+ "previewFrame": 5,
+ "image": "Individual_PNG/049_Moving_Gap_Jump_Challenge.png",
+ "sheet": "Spritesheets/049_Moving_Gap_Jump_Challenge.png",
+ "frames": [
+  {
+   "index": 0,
+   "phase": "idle",
+   "ms": 118,
+   "png": "Animation_Frames/049_Moving_Gap_Jump_Challenge/00.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 34,
+     "y": 126,
+     "w": 62,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 226,
+     "y": 150,
+     "w": 62,
+     "h": 18
+    },
+    {
+     "kind": "danger",
+     "x": 146,
+     "y": 138,
+     "w": 29,
+     "h": 29
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "phase": "warning",
+   "ms": 118,
+   "png": "Animation_Frames/049_Moving_Gap_Jump_Challenge/01.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 38,
+     "y": 126,
+     "w": 62,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 222,
+     "y": 150,
+     "w": 62,
+     "h": 18
+    },
+    {
+     "kind": "danger",
+     "x": 146,
+     "y": 147,
+     "w": 29,
+     "h": 29
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "phase": "activation",
+   "ms": 118,
+   "png": "Animation_Frames/049_Moving_Gap_Jump_Challenge/02.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 48,
+     "y": 126,
+     "w": 62,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 214,
+     "y": 150,
+     "w": 62,
+     "h": 18
+    },
+    {
+     "kind": "danger",
+     "x": 146,
+     "y": 153,
+     "w": 29,
+     "h": 29
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "phase": "movement",
+   "ms": 118,
+   "png": "Animation_Frames/049_Moving_Gap_Jump_Challenge/03.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 60,
+     "y": 126,
+     "w": 62,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 200,
+     "y": 150,
+     "w": 62,
+     "h": 18
+    },
+    {
+     "kind": "danger",
+     "x": 146,
+     "y": 156,
+     "w": 29,
+     "h": 29
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "phase": "active",
+   "ms": 118,
+   "png": "Animation_Frames/049_Moving_Gap_Jump_Challenge/04.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 74,
+     "y": 126,
+     "w": 62,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 188,
+     "y": 150,
+     "w": 62,
+     "h": 18
+    },
+    {
+     "kind": "danger",
+     "x": 146,
+     "y": 153,
+     "w": 29,
+     "h": 29
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "phase": "attack",
+   "ms": 118,
+   "png": "Animation_Frames/049_Moving_Gap_Jump_Challenge/05.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 82,
+     "y": 126,
+     "w": 62,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 178,
+     "y": 150,
+     "w": 62,
+     "h": 18
+    },
+    {
+     "kind": "danger",
+     "x": 146,
+     "y": 147,
+     "w": 29,
+     "h": 29
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "phase": "attack",
+   "ms": 118,
+   "png": "Animation_Frames/049_Moving_Gap_Jump_Challenge/06.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 86,
+     "y": 126,
+     "w": 62,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 174,
+     "y": 150,
+     "w": 62,
+     "h": 18
+    },
+    {
+     "kind": "danger",
+     "x": 146,
+     "y": 138,
+     "w": 29,
+     "h": 29
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "phase": "active",
+   "ms": 118,
+   "png": "Animation_Frames/049_Moving_Gap_Jump_Challenge/07.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 82,
+     "y": 126,
+     "w": 62,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 178,
+     "y": 150,
+     "w": 62,
+     "h": 18
+    },
+    {
+     "kind": "danger",
+     "x": 146,
+     "y": 129,
+     "w": 29,
+     "h": 29
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "phase": "movement",
+   "ms": 118,
+   "png": "Animation_Frames/049_Moving_Gap_Jump_Challenge/08.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 74,
+     "y": 126,
+     "w": 62,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 188,
+     "y": 150,
+     "w": 62,
+     "h": 18
+    },
+    {
+     "kind": "danger",
+     "x": 146,
+     "y": 122,
+     "w": 29,
+     "h": 29
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "phase": "deactivation",
+   "ms": 118,
+   "png": "Animation_Frames/049_Moving_Gap_Jump_Challenge/09.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 60,
+     "y": 126,
+     "w": 62,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 200,
+     "y": 150,
+     "w": 62,
+     "h": 18
+    },
+    {
+     "kind": "danger",
+     "x": 146,
+     "y": 120,
+     "w": 29,
+     "h": 29
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "phase": "inactive",
+   "ms": 118,
+   "png": "Animation_Frames/049_Moving_Gap_Jump_Challenge/10.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 48,
+     "y": 126,
+     "w": 62,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 214,
+     "y": 150,
+     "w": 62,
+     "h": 18
+    },
+    {
+     "kind": "danger",
+     "x": 146,
+     "y": 122,
+     "w": 29,
+     "h": 29
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "phase": "reset",
+   "ms": 118,
+   "png": "Animation_Frames/049_Moving_Gap_Jump_Challenge/11.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 38,
+     "y": 126,
+     "w": 62,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 222,
+     "y": 150,
+     "w": 62,
+     "h": 18
+    },
+    {
+     "kind": "danger",
+     "x": 146,
+     "y": 129,
+     "w": 29,
+     "h": 29
+    }
+   ]
+  }
+ ]
+}

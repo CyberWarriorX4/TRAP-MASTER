@@ -1,0 +1,206 @@
+{
+ "id": 30,
+ "name": "Floating Platform Physics",
+ "category": "Gravity_Physics",
+ "tier": "Nightmare",
+ "solution": "Leap before the weighted raft sinks.",
+ "image": "Individual_PNG/30_Floating_Platform_Physics.png",
+ "sheet": "Spritesheets/30_Floating_Platform_Physics.png",
+ "frameSize": [
+  320,
+  192
+ ],
+ "previewFrame": 4,
+ "pivot": [
+  160,
+  144
+ ],
+ "activation": "first landing",
+ "settings": {
+  "speed": 1,
+  "delayMs": 260,
+  "reset": "respawn"
+ },
+ "frames": [
+  {
+   "index": 0,
+   "phase": "idle",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "weight",
+     "x": 112,
+     "y": 116,
+     "w": 96,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/30_Floating_Platform_Physics/00.png"
+  },
+  {
+   "index": 1,
+   "phase": "activation",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "weight",
+     "x": 112,
+     "y": 118,
+     "w": 96,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/30_Floating_Platform_Physics/01.png"
+  },
+  {
+   "index": 2,
+   "phase": "movement",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "weight",
+     "x": 112,
+     "y": 120,
+     "w": 96,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/30_Floating_Platform_Physics/02.png"
+  },
+  {
+   "index": 3,
+   "phase": "movement",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "weight",
+     "x": 112,
+     "y": 124,
+     "w": 96,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/30_Floating_Platform_Physics/03.png"
+  },
+  {
+   "index": 4,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "weight",
+     "x": 112,
+     "y": 126,
+     "w": 96,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/30_Floating_Platform_Physics/04.png"
+  },
+  {
+   "index": 5,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "weight",
+     "x": 112,
+     "y": 128,
+     "w": 96,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/30_Floating_Platform_Physics/05.png"
+  },
+  {
+   "index": 6,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "weight",
+     "x": 112,
+     "y": 130,
+     "w": 96,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/30_Floating_Platform_Physics/06.png"
+  },
+  {
+   "index": 7,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "weight",
+     "x": 112,
+     "y": 132,
+     "w": 96,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/30_Floating_Platform_Physics/07.png"
+  },
+  {
+   "index": 8,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "weight",
+     "x": 112,
+     "y": 134,
+     "w": 96,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/30_Floating_Platform_Physics/08.png"
+  },
+  {
+   "index": 9,
+   "phase": "inactive",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "weight",
+     "x": 112,
+     "y": 138,
+     "w": 96,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/30_Floating_Platform_Physics/09.png"
+  },
+  {
+   "index": 10,
+   "phase": "inactive",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "weight",
+     "x": 112,
+     "y": 140,
+     "w": 96,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/30_Floating_Platform_Physics/10.png"
+  },
+  {
+   "index": 11,
+   "phase": "reset",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "weight",
+     "x": 112,
+     "y": 142,
+     "w": 96,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/30_Floating_Platform_Physics/11.png"
+  }
+ ]
+}

@@ -1,0 +1,374 @@
+{
+ "id": 44,
+ "name": "The Shrinking Arena",
+ "category": "Nightmare_Combinations",
+ "tier": "Nearly Impossible",
+ "solution": "Get through before the ring closes.",
+ "image": "Individual_PNG/44_The_Shrinking_Arena.png",
+ "sheet": "Spritesheets/44_The_Shrinking_Arena.png",
+ "frameSize": [
+  320,
+  192
+ ],
+ "previewFrame": 4,
+ "pivot": [
+  160,
+  144
+ ],
+ "activation": "approach within 232 px of centre",
+ "settings": {
+  "speed": 1,
+  "delayMs": 195,
+  "reset": "hold"
+ },
+ "frames": [
+  {
+   "index": 0,
+   "phase": "idle",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 8,
+     "y": 82,
+     "w": 36,
+     "h": 62
+    },
+    {
+     "kind": "danger",
+     "x": 276,
+     "y": 82,
+     "w": 36,
+     "h": 62
+    }
+   ],
+   "png": "Animation_Frames/44_The_Shrinking_Arena/00.png"
+  },
+  {
+   "index": 1,
+   "phase": "activation",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 16,
+     "y": 82,
+     "w": 36,
+     "h": 62
+    },
+    {
+     "kind": "danger",
+     "x": 268,
+     "y": 82,
+     "w": 36,
+     "h": 62
+    }
+   ],
+   "png": "Animation_Frames/44_The_Shrinking_Arena/01.png"
+  },
+  {
+   "index": 2,
+   "phase": "movement",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 24,
+     "y": 82,
+     "w": 36,
+     "h": 62
+    },
+    {
+     "kind": "danger",
+     "x": 260,
+     "y": 82,
+     "w": 36,
+     "h": 62
+    }
+   ],
+   "png": "Animation_Frames/44_The_Shrinking_Arena/02.png"
+  },
+  {
+   "index": 3,
+   "phase": "movement",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 32,
+     "y": 82,
+     "w": 36,
+     "h": 62
+    },
+    {
+     "kind": "danger",
+     "x": 253,
+     "y": 82,
+     "w": 36,
+     "h": 62
+    }
+   ],
+   "png": "Animation_Frames/44_The_Shrinking_Arena/03.png"
+  },
+  {
+   "index": 4,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 39,
+     "y": 82,
+     "w": 36,
+     "h": 62
+    },
+    {
+     "kind": "danger",
+     "x": 245,
+     "y": 82,
+     "w": 36,
+     "h": 62
+    }
+   ],
+   "png": "Animation_Frames/44_The_Shrinking_Arena/04.png"
+  },
+  {
+   "index": 5,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 47,
+     "y": 82,
+     "w": 36,
+     "h": 62
+    },
+    {
+     "kind": "danger",
+     "x": 237,
+     "y": 82,
+     "w": 36,
+     "h": 62
+    }
+   ],
+   "png": "Animation_Frames/44_The_Shrinking_Arena/05.png"
+  },
+  {
+   "index": 6,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 55,
+     "y": 82,
+     "w": 36,
+     "h": 62
+    },
+    {
+     "kind": "danger",
+     "x": 229,
+     "y": 82,
+     "w": 36,
+     "h": 62
+    }
+   ],
+   "png": "Animation_Frames/44_The_Shrinking_Arena/06.png"
+  },
+  {
+   "index": 7,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 63,
+     "y": 82,
+     "w": 36,
+     "h": 62
+    },
+    {
+     "kind": "danger",
+     "x": 221,
+     "y": 82,
+     "w": 36,
+     "h": 62
+    }
+   ],
+   "png": "Animation_Frames/44_The_Shrinking_Arena/07.png"
+  },
+  {
+   "index": 8,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 71,
+     "y": 82,
+     "w": 36,
+     "h": 62
+    },
+    {
+     "kind": "danger",
+     "x": 213,
+     "y": 82,
+     "w": 36,
+     "h": 62
+    }
+   ],
+   "png": "Animation_Frames/44_The_Shrinking_Arena/08.png"
+  },
+  {
+   "index": 9,
+   "phase": "inactive",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 79,
+     "y": 82,
+     "w": 36,
+     "h": 62
+    },
+    {
+     "kind": "danger",
+     "x": 206,
+     "y": 82,
+     "w": 36,
+     "h": 62
+    }
+   ],
+   "png": "Animation_Frames/44_The_Shrinking_Arena/09.png"
+  },
+  {
+   "index": 10,
+   "phase": "inactive",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 86,
+     "y": 82,
+     "w": 36,
+     "h": 62
+    },
+    {
+     "kind": "danger",
+     "x": 198,
+     "y": 82,
+     "w": 36,
+     "h": 62
+    }
+   ],
+   "png": "Animation_Frames/44_The_Shrinking_Arena/10.png"
+  },
+  {
+   "index": 11,
+   "phase": "reset",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 94,
+     "y": 82,
+     "w": 36,
+     "h": 62
+    },
+    {
+     "kind": "danger",
+     "x": 190,
+     "y": 82,
+     "w": 36,
+     "h": 62
+    }
+   ],
+   "png": "Animation_Frames/44_The_Shrinking_Arena/11.png"
+  }
+ ]
+}

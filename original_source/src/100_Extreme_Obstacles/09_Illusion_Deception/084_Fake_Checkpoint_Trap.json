@@ -1,0 +1,438 @@
+{
+ "id": 84,
+ "gameID": 234,
+ "name": "Fake Checkpoint Trap",
+ "tier": "Impossible",
+ "category": "09_Illusion_Deception",
+ "solution": "Clear the flag or outrun the spikes.",
+ "activation": "flag",
+ "settings": {
+  "reset": "hold",
+  "speed": 1,
+  "delayMs": 60
+ },
+ "frameSize": [
+  320,
+  192
+ ],
+ "pivot": [
+  160,
+  144
+ ],
+ "previewFrame": 5,
+ "image": "Individual_PNG/084_Fake_Checkpoint_Trap.png",
+ "sheet": "Spritesheets/084_Fake_Checkpoint_Trap.png",
+ "frames": [
+  {
+   "index": 0,
+   "phase": "idle",
+   "ms": 106,
+   "png": "Animation_Frames/084_Fake_Checkpoint_Trap/00.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "trigger",
+     "x": 92,
+     "y": 54,
+     "w": 26,
+     "h": 90
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "phase": "warning",
+   "ms": 106,
+   "png": "Animation_Frames/084_Fake_Checkpoint_Trap/01.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "trigger",
+     "x": 92,
+     "y": 54,
+     "w": 26,
+     "h": 90
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "phase": "activation",
+   "ms": 106,
+   "png": "Animation_Frames/084_Fake_Checkpoint_Trap/02.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "trigger",
+     "x": 92,
+     "y": 54,
+     "w": 26,
+     "h": 90
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "phase": "movement",
+   "ms": 106,
+   "png": "Animation_Frames/084_Fake_Checkpoint_Trap/03.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "trigger",
+     "x": 92,
+     "y": 54,
+     "w": 26,
+     "h": 90
+    },
+    {
+     "kind": "danger",
+     "x": 144,
+     "y": 105,
+     "w": 29,
+     "h": 31
+    },
+    {
+     "kind": "danger",
+     "x": 202,
+     "y": 105,
+     "w": 29,
+     "h": 31
+    },
+    {
+     "kind": "danger",
+     "x": 260,
+     "y": 105,
+     "w": 29,
+     "h": 31
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "phase": "active",
+   "ms": 106,
+   "png": "Animation_Frames/084_Fake_Checkpoint_Trap/04.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "trigger",
+     "x": 92,
+     "y": 54,
+     "w": 26,
+     "h": 90
+    },
+    {
+     "kind": "danger",
+     "x": 144,
+     "y": 105,
+     "w": 29,
+     "h": 31
+    },
+    {
+     "kind": "danger",
+     "x": 202,
+     "y": 105,
+     "w": 29,
+     "h": 31
+    },
+    {
+     "kind": "danger",
+     "x": 260,
+     "y": 105,
+     "w": 29,
+     "h": 31
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "phase": "attack",
+   "ms": 106,
+   "png": "Animation_Frames/084_Fake_Checkpoint_Trap/05.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "trigger",
+     "x": 92,
+     "y": 54,
+     "w": 26,
+     "h": 90
+    },
+    {
+     "kind": "danger",
+     "x": 144,
+     "y": 105,
+     "w": 29,
+     "h": 31
+    },
+    {
+     "kind": "danger",
+     "x": 202,
+     "y": 105,
+     "w": 29,
+     "h": 31
+    },
+    {
+     "kind": "danger",
+     "x": 260,
+     "y": 105,
+     "w": 29,
+     "h": 31
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "phase": "attack",
+   "ms": 106,
+   "png": "Animation_Frames/084_Fake_Checkpoint_Trap/06.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "trigger",
+     "x": 92,
+     "y": 54,
+     "w": 26,
+     "h": 90
+    },
+    {
+     "kind": "danger",
+     "x": 144,
+     "y": 105,
+     "w": 29,
+     "h": 31
+    },
+    {
+     "kind": "danger",
+     "x": 202,
+     "y": 105,
+     "w": 29,
+     "h": 31
+    },
+    {
+     "kind": "danger",
+     "x": 260,
+     "y": 105,
+     "w": 29,
+     "h": 31
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "phase": "active",
+   "ms": 106,
+   "png": "Animation_Frames/084_Fake_Checkpoint_Trap/07.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "trigger",
+     "x": 92,
+     "y": 54,
+     "w": 26,
+     "h": 90
+    },
+    {
+     "kind": "danger",
+     "x": 144,
+     "y": 105,
+     "w": 29,
+     "h": 31
+    },
+    {
+     "kind": "danger",
+     "x": 202,
+     "y": 105,
+     "w": 29,
+     "h": 31
+    },
+    {
+     "kind": "danger",
+     "x": 260,
+     "y": 105,
+     "w": 29,
+     "h": 31
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "phase": "movement",
+   "ms": 106,
+   "png": "Animation_Frames/084_Fake_Checkpoint_Trap/08.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "trigger",
+     "x": 92,
+     "y": 54,
+     "w": 26,
+     "h": 90
+    },
+    {
+     "kind": "danger",
+     "x": 144,
+     "y": 105,
+     "w": 29,
+     "h": 31
+    },
+    {
+     "kind": "danger",
+     "x": 202,
+     "y": 105,
+     "w": 29,
+     "h": 31
+    },
+    {
+     "kind": "danger",
+     "x": 260,
+     "y": 105,
+     "w": 29,
+     "h": 31
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "phase": "deactivation",
+   "ms": 106,
+   "png": "Animation_Frames/084_Fake_Checkpoint_Trap/09.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "trigger",
+     "x": 92,
+     "y": 54,
+     "w": 26,
+     "h": 90
+    },
+    {
+     "kind": "danger",
+     "x": 144,
+     "y": 105,
+     "w": 29,
+     "h": 31
+    },
+    {
+     "kind": "danger",
+     "x": 202,
+     "y": 105,
+     "w": 29,
+     "h": 31
+    },
+    {
+     "kind": "danger",
+     "x": 260,
+     "y": 105,
+     "w": 29,
+     "h": 31
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "phase": "inactive",
+   "ms": 106,
+   "png": "Animation_Frames/084_Fake_Checkpoint_Trap/10.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "trigger",
+     "x": 92,
+     "y": 54,
+     "w": 26,
+     "h": 90
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "phase": "reset",
+   "ms": 106,
+   "png": "Animation_Frames/084_Fake_Checkpoint_Trap/11.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "trigger",
+     "x": 92,
+     "y": 54,
+     "w": 26,
+     "h": 90
+    }
+   ]
+  }
+ ]
+}

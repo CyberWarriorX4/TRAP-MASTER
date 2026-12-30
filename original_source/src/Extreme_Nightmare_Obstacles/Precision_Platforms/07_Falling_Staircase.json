@@ -1,0 +1,267 @@
+{
+ "id": 7,
+ "name": "Falling Staircase",
+ "category": "Precision_Platforms",
+ "tier": "Very Hard",
+ "solution": "Keep bouncing up the stairs.",
+ "image": "Individual_PNG/07_Falling_Staircase.png",
+ "sheet": "Spritesheets/07_Falling_Staircase.png",
+ "frameSize": [
+  320,
+  192
+ ],
+ "previewFrame": 4,
+ "pivot": [
+  160,
+  144
+ ],
+ "activation": "first landing",
+ "settings": {
+  "speed": 1,
+  "delayMs": 260,
+  "reset": "respawn"
+ },
+ "frames": [
+  {
+   "index": 0,
+   "phase": "idle",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "crumb",
+     "x": 20,
+     "y": 140,
+     "w": 74,
+     "h": 18
+    },
+    {
+     "kind": "crumb",
+     "x": 124,
+     "y": 116,
+     "w": 74,
+     "h": 18
+    },
+    {
+     "kind": "crumb",
+     "x": 228,
+     "y": 92,
+     "w": 74,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/07_Falling_Staircase/00.png"
+  },
+  {
+   "index": 1,
+   "phase": "activation",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "crumb",
+     "x": 20,
+     "y": 140,
+     "w": 74,
+     "h": 18
+    },
+    {
+     "kind": "crumb",
+     "x": 124,
+     "y": 116,
+     "w": 74,
+     "h": 18
+    },
+    {
+     "kind": "crumb",
+     "x": 228,
+     "y": 92,
+     "w": 74,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/07_Falling_Staircase/01.png"
+  },
+  {
+   "index": 2,
+   "phase": "movement",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "crumb",
+     "x": 20,
+     "y": 140,
+     "w": 74,
+     "h": 18
+    },
+    {
+     "kind": "crumb",
+     "x": 124,
+     "y": 116,
+     "w": 74,
+     "h": 18
+    },
+    {
+     "kind": "crumb",
+     "x": 228,
+     "y": 92,
+     "w": 74,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/07_Falling_Staircase/02.png"
+  },
+  {
+   "index": 3,
+   "phase": "movement",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "crumb",
+     "x": 20,
+     "y": 140,
+     "w": 74,
+     "h": 18
+    },
+    {
+     "kind": "crumb",
+     "x": 124,
+     "y": 116,
+     "w": 74,
+     "h": 18
+    },
+    {
+     "kind": "crumb",
+     "x": 228,
+     "y": 92,
+     "w": 74,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/07_Falling_Staircase/03.png"
+  },
+  {
+   "index": 4,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "crumb",
+     "x": 124,
+     "y": 116,
+     "w": 74,
+     "h": 18
+    },
+    {
+     "kind": "crumb",
+     "x": 228,
+     "y": 92,
+     "w": 74,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/07_Falling_Staircase/04.png"
+  },
+  {
+   "index": 5,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "crumb",
+     "x": 124,
+     "y": 116,
+     "w": 74,
+     "h": 18
+    },
+    {
+     "kind": "crumb",
+     "x": 228,
+     "y": 92,
+     "w": 74,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/07_Falling_Staircase/05.png"
+  },
+  {
+   "index": 6,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "crumb",
+     "x": 124,
+     "y": 116,
+     "w": 74,
+     "h": 18
+    },
+    {
+     "kind": "crumb",
+     "x": 228,
+     "y": 92,
+     "w": 74,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/07_Falling_Staircase/06.png"
+  },
+  {
+   "index": 7,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "crumb",
+     "x": 228,
+     "y": 92,
+     "w": 74,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/07_Falling_Staircase/07.png"
+  },
+  {
+   "index": 8,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "crumb",
+     "x": 228,
+     "y": 92,
+     "w": 74,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/07_Falling_Staircase/08.png"
+  },
+  {
+   "index": 9,
+   "phase": "inactive",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "crumb",
+     "x": 228,
+     "y": 92,
+     "w": 74,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/07_Falling_Staircase/09.png"
+  },
+  {
+   "index": 10,
+   "phase": "inactive",
+   "ms": 120,
+   "colliders": [],
+   "png": "Animation_Frames/07_Falling_Staircase/10.png"
+  },
+  {
+   "index": 11,
+   "phase": "reset",
+   "ms": 120,
+   "colliders": [],
+   "png": "Animation_Frames/07_Falling_Staircase/11.png"
+  }
+ ]
+}

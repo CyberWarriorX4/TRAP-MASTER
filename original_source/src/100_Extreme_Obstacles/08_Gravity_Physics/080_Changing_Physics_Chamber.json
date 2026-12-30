@@ -1,0 +1,711 @@
+{
+ "id": 80,
+ "gameID": 230,
+ "name": "Changing Physics Chamber",
+ "tier": "Insane",
+ "category": "08_Gravity_Physics",
+ "solution": "Adjust jump length in each field.",
+ "activation": "approach",
+ "settings": {
+  "reset": "cycle",
+  "speed": 1,
+  "delayMs": 120
+ },
+ "frameSize": [
+  320,
+  192
+ ],
+ "pivot": [
+  160,
+  144
+ ],
+ "previewFrame": 5,
+ "image": "Individual_PNG/080_Changing_Physics_Chamber.png",
+ "sheet": "Spritesheets/080_Changing_Physics_Chamber.png",
+ "frames": [
+  {
+   "index": 0,
+   "phase": "idle",
+   "ms": 112,
+   "png": "Animation_Frames/080_Changing_Physics_Chamber/00.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "light",
+     "x": 4,
+     "y": 0,
+     "w": 104,
+     "h": 156
+    },
+    {
+     "kind": "danger",
+     "x": 46,
+     "y": 127,
+     "w": 20,
+     "h": 14
+    },
+    {
+     "kind": "wind",
+     "x": 108,
+     "y": 0,
+     "w": 104,
+     "h": 156
+    },
+    {
+     "kind": "danger",
+     "x": 150,
+     "y": 119,
+     "w": 20,
+     "h": 20
+    },
+    {
+     "kind": "heavy",
+     "x": 212,
+     "y": 0,
+     "w": 104,
+     "h": 156
+    },
+    {
+     "kind": "danger",
+     "x": 254,
+     "y": 118,
+     "w": 20,
+     "h": 21
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "phase": "warning",
+   "ms": 112,
+   "png": "Animation_Frames/080_Changing_Physics_Chamber/01.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "light",
+     "x": 4,
+     "y": 0,
+     "w": 104,
+     "h": 156
+    },
+    {
+     "kind": "danger",
+     "x": 46,
+     "y": 122,
+     "w": 20,
+     "h": 18
+    },
+    {
+     "kind": "wind",
+     "x": 108,
+     "y": 0,
+     "w": 104,
+     "h": 156
+    },
+    {
+     "kind": "danger",
+     "x": 150,
+     "y": 117,
+     "w": 20,
+     "h": 22
+    },
+    {
+     "kind": "heavy",
+     "x": 212,
+     "y": 0,
+     "w": 104,
+     "h": 156
+    },
+    {
+     "kind": "danger",
+     "x": 254,
+     "y": 121,
+     "w": 20,
+     "h": 18
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "phase": "activation",
+   "ms": 112,
+   "png": "Animation_Frames/080_Changing_Physics_Chamber/02.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "light",
+     "x": 4,
+     "y": 0,
+     "w": 104,
+     "h": 156
+    },
+    {
+     "kind": "danger",
+     "x": 46,
+     "y": 118,
+     "w": 20,
+     "h": 21
+    },
+    {
+     "kind": "wind",
+     "x": 108,
+     "y": 0,
+     "w": 104,
+     "h": 156
+    },
+    {
+     "kind": "danger",
+     "x": 150,
+     "y": 118,
+     "w": 20,
+     "h": 21
+    },
+    {
+     "kind": "heavy",
+     "x": 212,
+     "y": 0,
+     "w": 104,
+     "h": 156
+    },
+    {
+     "kind": "danger",
+     "x": 254,
+     "y": 126,
+     "w": 20,
+     "h": 14
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "phase": "movement",
+   "ms": 112,
+   "png": "Animation_Frames/080_Changing_Physics_Chamber/03.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "light",
+     "x": 4,
+     "y": 0,
+     "w": 104,
+     "h": 156
+    },
+    {
+     "kind": "danger",
+     "x": 46,
+     "y": 117,
+     "w": 20,
+     "h": 22
+    },
+    {
+     "kind": "wind",
+     "x": 108,
+     "y": 0,
+     "w": 104,
+     "h": 156
+    },
+    {
+     "kind": "danger",
+     "x": 150,
+     "y": 122,
+     "w": 20,
+     "h": 18
+    },
+    {
+     "kind": "heavy",
+     "x": 212,
+     "y": 0,
+     "w": 104,
+     "h": 156
+    },
+    {
+     "kind": "danger",
+     "x": 254,
+     "y": 131,
+     "w": 20,
+     "h": 10
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "phase": "active",
+   "ms": 112,
+   "png": "Animation_Frames/080_Changing_Physics_Chamber/04.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "light",
+     "x": 4,
+     "y": 0,
+     "w": 104,
+     "h": 156
+    },
+    {
+     "kind": "danger",
+     "x": 46,
+     "y": 118,
+     "w": 20,
+     "h": 21
+    },
+    {
+     "kind": "wind",
+     "x": 108,
+     "y": 0,
+     "w": 104,
+     "h": 156
+    },
+    {
+     "kind": "danger",
+     "x": 150,
+     "y": 127,
+     "w": 20,
+     "h": 14
+    },
+    {
+     "kind": "heavy",
+     "x": 212,
+     "y": 0,
+     "w": 104,
+     "h": 156
+    },
+    {
+     "kind": "danger",
+     "x": 254,
+     "y": 135,
+     "w": 20,
+     "h": 7
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "phase": "attack",
+   "ms": 112,
+   "png": "Animation_Frames/080_Changing_Physics_Chamber/05.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "light",
+     "x": 4,
+     "y": 0,
+     "w": 104,
+     "h": 156
+    },
+    {
+     "kind": "danger",
+     "x": 46,
+     "y": 122,
+     "w": 20,
+     "h": 18
+    },
+    {
+     "kind": "wind",
+     "x": 108,
+     "y": 0,
+     "w": 104,
+     "h": 156
+    },
+    {
+     "kind": "danger",
+     "x": 150,
+     "y": 132,
+     "w": 20,
+     "h": 10
+    },
+    {
+     "kind": "heavy",
+     "x": 212,
+     "y": 0,
+     "w": 104,
+     "h": 156
+    },
+    {
+     "kind": "danger",
+     "x": 254,
+     "y": 137,
+     "w": 20,
+     "h": 5
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "phase": "attack",
+   "ms": 112,
+   "png": "Animation_Frames/080_Changing_Physics_Chamber/06.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "light",
+     "x": 4,
+     "y": 0,
+     "w": 104,
+     "h": 156
+    },
+    {
+     "kind": "danger",
+     "x": 46,
+     "y": 127,
+     "w": 20,
+     "h": 14
+    },
+    {
+     "kind": "wind",
+     "x": 108,
+     "y": 0,
+     "w": 104,
+     "h": 156
+    },
+    {
+     "kind": "danger",
+     "x": 150,
+     "y": 136,
+     "w": 20,
+     "h": 7
+    },
+    {
+     "kind": "heavy",
+     "x": 212,
+     "y": 0,
+     "w": 104,
+     "h": 156
+    },
+    {
+     "kind": "danger",
+     "x": 254,
+     "y": 136,
+     "w": 20,
+     "h": 6
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "phase": "active",
+   "ms": 112,
+   "png": "Animation_Frames/080_Changing_Physics_Chamber/07.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "light",
+     "x": 4,
+     "y": 0,
+     "w": 104,
+     "h": 156
+    },
+    {
+     "kind": "danger",
+     "x": 46,
+     "y": 132,
+     "w": 20,
+     "h": 10
+    },
+    {
+     "kind": "wind",
+     "x": 108,
+     "y": 0,
+     "w": 104,
+     "h": 156
+    },
+    {
+     "kind": "danger",
+     "x": 150,
+     "y": 137,
+     "w": 20,
+     "h": 5
+    },
+    {
+     "kind": "heavy",
+     "x": 212,
+     "y": 0,
+     "w": 104,
+     "h": 156
+    },
+    {
+     "kind": "danger",
+     "x": 254,
+     "y": 133,
+     "w": 20,
+     "h": 9
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "phase": "movement",
+   "ms": 112,
+   "png": "Animation_Frames/080_Changing_Physics_Chamber/08.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "light",
+     "x": 4,
+     "y": 0,
+     "w": 104,
+     "h": 156
+    },
+    {
+     "kind": "danger",
+     "x": 46,
+     "y": 136,
+     "w": 20,
+     "h": 7
+    },
+    {
+     "kind": "wind",
+     "x": 108,
+     "y": 0,
+     "w": 104,
+     "h": 156
+    },
+    {
+     "kind": "danger",
+     "x": 150,
+     "y": 136,
+     "w": 20,
+     "h": 6
+    },
+    {
+     "kind": "heavy",
+     "x": 212,
+     "y": 0,
+     "w": 104,
+     "h": 156
+    },
+    {
+     "kind": "danger",
+     "x": 254,
+     "y": 128,
+     "w": 20,
+     "h": 13
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "phase": "deactivation",
+   "ms": 112,
+   "png": "Animation_Frames/080_Changing_Physics_Chamber/09.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "light",
+     "x": 4,
+     "y": 0,
+     "w": 104,
+     "h": 156
+    },
+    {
+     "kind": "danger",
+     "x": 46,
+     "y": 137,
+     "w": 20,
+     "h": 5
+    },
+    {
+     "kind": "wind",
+     "x": 108,
+     "y": 0,
+     "w": 104,
+     "h": 156
+    },
+    {
+     "kind": "danger",
+     "x": 150,
+     "y": 133,
+     "w": 20,
+     "h": 9
+    },
+    {
+     "kind": "heavy",
+     "x": 212,
+     "y": 0,
+     "w": 104,
+     "h": 156
+    },
+    {
+     "kind": "danger",
+     "x": 254,
+     "y": 123,
+     "w": 20,
+     "h": 17
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "phase": "inactive",
+   "ms": 112,
+   "png": "Animation_Frames/080_Changing_Physics_Chamber/10.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "light",
+     "x": 4,
+     "y": 0,
+     "w": 104,
+     "h": 156
+    },
+    {
+     "kind": "danger",
+     "x": 46,
+     "y": 136,
+     "w": 20,
+     "h": 7
+    },
+    {
+     "kind": "wind",
+     "x": 108,
+     "y": 0,
+     "w": 104,
+     "h": 156
+    },
+    {
+     "kind": "danger",
+     "x": 150,
+     "y": 128,
+     "w": 20,
+     "h": 13
+    },
+    {
+     "kind": "heavy",
+     "x": 212,
+     "y": 0,
+     "w": 104,
+     "h": 156
+    },
+    {
+     "kind": "danger",
+     "x": 254,
+     "y": 119,
+     "w": 20,
+     "h": 20
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "phase": "reset",
+   "ms": 112,
+   "png": "Animation_Frames/080_Changing_Physics_Chamber/11.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "light",
+     "x": 4,
+     "y": 0,
+     "w": 104,
+     "h": 156
+    },
+    {
+     "kind": "danger",
+     "x": 46,
+     "y": 132,
+     "w": 20,
+     "h": 10
+    },
+    {
+     "kind": "wind",
+     "x": 108,
+     "y": 0,
+     "w": 104,
+     "h": 156
+    },
+    {
+     "kind": "danger",
+     "x": 150,
+     "y": 123,
+     "w": 20,
+     "h": 17
+    },
+    {
+     "kind": "heavy",
+     "x": 212,
+     "y": 0,
+     "w": 104,
+     "h": 156
+    },
+    {
+     "kind": "danger",
+     "x": 254,
+     "y": 117,
+     "w": 20,
+     "h": 22
+    }
+   ]
+  }
+ ]
+}

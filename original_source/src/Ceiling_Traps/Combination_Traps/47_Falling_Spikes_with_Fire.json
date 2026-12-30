@@ -1,0 +1,425 @@
+{
+ "id": 47,
+ "name": "Falling Spikes with Fire",
+ "image": "Combination_Traps/47_Falling_Spikes_with_Fire.png",
+ "sheet": "Animation_Frames/47_Falling_Spikes_with_Fire/47_Falling_Spikes_with_Fire_sheet.png",
+ "previewFrame": 4,
+ "frameSize": [
+  128,
+  128
+ ],
+ "pivot": [
+  64,
+  0
+ ],
+ "frames": [
+  {
+   "index": 0,
+   "phase": "idle",
+   "ms": 80,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "polygon",
+     "points": [
+      [
+       14,
+       24
+      ],
+      [
+       46,
+       24
+      ],
+      [
+       30,
+       62
+      ]
+     ]
+    },
+    {
+     "kind": "damage",
+     "shape": "polygon",
+     "points": [
+      [
+       82,
+       24
+      ],
+      [
+       114,
+       24
+      ],
+      [
+       98,
+       62
+      ]
+     ]
+    },
+    {
+     "kind": "damage",
+     "shape": "rect",
+     "x": 54,
+     "y": 27,
+     "w": 20,
+     "h": 34
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "phase": "activation",
+   "ms": 80,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "polygon",
+     "points": [
+      [
+       14,
+       26
+      ],
+      [
+       46,
+       26
+      ],
+      [
+       30,
+       64
+      ]
+     ]
+    },
+    {
+     "kind": "damage",
+     "shape": "polygon",
+     "points": [
+      [
+       82,
+       26
+      ],
+      [
+       114,
+       26
+      ],
+      [
+       98,
+       64
+      ]
+     ]
+    },
+    {
+     "kind": "damage",
+     "shape": "rect",
+     "x": 54,
+     "y": 27,
+     "w": 20,
+     "h": 40
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "phase": "movement",
+   "ms": 80,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "polygon",
+     "points": [
+      [
+       14,
+       31
+      ],
+      [
+       46,
+       31
+      ],
+      [
+       30,
+       69
+      ]
+     ]
+    },
+    {
+     "kind": "damage",
+     "shape": "polygon",
+     "points": [
+      [
+       82,
+       31
+      ],
+      [
+       114,
+       31
+      ],
+      [
+       98,
+       69
+      ]
+     ]
+    },
+    {
+     "kind": "damage",
+     "shape": "rect",
+     "x": 54,
+     "y": 27,
+     "w": 20,
+     "h": 56
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "phase": "movement",
+   "ms": 80,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "polygon",
+     "points": [
+      [
+       14,
+       42
+      ],
+      [
+       46,
+       42
+      ],
+      [
+       30,
+       80
+      ]
+     ]
+    },
+    {
+     "kind": "damage",
+     "shape": "polygon",
+     "points": [
+      [
+       82,
+       42
+      ],
+      [
+       114,
+       42
+      ],
+      [
+       98,
+       80
+      ]
+     ]
+    },
+    {
+     "kind": "damage",
+     "shape": "rect",
+     "x": 54,
+     "y": 27,
+     "w": 20,
+     "h": 72
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "phase": "attack",
+   "ms": 80,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "polygon",
+     "points": [
+      [
+       14,
+       56
+      ],
+      [
+       46,
+       56
+      ],
+      [
+       30,
+       94
+      ]
+     ]
+    },
+    {
+     "kind": "damage",
+     "shape": "polygon",
+     "points": [
+      [
+       82,
+       56
+      ],
+      [
+       114,
+       56
+      ],
+      [
+       98,
+       94
+      ]
+     ]
+    },
+    {
+     "kind": "damage",
+     "shape": "rect",
+     "x": 54,
+     "y": 27,
+     "w": 20,
+     "h": 78
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "phase": "attack",
+   "ms": 80,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "polygon",
+     "points": [
+      [
+       14,
+       70
+      ],
+      [
+       46,
+       70
+      ],
+      [
+       30,
+       108
+      ]
+     ]
+    },
+    {
+     "kind": "damage",
+     "shape": "polygon",
+     "points": [
+      [
+       82,
+       70
+      ],
+      [
+       114,
+       70
+      ],
+      [
+       98,
+       108
+      ]
+     ]
+    },
+    {
+     "kind": "damage",
+     "shape": "rect",
+     "x": 54,
+     "y": 27,
+     "w": 20,
+     "h": 72
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "phase": "retraction",
+   "ms": 80,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "polygon",
+     "points": [
+      [
+       14,
+       59
+      ],
+      [
+       46,
+       59
+      ],
+      [
+       30,
+       97
+      ]
+     ]
+    },
+    {
+     "kind": "damage",
+     "shape": "polygon",
+     "points": [
+      [
+       82,
+       59
+      ],
+      [
+       114,
+       59
+      ],
+      [
+       98,
+       97
+      ]
+     ]
+    },
+    {
+     "kind": "damage",
+     "shape": "rect",
+     "x": 54,
+     "y": 27,
+     "w": 20,
+     "h": 56
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "phase": "deactivation",
+   "ms": 80,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "polygon",
+     "points": [
+      [
+       14,
+       35
+      ],
+      [
+       46,
+       35
+      ],
+      [
+       30,
+       73
+      ]
+     ]
+    },
+    {
+     "kind": "damage",
+     "shape": "polygon",
+     "points": [
+      [
+       82,
+       35
+      ],
+      [
+       114,
+       35
+      ],
+      [
+       98,
+       73
+      ]
+     ]
+    },
+    {
+     "kind": "damage",
+     "shape": "rect",
+     "x": 54,
+     "y": 27,
+     "w": 20,
+     "h": 40
+    }
+   ]
+  }
+ ]
+}

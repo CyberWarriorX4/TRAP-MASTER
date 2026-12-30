@@ -1,0 +1,347 @@
+{
+ "id": 45,
+ "gameID": 195,
+ "name": "Falling Platform Jump Sequence",
+ "tier": "Nightmare",
+ "category": "05_Precision_Jumps",
+ "solution": "Beat the falling wave.",
+ "activation": "landing",
+ "settings": {
+  "reset": "hold",
+  "speed": 1,
+  "delayMs": 60
+ },
+ "frameSize": [
+  320,
+  192
+ ],
+ "pivot": [
+  160,
+  144
+ ],
+ "previewFrame": 5,
+ "image": "Individual_PNG/045_Falling_Platform_Jump_Sequence.png",
+ "sheet": "Spritesheets/045_Falling_Platform_Jump_Sequence.png",
+ "frames": [
+  {
+   "index": 0,
+   "phase": "idle",
+   "ms": 118,
+   "png": "Animation_Frames/045_Falling_Platform_Jump_Sequence/00.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 38,
+     "y": 132,
+     "w": 40,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 140,
+     "y": 114,
+     "w": 40,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 242,
+     "y": 96,
+     "w": 40,
+     "h": 18
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "phase": "warning",
+   "ms": 118,
+   "png": "Animation_Frames/045_Falling_Platform_Jump_Sequence/01.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 38,
+     "y": 132,
+     "w": 40,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 140,
+     "y": 114,
+     "w": 40,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 242,
+     "y": 96,
+     "w": 40,
+     "h": 18
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "phase": "activation",
+   "ms": 118,
+   "png": "Animation_Frames/045_Falling_Platform_Jump_Sequence/02.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 38,
+     "y": 132,
+     "w": 40,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 140,
+     "y": 114,
+     "w": 40,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 242,
+     "y": 96,
+     "w": 40,
+     "h": 18
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "phase": "movement",
+   "ms": 118,
+   "png": "Animation_Frames/045_Falling_Platform_Jump_Sequence/03.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 38,
+     "y": 132,
+     "w": 40,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 140,
+     "y": 114,
+     "w": 40,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 242,
+     "y": 96,
+     "w": 40,
+     "h": 18
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "phase": "active",
+   "ms": 118,
+   "png": "Animation_Frames/045_Falling_Platform_Jump_Sequence/04.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 38,
+     "y": 132,
+     "w": 40,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 140,
+     "y": 114,
+     "w": 40,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 242,
+     "y": 96,
+     "w": 40,
+     "h": 18
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "phase": "attack",
+   "ms": 118,
+   "png": "Animation_Frames/045_Falling_Platform_Jump_Sequence/05.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 38,
+     "y": 142,
+     "w": 40,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 140,
+     "y": 114,
+     "w": 40,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 242,
+     "y": 96,
+     "w": 40,
+     "h": 18
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "phase": "attack",
+   "ms": 118,
+   "png": "Animation_Frames/045_Falling_Platform_Jump_Sequence/06.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 38,
+     "y": 152,
+     "w": 40,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 140,
+     "y": 114,
+     "w": 40,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 242,
+     "y": 96,
+     "w": 40,
+     "h": 18
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "phase": "active",
+   "ms": 118,
+   "png": "Animation_Frames/045_Falling_Platform_Jump_Sequence/07.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 38,
+     "y": 162,
+     "w": 40,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 140,
+     "y": 124,
+     "w": 40,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 242,
+     "y": 96,
+     "w": 40,
+     "h": 18
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "phase": "movement",
+   "ms": 118,
+   "png": "Animation_Frames/045_Falling_Platform_Jump_Sequence/08.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 140,
+     "y": 134,
+     "w": 40,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 242,
+     "y": 96,
+     "w": 40,
+     "h": 18
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "phase": "deactivation",
+   "ms": 118,
+   "png": "Animation_Frames/045_Falling_Platform_Jump_Sequence/09.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 140,
+     "y": 144,
+     "w": 40,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 242,
+     "y": 106,
+     "w": 40,
+     "h": 18
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "phase": "inactive",
+   "ms": 118,
+   "png": "Animation_Frames/045_Falling_Platform_Jump_Sequence/10.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 140,
+     "y": 154,
+     "w": 40,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 242,
+     "y": 116,
+     "w": 40,
+     "h": 18
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "phase": "reset",
+   "ms": 118,
+   "png": "Animation_Frames/045_Falling_Platform_Jump_Sequence/11.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 140,
+     "y": 164,
+     "w": 40,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 242,
+     "y": 126,
+     "w": 40,
+     "h": 18
+    }
+   ]
+  }
+ ]
+}

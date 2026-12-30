@@ -1,0 +1,711 @@
+{
+ "id": 20,
+ "gameID": 170,
+ "name": "Closing Wall Corridor",
+ "tier": "Very Hard",
+ "category": "02_Wall",
+ "solution": "Clear the centre before the posts converge.",
+ "activation": "approach",
+ "settings": {
+  "reset": "hold",
+  "speed": 1,
+  "delayMs": 120
+ },
+ "frameSize": [
+  320,
+  192
+ ],
+ "pivot": [
+  160,
+  144
+ ],
+ "previewFrame": 5,
+ "image": "Individual_PNG/020_Closing_Wall_Corridor.png",
+ "sheet": "Spritesheets/020_Closing_Wall_Corridor.png",
+ "frames": [
+  {
+   "index": 0,
+   "phase": "idle",
+   "ms": 130,
+   "png": "Animation_Frames/020_Closing_Wall_Corridor/00.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "wall",
+     "x": 44,
+     "y": 96,
+     "w": 40,
+     "h": 48
+    },
+    {
+     "kind": "danger",
+     "x": 56,
+     "y": 81,
+     "w": 16,
+     "h": 15
+    },
+    {
+     "kind": "wall",
+     "x": 140,
+     "y": 60,
+     "w": 40,
+     "h": 84
+    },
+    {
+     "kind": "danger",
+     "x": 152,
+     "y": 45,
+     "w": 16,
+     "h": 15
+    },
+    {
+     "kind": "wall",
+     "x": 236,
+     "y": 110,
+     "w": 40,
+     "h": 34
+    },
+    {
+     "kind": "danger",
+     "x": 248,
+     "y": 95,
+     "w": 16,
+     "h": 15
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "phase": "warning",
+   "ms": 130,
+   "png": "Animation_Frames/020_Closing_Wall_Corridor/01.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "wall",
+     "x": 48,
+     "y": 96,
+     "w": 40,
+     "h": 48
+    },
+    {
+     "kind": "danger",
+     "x": 60,
+     "y": 81,
+     "w": 16,
+     "h": 15
+    },
+    {
+     "kind": "wall",
+     "x": 140,
+     "y": 60,
+     "w": 40,
+     "h": 84
+    },
+    {
+     "kind": "danger",
+     "x": 152,
+     "y": 45,
+     "w": 16,
+     "h": 15
+    },
+    {
+     "kind": "wall",
+     "x": 232,
+     "y": 110,
+     "w": 40,
+     "h": 34
+    },
+    {
+     "kind": "danger",
+     "x": 243,
+     "y": 95,
+     "w": 16,
+     "h": 15
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "phase": "activation",
+   "ms": 130,
+   "png": "Animation_Frames/020_Closing_Wall_Corridor/02.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "wall",
+     "x": 53,
+     "y": 96,
+     "w": 40,
+     "h": 48
+    },
+    {
+     "kind": "danger",
+     "x": 65,
+     "y": 81,
+     "w": 16,
+     "h": 15
+    },
+    {
+     "kind": "wall",
+     "x": 140,
+     "y": 60,
+     "w": 40,
+     "h": 84
+    },
+    {
+     "kind": "danger",
+     "x": 152,
+     "y": 45,
+     "w": 16,
+     "h": 15
+    },
+    {
+     "kind": "wall",
+     "x": 227,
+     "y": 110,
+     "w": 40,
+     "h": 34
+    },
+    {
+     "kind": "danger",
+     "x": 239,
+     "y": 95,
+     "w": 16,
+     "h": 15
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "phase": "movement",
+   "ms": 130,
+   "png": "Animation_Frames/020_Closing_Wall_Corridor/03.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "wall",
+     "x": 57,
+     "y": 96,
+     "w": 40,
+     "h": 48
+    },
+    {
+     "kind": "danger",
+     "x": 69,
+     "y": 81,
+     "w": 16,
+     "h": 15
+    },
+    {
+     "kind": "wall",
+     "x": 140,
+     "y": 60,
+     "w": 40,
+     "h": 84
+    },
+    {
+     "kind": "danger",
+     "x": 152,
+     "y": 45,
+     "w": 16,
+     "h": 15
+    },
+    {
+     "kind": "wall",
+     "x": 223,
+     "y": 110,
+     "w": 40,
+     "h": 34
+    },
+    {
+     "kind": "danger",
+     "x": 235,
+     "y": 95,
+     "w": 16,
+     "h": 15
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "phase": "active",
+   "ms": 130,
+   "png": "Animation_Frames/020_Closing_Wall_Corridor/04.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "wall",
+     "x": 61,
+     "y": 96,
+     "w": 40,
+     "h": 48
+    },
+    {
+     "kind": "danger",
+     "x": 73,
+     "y": 81,
+     "w": 16,
+     "h": 15
+    },
+    {
+     "kind": "wall",
+     "x": 140,
+     "y": 60,
+     "w": 40,
+     "h": 84
+    },
+    {
+     "kind": "danger",
+     "x": 152,
+     "y": 45,
+     "w": 16,
+     "h": 15
+    },
+    {
+     "kind": "wall",
+     "x": 219,
+     "y": 110,
+     "w": 40,
+     "h": 34
+    },
+    {
+     "kind": "danger",
+     "x": 230,
+     "y": 95,
+     "w": 16,
+     "h": 15
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "phase": "attack",
+   "ms": 130,
+   "png": "Animation_Frames/020_Closing_Wall_Corridor/05.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "wall",
+     "x": 66,
+     "y": 96,
+     "w": 40,
+     "h": 48
+    },
+    {
+     "kind": "danger",
+     "x": 78,
+     "y": 81,
+     "w": 16,
+     "h": 15
+    },
+    {
+     "kind": "wall",
+     "x": 140,
+     "y": 60,
+     "w": 40,
+     "h": 84
+    },
+    {
+     "kind": "danger",
+     "x": 152,
+     "y": 45,
+     "w": 16,
+     "h": 15
+    },
+    {
+     "kind": "wall",
+     "x": 214,
+     "y": 110,
+     "w": 40,
+     "h": 34
+    },
+    {
+     "kind": "danger",
+     "x": 226,
+     "y": 95,
+     "w": 16,
+     "h": 15
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "phase": "attack",
+   "ms": 130,
+   "png": "Animation_Frames/020_Closing_Wall_Corridor/06.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "wall",
+     "x": 70,
+     "y": 96,
+     "w": 40,
+     "h": 48
+    },
+    {
+     "kind": "danger",
+     "x": 82,
+     "y": 81,
+     "w": 16,
+     "h": 15
+    },
+    {
+     "kind": "wall",
+     "x": 140,
+     "y": 60,
+     "w": 40,
+     "h": 84
+    },
+    {
+     "kind": "danger",
+     "x": 152,
+     "y": 45,
+     "w": 16,
+     "h": 15
+    },
+    {
+     "kind": "wall",
+     "x": 210,
+     "y": 110,
+     "w": 40,
+     "h": 34
+    },
+    {
+     "kind": "danger",
+     "x": 222,
+     "y": 95,
+     "w": 16,
+     "h": 15
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "phase": "active",
+   "ms": 130,
+   "png": "Animation_Frames/020_Closing_Wall_Corridor/07.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "wall",
+     "x": 75,
+     "y": 96,
+     "w": 40,
+     "h": 48
+    },
+    {
+     "kind": "danger",
+     "x": 86,
+     "y": 81,
+     "w": 16,
+     "h": 15
+    },
+    {
+     "kind": "wall",
+     "x": 140,
+     "y": 60,
+     "w": 40,
+     "h": 84
+    },
+    {
+     "kind": "danger",
+     "x": 152,
+     "y": 45,
+     "w": 16,
+     "h": 15
+    },
+    {
+     "kind": "wall",
+     "x": 205,
+     "y": 110,
+     "w": 40,
+     "h": 34
+    },
+    {
+     "kind": "danger",
+     "x": 217,
+     "y": 95,
+     "w": 16,
+     "h": 15
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "phase": "movement",
+   "ms": 130,
+   "png": "Animation_Frames/020_Closing_Wall_Corridor/08.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "wall",
+     "x": 79,
+     "y": 96,
+     "w": 40,
+     "h": 48
+    },
+    {
+     "kind": "danger",
+     "x": 91,
+     "y": 81,
+     "w": 16,
+     "h": 15
+    },
+    {
+     "kind": "wall",
+     "x": 140,
+     "y": 60,
+     "w": 40,
+     "h": 84
+    },
+    {
+     "kind": "danger",
+     "x": 152,
+     "y": 45,
+     "w": 16,
+     "h": 15
+    },
+    {
+     "kind": "wall",
+     "x": 201,
+     "y": 110,
+     "w": 40,
+     "h": 34
+    },
+    {
+     "kind": "danger",
+     "x": 213,
+     "y": 95,
+     "w": 16,
+     "h": 15
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "phase": "deactivation",
+   "ms": 130,
+   "png": "Animation_Frames/020_Closing_Wall_Corridor/09.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "wall",
+     "x": 83,
+     "y": 96,
+     "w": 40,
+     "h": 48
+    },
+    {
+     "kind": "danger",
+     "x": 95,
+     "y": 81,
+     "w": 16,
+     "h": 15
+    },
+    {
+     "kind": "wall",
+     "x": 140,
+     "y": 60,
+     "w": 40,
+     "h": 84
+    },
+    {
+     "kind": "danger",
+     "x": 152,
+     "y": 45,
+     "w": 16,
+     "h": 15
+    },
+    {
+     "kind": "wall",
+     "x": 197,
+     "y": 110,
+     "w": 40,
+     "h": 34
+    },
+    {
+     "kind": "danger",
+     "x": 209,
+     "y": 95,
+     "w": 16,
+     "h": 15
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "phase": "inactive",
+   "ms": 130,
+   "png": "Animation_Frames/020_Closing_Wall_Corridor/10.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "wall",
+     "x": 88,
+     "y": 96,
+     "w": 40,
+     "h": 48
+    },
+    {
+     "kind": "danger",
+     "x": 99,
+     "y": 81,
+     "w": 16,
+     "h": 15
+    },
+    {
+     "kind": "wall",
+     "x": 140,
+     "y": 60,
+     "w": 40,
+     "h": 84
+    },
+    {
+     "kind": "danger",
+     "x": 152,
+     "y": 45,
+     "w": 16,
+     "h": 15
+    },
+    {
+     "kind": "wall",
+     "x": 192,
+     "y": 110,
+     "w": 40,
+     "h": 34
+    },
+    {
+     "kind": "danger",
+     "x": 204,
+     "y": 95,
+     "w": 16,
+     "h": 15
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "phase": "reset",
+   "ms": 130,
+   "png": "Animation_Frames/020_Closing_Wall_Corridor/11.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "wall",
+     "x": 92,
+     "y": 96,
+     "w": 40,
+     "h": 48
+    },
+    {
+     "kind": "danger",
+     "x": 104,
+     "y": 81,
+     "w": 16,
+     "h": 15
+    },
+    {
+     "kind": "wall",
+     "x": 140,
+     "y": 60,
+     "w": 40,
+     "h": 84
+    },
+    {
+     "kind": "danger",
+     "x": 152,
+     "y": 45,
+     "w": 16,
+     "h": 15
+    },
+    {
+     "kind": "wall",
+     "x": 188,
+     "y": 110,
+     "w": 40,
+     "h": 34
+    },
+    {
+     "kind": "danger",
+     "x": 200,
+     "y": 95,
+     "w": 16,
+     "h": 15
+    }
+   ]
+  }
+ ]
+}

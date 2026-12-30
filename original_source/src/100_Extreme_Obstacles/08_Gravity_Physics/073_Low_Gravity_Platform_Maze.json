@@ -1,0 +1,459 @@
+{
+ "id": 73,
+ "gameID": 223,
+ "name": "Low Gravity Platform Maze",
+ "tier": "Insane",
+ "category": "08_Gravity_Physics",
+ "solution": "Release early under the upper mine.",
+ "activation": "approach",
+ "settings": {
+  "reset": "cycle",
+  "speed": 1,
+  "delayMs": 120
+ },
+ "frameSize": [
+  320,
+  192
+ ],
+ "pivot": [
+  160,
+  144
+ ],
+ "previewFrame": 5,
+ "image": "Individual_PNG/073_Low_Gravity_Platform_Maze.png",
+ "sheet": "Spritesheets/073_Low_Gravity_Platform_Maze.png",
+ "frames": [
+  {
+   "index": 0,
+   "phase": "idle",
+   "ms": 112,
+   "png": "Animation_Frames/073_Low_Gravity_Platform_Maze/00.png",
+   "colliders": [
+    {
+     "kind": "light",
+     "x": 0,
+     "y": 0,
+     "w": 320,
+     "h": 156
+    },
+    {
+     "kind": "solid",
+     "x": 78,
+     "y": 126,
+     "w": 34,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 216,
+     "y": 94,
+     "w": 34,
+     "h": 18
+    },
+    {
+     "kind": "danger",
+     "x": 143,
+     "y": 13,
+     "w": 30,
+     "h": 30
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "phase": "warning",
+   "ms": 112,
+   "png": "Animation_Frames/073_Low_Gravity_Platform_Maze/01.png",
+   "colliders": [
+    {
+     "kind": "light",
+     "x": 0,
+     "y": 0,
+     "w": 320,
+     "h": 156
+    },
+    {
+     "kind": "solid",
+     "x": 78,
+     "y": 126,
+     "w": 34,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 216,
+     "y": 94,
+     "w": 34,
+     "h": 18
+    },
+    {
+     "kind": "danger",
+     "x": 143,
+     "y": 13,
+     "w": 30,
+     "h": 30
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "phase": "activation",
+   "ms": 112,
+   "png": "Animation_Frames/073_Low_Gravity_Platform_Maze/02.png",
+   "colliders": [
+    {
+     "kind": "light",
+     "x": 0,
+     "y": 0,
+     "w": 320,
+     "h": 156
+    },
+    {
+     "kind": "solid",
+     "x": 78,
+     "y": 126,
+     "w": 34,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 216,
+     "y": 94,
+     "w": 34,
+     "h": 18
+    },
+    {
+     "kind": "danger",
+     "x": 143,
+     "y": 13,
+     "w": 30,
+     "h": 30
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "phase": "movement",
+   "ms": 112,
+   "png": "Animation_Frames/073_Low_Gravity_Platform_Maze/03.png",
+   "colliders": [
+    {
+     "kind": "light",
+     "x": 0,
+     "y": 0,
+     "w": 320,
+     "h": 156
+    },
+    {
+     "kind": "solid",
+     "x": 78,
+     "y": 126,
+     "w": 34,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 216,
+     "y": 94,
+     "w": 34,
+     "h": 18
+    },
+    {
+     "kind": "danger",
+     "x": 143,
+     "y": 13,
+     "w": 30,
+     "h": 30
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "phase": "active",
+   "ms": 112,
+   "png": "Animation_Frames/073_Low_Gravity_Platform_Maze/04.png",
+   "colliders": [
+    {
+     "kind": "light",
+     "x": 0,
+     "y": 0,
+     "w": 320,
+     "h": 156
+    },
+    {
+     "kind": "solid",
+     "x": 78,
+     "y": 126,
+     "w": 34,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 216,
+     "y": 94,
+     "w": 34,
+     "h": 18
+    },
+    {
+     "kind": "danger",
+     "x": 143,
+     "y": 13,
+     "w": 30,
+     "h": 30
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "phase": "attack",
+   "ms": 112,
+   "png": "Animation_Frames/073_Low_Gravity_Platform_Maze/05.png",
+   "colliders": [
+    {
+     "kind": "light",
+     "x": 0,
+     "y": 0,
+     "w": 320,
+     "h": 156
+    },
+    {
+     "kind": "solid",
+     "x": 78,
+     "y": 126,
+     "w": 34,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 216,
+     "y": 94,
+     "w": 34,
+     "h": 18
+    },
+    {
+     "kind": "danger",
+     "x": 143,
+     "y": 13,
+     "w": 30,
+     "h": 30
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "phase": "attack",
+   "ms": 112,
+   "png": "Animation_Frames/073_Low_Gravity_Platform_Maze/06.png",
+   "colliders": [
+    {
+     "kind": "light",
+     "x": 0,
+     "y": 0,
+     "w": 320,
+     "h": 156
+    },
+    {
+     "kind": "solid",
+     "x": 78,
+     "y": 126,
+     "w": 34,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 216,
+     "y": 94,
+     "w": 34,
+     "h": 18
+    },
+    {
+     "kind": "danger",
+     "x": 143,
+     "y": 13,
+     "w": 30,
+     "h": 30
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "phase": "active",
+   "ms": 112,
+   "png": "Animation_Frames/073_Low_Gravity_Platform_Maze/07.png",
+   "colliders": [
+    {
+     "kind": "light",
+     "x": 0,
+     "y": 0,
+     "w": 320,
+     "h": 156
+    },
+    {
+     "kind": "solid",
+     "x": 78,
+     "y": 126,
+     "w": 34,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 216,
+     "y": 94,
+     "w": 34,
+     "h": 18
+    },
+    {
+     "kind": "danger",
+     "x": 143,
+     "y": 13,
+     "w": 30,
+     "h": 30
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "phase": "movement",
+   "ms": 112,
+   "png": "Animation_Frames/073_Low_Gravity_Platform_Maze/08.png",
+   "colliders": [
+    {
+     "kind": "light",
+     "x": 0,
+     "y": 0,
+     "w": 320,
+     "h": 156
+    },
+    {
+     "kind": "solid",
+     "x": 78,
+     "y": 126,
+     "w": 34,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 216,
+     "y": 94,
+     "w": 34,
+     "h": 18
+    },
+    {
+     "kind": "danger",
+     "x": 143,
+     "y": 13,
+     "w": 30,
+     "h": 30
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "phase": "deactivation",
+   "ms": 112,
+   "png": "Animation_Frames/073_Low_Gravity_Platform_Maze/09.png",
+   "colliders": [
+    {
+     "kind": "light",
+     "x": 0,
+     "y": 0,
+     "w": 320,
+     "h": 156
+    },
+    {
+     "kind": "solid",
+     "x": 78,
+     "y": 126,
+     "w": 34,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 216,
+     "y": 94,
+     "w": 34,
+     "h": 18
+    },
+    {
+     "kind": "danger",
+     "x": 143,
+     "y": 13,
+     "w": 30,
+     "h": 30
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "phase": "inactive",
+   "ms": 112,
+   "png": "Animation_Frames/073_Low_Gravity_Platform_Maze/10.png",
+   "colliders": [
+    {
+     "kind": "light",
+     "x": 0,
+     "y": 0,
+     "w": 320,
+     "h": 156
+    },
+    {
+     "kind": "solid",
+     "x": 78,
+     "y": 126,
+     "w": 34,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 216,
+     "y": 94,
+     "w": 34,
+     "h": 18
+    },
+    {
+     "kind": "danger",
+     "x": 143,
+     "y": 13,
+     "w": 30,
+     "h": 30
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "phase": "reset",
+   "ms": 112,
+   "png": "Animation_Frames/073_Low_Gravity_Platform_Maze/11.png",
+   "colliders": [
+    {
+     "kind": "light",
+     "x": 0,
+     "y": 0,
+     "w": 320,
+     "h": 156
+    },
+    {
+     "kind": "solid",
+     "x": 78,
+     "y": 126,
+     "w": 34,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 216,
+     "y": 94,
+     "w": 34,
+     "h": 18
+    },
+    {
+     "kind": "danger",
+     "x": 143,
+     "y": 13,
+     "w": 30,
+     "h": 30
+    }
+   ]
+  }
+ ]
+}

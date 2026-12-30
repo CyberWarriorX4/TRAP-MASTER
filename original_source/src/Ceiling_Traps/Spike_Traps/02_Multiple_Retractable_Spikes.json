@@ -1,0 +1,333 @@
+{
+ "id": 2,
+ "name": "Multiple Retractable Spikes",
+ "image": "Spike_Traps/02_Multiple_Retractable_Spikes.png",
+ "sheet": "Animation_Frames/02_Multiple_Retractable_Spikes/02_Multiple_Retractable_Spikes_sheet.png",
+ "previewFrame": 2,
+ "frameSize": [
+  128,
+  128
+ ],
+ "pivot": [
+  64,
+  0
+ ],
+ "frames": [
+  {
+   "index": 0,
+   "phase": "idle",
+   "ms": 100,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "polygon",
+     "points": [
+      [
+       17,
+       32
+      ],
+      [
+       39,
+       32
+      ],
+      [
+       28,
+       42
+      ]
+     ]
+    },
+    {
+     "kind": "damage",
+     "shape": "polygon",
+     "points": [
+      [
+       41,
+       32
+      ],
+      [
+       63,
+       32
+      ],
+      [
+       52,
+       42
+      ]
+     ]
+    },
+    {
+     "kind": "damage",
+     "shape": "polygon",
+     "points": [
+      [
+       65,
+       32
+      ],
+      [
+       87,
+       32
+      ],
+      [
+       76,
+       42
+      ]
+     ]
+    },
+    {
+     "kind": "damage",
+     "shape": "polygon",
+     "points": [
+      [
+       89,
+       32
+      ],
+      [
+       111,
+       32
+      ],
+      [
+       100,
+       42
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "phase": "activation",
+   "ms": 100,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "polygon",
+     "points": [
+      [
+       17,
+       32
+      ],
+      [
+       39,
+       32
+      ],
+      [
+       28,
+       76
+      ]
+     ]
+    },
+    {
+     "kind": "damage",
+     "shape": "polygon",
+     "points": [
+      [
+       41,
+       32
+      ],
+      [
+       63,
+       32
+      ],
+      [
+       52,
+       76
+      ]
+     ]
+    },
+    {
+     "kind": "damage",
+     "shape": "polygon",
+     "points": [
+      [
+       65,
+       32
+      ],
+      [
+       87,
+       32
+      ],
+      [
+       76,
+       76
+      ]
+     ]
+    },
+    {
+     "kind": "damage",
+     "shape": "polygon",
+     "points": [
+      [
+       89,
+       32
+      ],
+      [
+       111,
+       32
+      ],
+      [
+       100,
+       76
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "phase": "attack",
+   "ms": 100,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "polygon",
+     "points": [
+      [
+       17,
+       32
+      ],
+      [
+       39,
+       32
+      ],
+      [
+       28,
+       106
+      ]
+     ]
+    },
+    {
+     "kind": "damage",
+     "shape": "polygon",
+     "points": [
+      [
+       41,
+       32
+      ],
+      [
+       63,
+       32
+      ],
+      [
+       52,
+       106
+      ]
+     ]
+    },
+    {
+     "kind": "damage",
+     "shape": "polygon",
+     "points": [
+      [
+       65,
+       32
+      ],
+      [
+       87,
+       32
+      ],
+      [
+       76,
+       106
+      ]
+     ]
+    },
+    {
+     "kind": "damage",
+     "shape": "polygon",
+     "points": [
+      [
+       89,
+       32
+      ],
+      [
+       111,
+       32
+      ],
+      [
+       100,
+       106
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "phase": "deactivation",
+   "ms": 100,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "polygon",
+     "points": [
+      [
+       17,
+       32
+      ],
+      [
+       39,
+       32
+      ],
+      [
+       28,
+       64
+      ]
+     ]
+    },
+    {
+     "kind": "damage",
+     "shape": "polygon",
+     "points": [
+      [
+       41,
+       32
+      ],
+      [
+       63,
+       32
+      ],
+      [
+       52,
+       64
+      ]
+     ]
+    },
+    {
+     "kind": "damage",
+     "shape": "polygon",
+     "points": [
+      [
+       65,
+       32
+      ],
+      [
+       87,
+       32
+      ],
+      [
+       76,
+       64
+      ]
+     ]
+    },
+    {
+     "kind": "damage",
+     "shape": "polygon",
+     "points": [
+      [
+       89,
+       32
+      ],
+      [
+       111,
+       32
+      ],
+      [
+       100,
+       64
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

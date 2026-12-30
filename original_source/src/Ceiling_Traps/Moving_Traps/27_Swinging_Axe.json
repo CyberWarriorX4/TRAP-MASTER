@@ -1,0 +1,137 @@
+{
+ "id": 27,
+ "name": "Swinging Axe",
+ "image": "Moving_Traps/27_Swinging_Axe.png",
+ "sheet": "Animation_Frames/27_Swinging_Axe/27_Swinging_Axe_sheet.png",
+ "previewFrame": 4,
+ "frameSize": [
+  128,
+  128
+ ],
+ "pivot": [
+  64,
+  0
+ ],
+ "frames": [
+  {
+   "index": 0,
+   "phase": "idle",
+   "ms": 80,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "rect",
+     "x": 50,
+     "y": 74,
+     "w": 28,
+     "h": 24
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "phase": "activation",
+   "ms": 80,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "rect",
+     "x": 76,
+     "y": 68,
+     "w": 28,
+     "h": 24
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "phase": "movement",
+   "ms": 80,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "rect",
+     "x": 86,
+     "y": 62,
+     "w": 28,
+     "h": 24
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "phase": "movement",
+   "ms": 80,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "rect",
+     "x": 76,
+     "y": 68,
+     "w": 28,
+     "h": 24
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "phase": "attack",
+   "ms": 80,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "rect",
+     "x": 50,
+     "y": 74,
+     "w": 28,
+     "h": 24
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "phase": "attack",
+   "ms": 80,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "rect",
+     "x": 24,
+     "y": 68,
+     "w": 28,
+     "h": 24
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "phase": "retraction",
+   "ms": 80,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "rect",
+     "x": 14,
+     "y": 62,
+     "w": 28,
+     "h": 24
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "phase": "deactivation",
+   "ms": 80,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "rect",
+     "x": 24,
+     "y": 68,
+     "w": 28,
+     "h": 24
+    }
+   ]
+  }
+ ]
+}

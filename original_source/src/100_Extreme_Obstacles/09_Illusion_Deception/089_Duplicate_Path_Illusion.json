@@ -1,0 +1,459 @@
+{
+ "id": 89,
+ "gameID": 239,
+ "name": "Duplicate Path Illusion",
+ "tier": "Impossible",
+ "category": "09_Illusion_Deception",
+ "solution": "Use the lower set of pads.",
+ "activation": "approach",
+ "settings": {
+  "reset": "cycle",
+  "speed": 1,
+  "delayMs": 120
+ },
+ "frameSize": [
+  320,
+  192
+ ],
+ "pivot": [
+  160,
+  144
+ ],
+ "previewFrame": 5,
+ "image": "Individual_PNG/089_Duplicate_Path_Illusion.png",
+ "sheet": "Spritesheets/089_Duplicate_Path_Illusion.png",
+ "frames": [
+  {
+   "index": 0,
+   "phase": "idle",
+   "ms": 106,
+   "png": "Animation_Frames/089_Duplicate_Path_Illusion/00.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 20,
+     "y": 130,
+     "w": 36,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 102,
+     "y": 108,
+     "w": 36,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 184,
+     "y": 130,
+     "w": 36,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 266,
+     "y": 108,
+     "w": 36,
+     "h": 18
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "phase": "warning",
+   "ms": 106,
+   "png": "Animation_Frames/089_Duplicate_Path_Illusion/01.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 20,
+     "y": 130,
+     "w": 36,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 102,
+     "y": 108,
+     "w": 36,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 184,
+     "y": 130,
+     "w": 36,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 266,
+     "y": 108,
+     "w": 36,
+     "h": 18
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "phase": "activation",
+   "ms": 106,
+   "png": "Animation_Frames/089_Duplicate_Path_Illusion/02.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 20,
+     "y": 130,
+     "w": 36,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 102,
+     "y": 108,
+     "w": 36,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 184,
+     "y": 130,
+     "w": 36,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 266,
+     "y": 108,
+     "w": 36,
+     "h": 18
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "phase": "movement",
+   "ms": 106,
+   "png": "Animation_Frames/089_Duplicate_Path_Illusion/03.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 20,
+     "y": 130,
+     "w": 36,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 102,
+     "y": 108,
+     "w": 36,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 184,
+     "y": 130,
+     "w": 36,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 266,
+     "y": 108,
+     "w": 36,
+     "h": 18
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "phase": "active",
+   "ms": 106,
+   "png": "Animation_Frames/089_Duplicate_Path_Illusion/04.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 20,
+     "y": 130,
+     "w": 36,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 102,
+     "y": 108,
+     "w": 36,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 184,
+     "y": 130,
+     "w": 36,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 266,
+     "y": 108,
+     "w": 36,
+     "h": 18
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "phase": "attack",
+   "ms": 106,
+   "png": "Animation_Frames/089_Duplicate_Path_Illusion/05.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 20,
+     "y": 130,
+     "w": 36,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 102,
+     "y": 108,
+     "w": 36,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 184,
+     "y": 130,
+     "w": 36,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 266,
+     "y": 108,
+     "w": 36,
+     "h": 18
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "phase": "attack",
+   "ms": 106,
+   "png": "Animation_Frames/089_Duplicate_Path_Illusion/06.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 20,
+     "y": 130,
+     "w": 36,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 102,
+     "y": 108,
+     "w": 36,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 184,
+     "y": 130,
+     "w": 36,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 266,
+     "y": 108,
+     "w": 36,
+     "h": 18
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "phase": "active",
+   "ms": 106,
+   "png": "Animation_Frames/089_Duplicate_Path_Illusion/07.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 20,
+     "y": 130,
+     "w": 36,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 102,
+     "y": 108,
+     "w": 36,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 184,
+     "y": 130,
+     "w": 36,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 266,
+     "y": 108,
+     "w": 36,
+     "h": 18
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "phase": "movement",
+   "ms": 106,
+   "png": "Animation_Frames/089_Duplicate_Path_Illusion/08.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 20,
+     "y": 130,
+     "w": 36,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 102,
+     "y": 108,
+     "w": 36,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 184,
+     "y": 130,
+     "w": 36,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 266,
+     "y": 108,
+     "w": 36,
+     "h": 18
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "phase": "deactivation",
+   "ms": 106,
+   "png": "Animation_Frames/089_Duplicate_Path_Illusion/09.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 20,
+     "y": 130,
+     "w": 36,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 102,
+     "y": 108,
+     "w": 36,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 184,
+     "y": 130,
+     "w": 36,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 266,
+     "y": 108,
+     "w": 36,
+     "h": 18
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "phase": "inactive",
+   "ms": 106,
+   "png": "Animation_Frames/089_Duplicate_Path_Illusion/10.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 20,
+     "y": 130,
+     "w": 36,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 102,
+     "y": 108,
+     "w": 36,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 184,
+     "y": 130,
+     "w": 36,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 266,
+     "y": 108,
+     "w": 36,
+     "h": 18
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "phase": "reset",
+   "ms": 106,
+   "png": "Animation_Frames/089_Duplicate_Path_Illusion/11.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 20,
+     "y": 130,
+     "w": 36,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 102,
+     "y": 108,
+     "w": 36,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 184,
+     "y": 130,
+     "w": 36,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 266,
+     "y": 108,
+     "w": 36,
+     "h": 18
+    }
+   ]
+  }
+ ]
+}

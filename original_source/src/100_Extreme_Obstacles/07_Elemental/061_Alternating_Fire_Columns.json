@@ -1,0 +1,543 @@
+{
+ "id": 61,
+ "gameID": 211,
+ "name": "Alternating Fire Columns",
+ "tier": "Insane",
+ "category": "07_Elemental",
+ "solution": "Cross on alternating low jets.",
+ "activation": "approach",
+ "settings": {
+  "reset": "cycle",
+  "speed": 1,
+  "delayMs": 120
+ },
+ "frameSize": [
+  320,
+  192
+ ],
+ "pivot": [
+  160,
+  144
+ ],
+ "previewFrame": 5,
+ "image": "Individual_PNG/061_Alternating_Fire_Columns.png",
+ "sheet": "Spritesheets/061_Alternating_Fire_Columns.png",
+ "frames": [
+  {
+   "index": 0,
+   "phase": "idle",
+   "ms": 112,
+   "png": "Animation_Frames/061_Alternating_Fire_Columns/00.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 30,
+     "y": 134,
+     "w": 33,
+     "h": 8
+    },
+    {
+     "kind": "danger",
+     "x": 106,
+     "y": 134,
+     "w": 33,
+     "h": 8
+    },
+    {
+     "kind": "danger",
+     "x": 182,
+     "y": 134,
+     "w": 33,
+     "h": 8
+    },
+    {
+     "kind": "danger",
+     "x": 258,
+     "y": 134,
+     "w": 33,
+     "h": 8
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "phase": "warning",
+   "ms": 112,
+   "png": "Animation_Frames/061_Alternating_Fire_Columns/01.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 30,
+     "y": 100,
+     "w": 33,
+     "h": 35
+    },
+    {
+     "kind": "danger",
+     "x": 106,
+     "y": 134,
+     "w": 33,
+     "h": 8
+    },
+    {
+     "kind": "danger",
+     "x": 182,
+     "y": 100,
+     "w": 33,
+     "h": 35
+    },
+    {
+     "kind": "danger",
+     "x": 258,
+     "y": 134,
+     "w": 33,
+     "h": 8
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "phase": "activation",
+   "ms": 112,
+   "png": "Animation_Frames/061_Alternating_Fire_Columns/02.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 30,
+     "y": 76,
+     "w": 33,
+     "h": 55
+    },
+    {
+     "kind": "danger",
+     "x": 106,
+     "y": 134,
+     "w": 33,
+     "h": 8
+    },
+    {
+     "kind": "danger",
+     "x": 182,
+     "y": 76,
+     "w": 33,
+     "h": 55
+    },
+    {
+     "kind": "danger",
+     "x": 258,
+     "y": 134,
+     "w": 33,
+     "h": 8
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "phase": "movement",
+   "ms": 112,
+   "png": "Animation_Frames/061_Alternating_Fire_Columns/03.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 30,
+     "y": 67,
+     "w": 33,
+     "h": 63
+    },
+    {
+     "kind": "danger",
+     "x": 106,
+     "y": 134,
+     "w": 33,
+     "h": 8
+    },
+    {
+     "kind": "danger",
+     "x": 182,
+     "y": 67,
+     "w": 33,
+     "h": 63
+    },
+    {
+     "kind": "danger",
+     "x": 258,
+     "y": 134,
+     "w": 33,
+     "h": 8
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "phase": "active",
+   "ms": 112,
+   "png": "Animation_Frames/061_Alternating_Fire_Columns/04.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 30,
+     "y": 76,
+     "w": 33,
+     "h": 55
+    },
+    {
+     "kind": "danger",
+     "x": 106,
+     "y": 134,
+     "w": 33,
+     "h": 8
+    },
+    {
+     "kind": "danger",
+     "x": 182,
+     "y": 76,
+     "w": 33,
+     "h": 55
+    },
+    {
+     "kind": "danger",
+     "x": 258,
+     "y": 134,
+     "w": 33,
+     "h": 8
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "phase": "attack",
+   "ms": 112,
+   "png": "Animation_Frames/061_Alternating_Fire_Columns/05.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 30,
+     "y": 100,
+     "w": 33,
+     "h": 35
+    },
+    {
+     "kind": "danger",
+     "x": 106,
+     "y": 134,
+     "w": 33,
+     "h": 8
+    },
+    {
+     "kind": "danger",
+     "x": 182,
+     "y": 100,
+     "w": 33,
+     "h": 35
+    },
+    {
+     "kind": "danger",
+     "x": 258,
+     "y": 134,
+     "w": 33,
+     "h": 8
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "phase": "attack",
+   "ms": 112,
+   "png": "Animation_Frames/061_Alternating_Fire_Columns/06.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 30,
+     "y": 134,
+     "w": 33,
+     "h": 8
+    },
+    {
+     "kind": "danger",
+     "x": 106,
+     "y": 134,
+     "w": 33,
+     "h": 8
+    },
+    {
+     "kind": "danger",
+     "x": 182,
+     "y": 134,
+     "w": 33,
+     "h": 8
+    },
+    {
+     "kind": "danger",
+     "x": 258,
+     "y": 134,
+     "w": 33,
+     "h": 8
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "phase": "active",
+   "ms": 112,
+   "png": "Animation_Frames/061_Alternating_Fire_Columns/07.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 30,
+     "y": 134,
+     "w": 33,
+     "h": 8
+    },
+    {
+     "kind": "danger",
+     "x": 106,
+     "y": 100,
+     "w": 33,
+     "h": 35
+    },
+    {
+     "kind": "danger",
+     "x": 182,
+     "y": 134,
+     "w": 33,
+     "h": 8
+    },
+    {
+     "kind": "danger",
+     "x": 258,
+     "y": 100,
+     "w": 33,
+     "h": 35
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "phase": "movement",
+   "ms": 112,
+   "png": "Animation_Frames/061_Alternating_Fire_Columns/08.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 30,
+     "y": 134,
+     "w": 33,
+     "h": 8
+    },
+    {
+     "kind": "danger",
+     "x": 106,
+     "y": 76,
+     "w": 33,
+     "h": 55
+    },
+    {
+     "kind": "danger",
+     "x": 182,
+     "y": 134,
+     "w": 33,
+     "h": 8
+    },
+    {
+     "kind": "danger",
+     "x": 258,
+     "y": 76,
+     "w": 33,
+     "h": 55
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "phase": "deactivation",
+   "ms": 112,
+   "png": "Animation_Frames/061_Alternating_Fire_Columns/09.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 30,
+     "y": 134,
+     "w": 33,
+     "h": 8
+    },
+    {
+     "kind": "danger",
+     "x": 106,
+     "y": 67,
+     "w": 33,
+     "h": 63
+    },
+    {
+     "kind": "danger",
+     "x": 182,
+     "y": 134,
+     "w": 33,
+     "h": 8
+    },
+    {
+     "kind": "danger",
+     "x": 258,
+     "y": 67,
+     "w": 33,
+     "h": 63
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "phase": "inactive",
+   "ms": 112,
+   "png": "Animation_Frames/061_Alternating_Fire_Columns/10.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 30,
+     "y": 134,
+     "w": 33,
+     "h": 8
+    },
+    {
+     "kind": "danger",
+     "x": 106,
+     "y": 76,
+     "w": 33,
+     "h": 55
+    },
+    {
+     "kind": "danger",
+     "x": 182,
+     "y": 134,
+     "w": 33,
+     "h": 8
+    },
+    {
+     "kind": "danger",
+     "x": 258,
+     "y": 76,
+     "w": 33,
+     "h": 55
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "phase": "reset",
+   "ms": 112,
+   "png": "Animation_Frames/061_Alternating_Fire_Columns/11.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 30,
+     "y": 134,
+     "w": 33,
+     "h": 8
+    },
+    {
+     "kind": "danger",
+     "x": 106,
+     "y": 100,
+     "w": 33,
+     "h": 35
+    },
+    {
+     "kind": "danger",
+     "x": 182,
+     "y": 134,
+     "w": 33,
+     "h": 8
+    },
+    {
+     "kind": "danger",
+     "x": 258,
+     "y": 100,
+     "w": 33,
+     "h": 35
+    }
+   ]
+  }
+ ]
+}

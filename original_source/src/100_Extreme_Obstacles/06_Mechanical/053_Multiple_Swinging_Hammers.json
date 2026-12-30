@@ -1,0 +1,375 @@
+{
+ "id": 53,
+ "gameID": 203,
+ "name": "Multiple Swinging Hammers",
+ "tier": "Nightmare",
+ "category": "06_Mechanical",
+ "solution": "Run under the backswing.",
+ "activation": "approach",
+ "settings": {
+  "reset": "cycle",
+  "speed": 1,
+  "delayMs": 120
+ },
+ "frameSize": [
+  320,
+  192
+ ],
+ "pivot": [
+  160,
+  144
+ ],
+ "previewFrame": 5,
+ "image": "Individual_PNG/053_Multiple_Swinging_Hammers.png",
+ "sheet": "Spritesheets/053_Multiple_Swinging_Hammers.png",
+ "frames": [
+  {
+   "index": 0,
+   "phase": "idle",
+   "ms": 118,
+   "png": "Animation_Frames/053_Multiple_Swinging_Hammers/00.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 53,
+     "y": 87,
+     "w": 35,
+     "h": 35
+    },
+    {
+     "kind": "danger",
+     "x": 232,
+     "y": 87,
+     "w": 35,
+     "h": 35
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "phase": "warning",
+   "ms": 118,
+   "png": "Animation_Frames/053_Multiple_Swinging_Hammers/01.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 71,
+     "y": 100,
+     "w": 35,
+     "h": 35
+    },
+    {
+     "kind": "danger",
+     "x": 250,
+     "y": 40,
+     "w": 35,
+     "h": 35
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "phase": "activation",
+   "ms": 118,
+   "png": "Animation_Frames/053_Multiple_Swinging_Hammers/02.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 89,
+     "y": 84,
+     "w": 35,
+     "h": 35
+    },
+    {
+     "kind": "danger",
+     "x": 233,
+     "y": 84,
+     "w": 35,
+     "h": 35
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "phase": "movement",
+   "ms": 118,
+   "png": "Animation_Frames/053_Multiple_Swinging_Hammers/03.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 102,
+     "y": 54,
+     "w": 35,
+     "h": 35
+    },
+    {
+     "kind": "danger",
+     "x": 197,
+     "y": 87,
+     "w": 35,
+     "h": 35
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "phase": "active",
+   "ms": 118,
+   "png": "Animation_Frames/053_Multiple_Swinging_Hammers/04.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 106,
+     "y": 40,
+     "w": 35,
+     "h": 35
+    },
+    {
+     "kind": "danger",
+     "x": 178,
+     "y": 40,
+     "w": 35,
+     "h": 35
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "phase": "attack",
+   "ms": 118,
+   "png": "Animation_Frames/053_Multiple_Swinging_Hammers/05.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 101,
+     "y": 57,
+     "w": 35,
+     "h": 35
+    },
+    {
+     "kind": "danger",
+     "x": 196,
+     "y": 84,
+     "w": 35,
+     "h": 35
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "phase": "attack",
+   "ms": 118,
+   "png": "Animation_Frames/053_Multiple_Swinging_Hammers/06.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 88,
+     "y": 87,
+     "w": 35,
+     "h": 35
+    },
+    {
+     "kind": "danger",
+     "x": 232,
+     "y": 87,
+     "w": 35,
+     "h": 35
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "phase": "active",
+   "ms": 118,
+   "png": "Animation_Frames/053_Multiple_Swinging_Hammers/07.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 69,
+     "y": 100,
+     "w": 35,
+     "h": 35
+    },
+    {
+     "kind": "danger",
+     "x": 250,
+     "y": 40,
+     "w": 35,
+     "h": 35
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "phase": "movement",
+   "ms": 118,
+   "png": "Animation_Frames/053_Multiple_Swinging_Hammers/08.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 52,
+     "y": 84,
+     "w": 35,
+     "h": 35
+    },
+    {
+     "kind": "danger",
+     "x": 233,
+     "y": 84,
+     "w": 35,
+     "h": 35
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "phase": "deactivation",
+   "ms": 118,
+   "png": "Animation_Frames/053_Multiple_Swinging_Hammers/09.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 39,
+     "y": 54,
+     "w": 35,
+     "h": 35
+    },
+    {
+     "kind": "danger",
+     "x": 197,
+     "y": 87,
+     "w": 35,
+     "h": 35
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "phase": "inactive",
+   "ms": 118,
+   "png": "Animation_Frames/053_Multiple_Swinging_Hammers/10.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 34,
+     "y": 40,
+     "w": 35,
+     "h": 35
+    },
+    {
+     "kind": "danger",
+     "x": 178,
+     "y": 40,
+     "w": 35,
+     "h": 35
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "phase": "reset",
+   "ms": 118,
+   "png": "Animation_Frames/053_Multiple_Swinging_Hammers/11.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 40,
+     "y": 57,
+     "w": 35,
+     "h": 35
+    },
+    {
+     "kind": "danger",
+     "x": 196,
+     "y": 84,
+     "w": 35,
+     "h": 35
+    }
+   ]
+  }
+ ]
+}

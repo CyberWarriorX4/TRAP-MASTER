@@ -1,0 +1,206 @@
+{
+ "id": 22,
+ "name": "Low Gravity Jump",
+ "category": "Gravity_Physics",
+ "tier": "Nightmare",
+ "solution": "Release early in the feather field.",
+ "image": "Individual_PNG/22_Low_Gravity_Jump.png",
+ "sheet": "Spritesheets/22_Low_Gravity_Jump.png",
+ "frameSize": [
+  320,
+  192
+ ],
+ "previewFrame": 4,
+ "pivot": [
+  160,
+  144
+ ],
+ "activation": "approach within 232 px of centre",
+ "settings": {
+  "speed": 1,
+  "delayMs": 125,
+  "reset": "cycle"
+ },
+ "frames": [
+  {
+   "index": 0,
+   "phase": "idle",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "light",
+     "x": 0,
+     "y": 0,
+     "w": 320,
+     "h": 192
+    }
+   ],
+   "png": "Animation_Frames/22_Low_Gravity_Jump/00.png"
+  },
+  {
+   "index": 1,
+   "phase": "activation",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "light",
+     "x": 0,
+     "y": 0,
+     "w": 320,
+     "h": 192
+    }
+   ],
+   "png": "Animation_Frames/22_Low_Gravity_Jump/01.png"
+  },
+  {
+   "index": 2,
+   "phase": "movement",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "light",
+     "x": 0,
+     "y": 0,
+     "w": 320,
+     "h": 192
+    }
+   ],
+   "png": "Animation_Frames/22_Low_Gravity_Jump/02.png"
+  },
+  {
+   "index": 3,
+   "phase": "movement",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "light",
+     "x": 0,
+     "y": 0,
+     "w": 320,
+     "h": 192
+    }
+   ],
+   "png": "Animation_Frames/22_Low_Gravity_Jump/03.png"
+  },
+  {
+   "index": 4,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "light",
+     "x": 0,
+     "y": 0,
+     "w": 320,
+     "h": 192
+    }
+   ],
+   "png": "Animation_Frames/22_Low_Gravity_Jump/04.png"
+  },
+  {
+   "index": 5,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "light",
+     "x": 0,
+     "y": 0,
+     "w": 320,
+     "h": 192
+    }
+   ],
+   "png": "Animation_Frames/22_Low_Gravity_Jump/05.png"
+  },
+  {
+   "index": 6,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "light",
+     "x": 0,
+     "y": 0,
+     "w": 320,
+     "h": 192
+    }
+   ],
+   "png": "Animation_Frames/22_Low_Gravity_Jump/06.png"
+  },
+  {
+   "index": 7,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "light",
+     "x": 0,
+     "y": 0,
+     "w": 320,
+     "h": 192
+    }
+   ],
+   "png": "Animation_Frames/22_Low_Gravity_Jump/07.png"
+  },
+  {
+   "index": 8,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "light",
+     "x": 0,
+     "y": 0,
+     "w": 320,
+     "h": 192
+    }
+   ],
+   "png": "Animation_Frames/22_Low_Gravity_Jump/08.png"
+  },
+  {
+   "index": 9,
+   "phase": "inactive",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "light",
+     "x": 0,
+     "y": 0,
+     "w": 320,
+     "h": 192
+    }
+   ],
+   "png": "Animation_Frames/22_Low_Gravity_Jump/09.png"
+  },
+  {
+   "index": 10,
+   "phase": "inactive",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "light",
+     "x": 0,
+     "y": 0,
+     "w": 320,
+     "h": 192
+    }
+   ],
+   "png": "Animation_Frames/22_Low_Gravity_Jump/10.png"
+  },
+  {
+   "index": 11,
+   "phase": "reset",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "light",
+     "x": 0,
+     "y": 0,
+     "w": 320,
+     "h": 192
+    }
+   ],
+   "png": "Animation_Frames/22_Low_Gravity_Jump/11.png"
+  }
+ ]
+}

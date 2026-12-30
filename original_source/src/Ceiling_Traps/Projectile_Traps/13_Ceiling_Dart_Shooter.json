@@ -1,0 +1,265 @@
+{
+ "id": 13,
+ "name": "Ceiling Dart Shooter",
+ "image": "Projectile_Traps/13_Ceiling_Dart_Shooter.png",
+ "sheet": "Animation_Frames/13_Ceiling_Dart_Shooter/13_Ceiling_Dart_Shooter_sheet.png",
+ "previewFrame": 2,
+ "frameSize": [
+  128,
+  128
+ ],
+ "pivot": [
+  64,
+  0
+ ],
+ "frames": [
+  {
+   "index": 0,
+   "phase": "idle",
+   "ms": 80,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "rect",
+     "x": 22,
+     "y": 26,
+     "w": 12,
+     "h": 36
+    },
+    {
+     "kind": "damage",
+     "shape": "rect",
+     "x": 58,
+     "y": 35,
+     "w": 12,
+     "h": 36
+    },
+    {
+     "kind": "damage",
+     "shape": "rect",
+     "x": 94,
+     "y": 65,
+     "w": 12,
+     "h": 36
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "phase": "activation",
+   "ms": 80,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "rect",
+     "x": 22,
+     "y": 29,
+     "w": 12,
+     "h": 36
+    },
+    {
+     "kind": "damage",
+     "shape": "rect",
+     "x": 58,
+     "y": 48,
+     "w": 12,
+     "h": 36
+    },
+    {
+     "kind": "damage",
+     "shape": "rect",
+     "x": 94,
+     "y": 82,
+     "w": 12,
+     "h": 36
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "phase": "movement",
+   "ms": 80,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "rect",
+     "x": 22,
+     "y": 35,
+     "w": 12,
+     "h": 36
+    },
+    {
+     "kind": "damage",
+     "shape": "rect",
+     "x": 58,
+     "y": 65,
+     "w": 12,
+     "h": 36
+    },
+    {
+     "kind": "damage",
+     "shape": "rect",
+     "x": 94,
+     "y": 68,
+     "w": 12,
+     "h": 36
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "phase": "movement",
+   "ms": 80,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "rect",
+     "x": 22,
+     "y": 48,
+     "w": 12,
+     "h": 36
+    },
+    {
+     "kind": "damage",
+     "shape": "rect",
+     "x": 58,
+     "y": 82,
+     "w": 12,
+     "h": 36
+    },
+    {
+     "kind": "damage",
+     "shape": "rect",
+     "x": 94,
+     "y": 39,
+     "w": 12,
+     "h": 36
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "phase": "attack",
+   "ms": 80,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "rect",
+     "x": 22,
+     "y": 65,
+     "w": 12,
+     "h": 36
+    },
+    {
+     "kind": "damage",
+     "shape": "rect",
+     "x": 58,
+     "y": 68,
+     "w": 12,
+     "h": 36
+    },
+    {
+     "kind": "damage",
+     "shape": "rect",
+     "x": 94,
+     "y": 26,
+     "w": 12,
+     "h": 36
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "phase": "attack",
+   "ms": 80,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "rect",
+     "x": 22,
+     "y": 82,
+     "w": 12,
+     "h": 36
+    },
+    {
+     "kind": "damage",
+     "shape": "rect",
+     "x": 58,
+     "y": 39,
+     "w": 12,
+     "h": 36
+    },
+    {
+     "kind": "damage",
+     "shape": "rect",
+     "x": 94,
+     "y": 29,
+     "w": 12,
+     "h": 36
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "phase": "retraction",
+   "ms": 80,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "rect",
+     "x": 22,
+     "y": 68,
+     "w": 12,
+     "h": 36
+    },
+    {
+     "kind": "damage",
+     "shape": "rect",
+     "x": 58,
+     "y": 26,
+     "w": 12,
+     "h": 36
+    },
+    {
+     "kind": "damage",
+     "shape": "rect",
+     "x": 94,
+     "y": 35,
+     "w": 12,
+     "h": 36
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "phase": "deactivation",
+   "ms": 80,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "rect",
+     "x": 22,
+     "y": 39,
+     "w": 12,
+     "h": 36
+    },
+    {
+     "kind": "damage",
+     "shape": "rect",
+     "x": 58,
+     "y": 29,
+     "w": 12,
+     "h": 36
+    },
+    {
+     "kind": "damage",
+     "shape": "rect",
+     "x": 94,
+     "y": 48,
+     "w": 12,
+     "h": 36
+    }
+   ]
+  }
+ ]
+}

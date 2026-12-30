@@ -1,0 +1,129 @@
+{
+ "id": 26,
+ "name": "Swinging Spiked Ball",
+ "image": "Moving_Traps/26_Swinging_Spiked_Ball.png",
+ "sheet": "Animation_Frames/26_Swinging_Spiked_Ball/26_Swinging_Spiked_Ball_sheet.png",
+ "previewFrame": 1,
+ "frameSize": [
+  128,
+  128
+ ],
+ "pivot": [
+  64,
+  0
+ ],
+ "frames": [
+  {
+   "index": 0,
+   "phase": "idle",
+   "ms": 80,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "circle",
+     "x": 64,
+     "y": 86,
+     "r": 18
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "phase": "activation",
+   "ms": 80,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "circle",
+     "x": 90,
+     "y": 80,
+     "r": 18
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "phase": "movement",
+   "ms": 80,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "circle",
+     "x": 100,
+     "y": 74,
+     "r": 18
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "phase": "movement",
+   "ms": 80,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "circle",
+     "x": 90,
+     "y": 80,
+     "r": 18
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "phase": "attack",
+   "ms": 80,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "circle",
+     "x": 64,
+     "y": 86,
+     "r": 18
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "phase": "attack",
+   "ms": 80,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "circle",
+     "x": 38,
+     "y": 80,
+     "r": 18
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "phase": "retraction",
+   "ms": 80,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "circle",
+     "x": 28,
+     "y": 74,
+     "r": 18
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "phase": "deactivation",
+   "ms": 80,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "circle",
+     "x": 38,
+     "y": 80,
+     "r": 18
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+module.exports=async({page,baseURL,outputDir})=>{
+ const fs=require('fs'),out=[]
+ const check=async(name,expr)=>{
+ const ok=await page.evaluate(expr)
+ out.push([name,ok]);fs.writeFileSync(outputDir+'/log.json',JSON.stringify(out))
+ if(!ok)throw Error(name)
+ }
+ const shot=name=>page.screenshot({path:outputDir+'/'+name+'.png'})
+ await page.setViewportSize({width:1366,height:768});await page.goto(baseURL)
+ await page.click('nav .gold')
+ await page.waitForTimeout(800)
+ await check('pc auto',"!phoneDisplay()&&!!document.fullscreenElement")
+ await check('prefetch',"mountedScene?.id===0&&warmScenes.get(1)?.ready===true")
+ await page.evaluate('p.x=end;p.y=tiles.at(-1).y;p.on=true;tick(1/120)')
+ await page.waitForSelector('[data-screen=result] .gold')
+ await page.evaluate("document.querySelector('[data-screen=result] .gold').click()")
+ await check('synchronous swap',"mountedScene?.id===1&&mountedScene.im.isConnected&&mountedScene.im.naturalWidth>3")
+ await shot('two')
+ await check('fallback during jump',"(start(48),mountedScene.id===1&&mountedScene.im.isConnected)")
+ await page.evaluate("start(2)")
+ await page.waitForTimeout(700)
+ await check('only latest visible',"mountedScene.id===10&&document.querySelectorAll('.levelArt').length===1&&warmScenes.size===2")
+ await page.keyboard.press('f');await page.evaluate('home()')
+ const client=await page.context().newCDPSession(page)
+ await client.send('Emulation.setTouchEmulationEnabled',{enabled:true,maxTouchPoints:5})
+ await page.setViewportSize({width:390,height:844});await page.click('nav .gold')
+ await check('phone auto',"phoneDisplay()&&!document.fullscreenElement")
+ await page.setViewportSize({width:844,height:390});await page.waitForTimeout(350)
+ await check('rotation',"phoneDisplay()&&mountedScene.im.getBoundingClientRect().width>=innerWidth")
+ await shot('phone')
+ await check('iPad',"(Object.defineProperty(navigator,'platform',{value:'MacIntel',configurable:true}),Object.defineProperty(navigator,'userAgentData',{value:undefined}),phoneDisplay())")
+ await check('touch PC',"(Object.defineProperty(navigator,'platform',{value:'Win32'}),!phoneDisplay())")
+}

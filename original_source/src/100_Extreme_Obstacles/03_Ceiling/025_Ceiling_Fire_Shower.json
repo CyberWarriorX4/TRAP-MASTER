@@ -1,0 +1,522 @@
+{
+ "id": 25,
+ "gameID": 175,
+ "name": "Ceiling Fire Shower",
+ "tier": "Extreme",
+ "category": "03_Ceiling",
+ "solution": "Time a dash between volleys.",
+ "activation": "approach",
+ "settings": {
+  "reset": "cycle",
+  "speed": 1,
+  "delayMs": 120
+ },
+ "frameSize": [
+  320,
+  192
+ ],
+ "pivot": [
+  160,
+  144
+ ],
+ "previewFrame": 5,
+ "image": "Individual_PNG/025_Ceiling_Fire_Shower.png",
+ "sheet": "Spritesheets/025_Ceiling_Fire_Shower.png",
+ "frames": [
+  {
+   "index": 0,
+   "phase": "idle",
+   "ms": 124,
+   "png": "Animation_Frames/025_Ceiling_Fire_Shower/00.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 98,
+     "y": 108,
+     "w": 20,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 150,
+     "y": 48,
+     "w": 20,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 202,
+     "y": 12,
+     "w": 20,
+     "h": 24
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "phase": "warning",
+   "ms": 124,
+   "png": "Animation_Frames/025_Ceiling_Fire_Shower/01.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 105,
+     "y": 108,
+     "w": 20,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 157,
+     "y": 76,
+     "w": 20,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 209,
+     "y": 16,
+     "w": 20,
+     "h": 24
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "phase": "activation",
+   "ms": 124,
+   "png": "Animation_Frames/025_Ceiling_Fire_Shower/02.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 110,
+     "y": 108,
+     "w": 20,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 162,
+     "y": 108,
+     "w": 20,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 214,
+     "y": 28,
+     "w": 20,
+     "h": 24
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "phase": "movement",
+   "ms": 124,
+   "png": "Animation_Frames/025_Ceiling_Fire_Shower/03.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 60,
+     "y": 12,
+     "w": 20,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 164,
+     "y": 108,
+     "w": 20,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 216,
+     "y": 48,
+     "w": 20,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 268,
+     "y": 12,
+     "w": 20,
+     "h": 24
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "phase": "active",
+   "ms": 124,
+   "png": "Animation_Frames/025_Ceiling_Fire_Shower/04.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 58,
+     "y": 16,
+     "w": 20,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 162,
+     "y": 108,
+     "w": 20,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 214,
+     "y": 76,
+     "w": 20,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 266,
+     "y": 16,
+     "w": 20,
+     "h": 24
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "phase": "attack",
+   "ms": 124,
+   "png": "Animation_Frames/025_Ceiling_Fire_Shower/05.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 53,
+     "y": 28,
+     "w": 20,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 157,
+     "y": 108,
+     "w": 20,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 209,
+     "y": 108,
+     "w": 20,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 261,
+     "y": 28,
+     "w": 20,
+     "h": 24
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "phase": "attack",
+   "ms": 124,
+   "png": "Animation_Frames/025_Ceiling_Fire_Shower/06.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 46,
+     "y": 48,
+     "w": 20,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 98,
+     "y": 12,
+     "w": 20,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 202,
+     "y": 108,
+     "w": 20,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 254,
+     "y": 48,
+     "w": 20,
+     "h": 24
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "phase": "active",
+   "ms": 124,
+   "png": "Animation_Frames/025_Ceiling_Fire_Shower/07.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 39,
+     "y": 76,
+     "w": 20,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 91,
+     "y": 16,
+     "w": 20,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 195,
+     "y": 108,
+     "w": 20,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 247,
+     "y": 76,
+     "w": 20,
+     "h": 24
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "phase": "movement",
+   "ms": 124,
+   "png": "Animation_Frames/025_Ceiling_Fire_Shower/08.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 34,
+     "y": 108,
+     "w": 20,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 86,
+     "y": 28,
+     "w": 20,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 190,
+     "y": 108,
+     "w": 20,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 242,
+     "y": 108,
+     "w": 20,
+     "h": 24
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "phase": "deactivation",
+   "ms": 124,
+   "png": "Animation_Frames/025_Ceiling_Fire_Shower/09.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 32,
+     "y": 108,
+     "w": 20,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 84,
+     "y": 48,
+     "w": 20,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 136,
+     "y": 12,
+     "w": 20,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 240,
+     "y": 108,
+     "w": 20,
+     "h": 24
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "phase": "inactive",
+   "ms": 124,
+   "png": "Animation_Frames/025_Ceiling_Fire_Shower/10.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 34,
+     "y": 108,
+     "w": 20,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 86,
+     "y": 76,
+     "w": 20,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 138,
+     "y": 16,
+     "w": 20,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 242,
+     "y": 108,
+     "w": 20,
+     "h": 24
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "phase": "reset",
+   "ms": 124,
+   "png": "Animation_Frames/025_Ceiling_Fire_Shower/11.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 39,
+     "y": 108,
+     "w": 20,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 91,
+     "y": 108,
+     "w": 20,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 143,
+     "y": 28,
+     "w": 20,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 247,
+     "y": 108,
+     "w": 20,
+     "h": 24
+    }
+   ]
+  }
+ ]
+}

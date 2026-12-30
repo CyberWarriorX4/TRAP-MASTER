@@ -1,0 +1,101 @@
+{
+ "id": 44,
+ "name": "Pass Trigger Ceiling",
+ "image": "Surprise_Traps/44_Pass_Trigger_Ceiling.png",
+ "sheet": "Animation_Frames/44_Pass_Trigger_Ceiling/44_Pass_Trigger_Ceiling_sheet.png",
+ "previewFrame": 4,
+ "frameSize": [
+  128,
+  128
+ ],
+ "pivot": [
+  64,
+  0
+ ],
+ "frames": [
+  {
+   "index": 0,
+   "phase": "idle",
+   "ms": 100,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "circle",
+     "x": 92,
+     "y": 44,
+     "r": 17
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "phase": "activation",
+   "ms": 100,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "circle",
+     "x": 87,
+     "y": 48,
+     "r": 17
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "phase": "movement",
+   "ms": 100,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "circle",
+     "x": 70,
+     "y": 61,
+     "r": 17
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "phase": "attack",
+   "ms": 100,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "circle",
+     "x": 50,
+     "y": 78,
+     "r": 17
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "phase": "retraction",
+   "ms": 100,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "circle",
+     "x": 34,
+     "y": 90,
+     "r": 17
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "phase": "deactivation",
+   "ms": 100,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "circle",
+     "x": 66,
+     "y": 64,
+     "r": 17
+    }
+   ]
+  }
+ ]
+}

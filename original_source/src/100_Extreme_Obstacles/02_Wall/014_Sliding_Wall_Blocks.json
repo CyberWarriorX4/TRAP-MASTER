@@ -1,0 +1,543 @@
+{
+ "id": 14,
+ "gameID": 164,
+ "name": "Sliding Wall Blocks",
+ "tier": "Very Hard",
+ "category": "02_Wall",
+ "solution": "Ride the outer edge or leap both blocks.",
+ "activation": "approach",
+ "settings": {
+  "reset": "cycle",
+  "speed": 1,
+  "delayMs": 120
+ },
+ "frameSize": [
+  320,
+  192
+ ],
+ "pivot": [
+  160,
+  144
+ ],
+ "previewFrame": 5,
+ "image": "Individual_PNG/014_Sliding_Wall_Blocks.png",
+ "sheet": "Spritesheets/014_Sliding_Wall_Blocks.png",
+ "frames": [
+  {
+   "index": 0,
+   "phase": "idle",
+   "ms": 130,
+   "png": "Animation_Frames/014_Sliding_Wall_Blocks/00.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "wall",
+     "x": 62,
+     "y": 88,
+     "w": 48,
+     "h": 56
+    },
+    {
+     "kind": "danger",
+     "x": 75,
+     "y": 71,
+     "w": 22,
+     "h": 14
+    },
+    {
+     "kind": "wall",
+     "x": 210,
+     "y": 88,
+     "w": 48,
+     "h": 56
+    },
+    {
+     "kind": "danger",
+     "x": 223,
+     "y": 71,
+     "w": 22,
+     "h": 14
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "phase": "warning",
+   "ms": 130,
+   "png": "Animation_Frames/014_Sliding_Wall_Blocks/01.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "wall",
+     "x": 44,
+     "y": 88,
+     "w": 48,
+     "h": 56
+    },
+    {
+     "kind": "danger",
+     "x": 57,
+     "y": 71,
+     "w": 22,
+     "h": 14
+    },
+    {
+     "kind": "wall",
+     "x": 228,
+     "y": 88,
+     "w": 48,
+     "h": 56
+    },
+    {
+     "kind": "danger",
+     "x": 241,
+     "y": 71,
+     "w": 22,
+     "h": 14
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "phase": "activation",
+   "ms": 130,
+   "png": "Animation_Frames/014_Sliding_Wall_Blocks/02.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "wall",
+     "x": 31,
+     "y": 88,
+     "w": 48,
+     "h": 56
+    },
+    {
+     "kind": "danger",
+     "x": 44,
+     "y": 71,
+     "w": 22,
+     "h": 14
+    },
+    {
+     "kind": "wall",
+     "x": 241,
+     "y": 88,
+     "w": 48,
+     "h": 56
+    },
+    {
+     "kind": "danger",
+     "x": 254,
+     "y": 71,
+     "w": 22,
+     "h": 14
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "phase": "movement",
+   "ms": 130,
+   "png": "Animation_Frames/014_Sliding_Wall_Blocks/03.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "wall",
+     "x": 26,
+     "y": 88,
+     "w": 48,
+     "h": 56
+    },
+    {
+     "kind": "danger",
+     "x": 39,
+     "y": 71,
+     "w": 22,
+     "h": 14
+    },
+    {
+     "kind": "wall",
+     "x": 246,
+     "y": 88,
+     "w": 48,
+     "h": 56
+    },
+    {
+     "kind": "danger",
+     "x": 259,
+     "y": 71,
+     "w": 22,
+     "h": 14
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "phase": "active",
+   "ms": 130,
+   "png": "Animation_Frames/014_Sliding_Wall_Blocks/04.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "wall",
+     "x": 31,
+     "y": 88,
+     "w": 48,
+     "h": 56
+    },
+    {
+     "kind": "danger",
+     "x": 44,
+     "y": 71,
+     "w": 22,
+     "h": 14
+    },
+    {
+     "kind": "wall",
+     "x": 241,
+     "y": 88,
+     "w": 48,
+     "h": 56
+    },
+    {
+     "kind": "danger",
+     "x": 254,
+     "y": 71,
+     "w": 22,
+     "h": 14
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "phase": "attack",
+   "ms": 130,
+   "png": "Animation_Frames/014_Sliding_Wall_Blocks/05.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "wall",
+     "x": 44,
+     "y": 88,
+     "w": 48,
+     "h": 56
+    },
+    {
+     "kind": "danger",
+     "x": 57,
+     "y": 71,
+     "w": 22,
+     "h": 14
+    },
+    {
+     "kind": "wall",
+     "x": 228,
+     "y": 88,
+     "w": 48,
+     "h": 56
+    },
+    {
+     "kind": "danger",
+     "x": 241,
+     "y": 71,
+     "w": 22,
+     "h": 14
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "phase": "attack",
+   "ms": 130,
+   "png": "Animation_Frames/014_Sliding_Wall_Blocks/06.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "wall",
+     "x": 62,
+     "y": 88,
+     "w": 48,
+     "h": 56
+    },
+    {
+     "kind": "danger",
+     "x": 75,
+     "y": 71,
+     "w": 22,
+     "h": 14
+    },
+    {
+     "kind": "wall",
+     "x": 210,
+     "y": 88,
+     "w": 48,
+     "h": 56
+    },
+    {
+     "kind": "danger",
+     "x": 223,
+     "y": 71,
+     "w": 22,
+     "h": 14
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "phase": "active",
+   "ms": 130,
+   "png": "Animation_Frames/014_Sliding_Wall_Blocks/07.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "wall",
+     "x": 80,
+     "y": 88,
+     "w": 48,
+     "h": 56
+    },
+    {
+     "kind": "danger",
+     "x": 93,
+     "y": 71,
+     "w": 22,
+     "h": 14
+    },
+    {
+     "kind": "wall",
+     "x": 192,
+     "y": 88,
+     "w": 48,
+     "h": 56
+    },
+    {
+     "kind": "danger",
+     "x": 205,
+     "y": 71,
+     "w": 22,
+     "h": 14
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "phase": "movement",
+   "ms": 130,
+   "png": "Animation_Frames/014_Sliding_Wall_Blocks/08.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "wall",
+     "x": 93,
+     "y": 88,
+     "w": 48,
+     "h": 56
+    },
+    {
+     "kind": "danger",
+     "x": 106,
+     "y": 71,
+     "w": 22,
+     "h": 14
+    },
+    {
+     "kind": "wall",
+     "x": 179,
+     "y": 88,
+     "w": 48,
+     "h": 56
+    },
+    {
+     "kind": "danger",
+     "x": 192,
+     "y": 71,
+     "w": 22,
+     "h": 14
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "phase": "deactivation",
+   "ms": 130,
+   "png": "Animation_Frames/014_Sliding_Wall_Blocks/09.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "wall",
+     "x": 98,
+     "y": 88,
+     "w": 48,
+     "h": 56
+    },
+    {
+     "kind": "danger",
+     "x": 111,
+     "y": 71,
+     "w": 22,
+     "h": 14
+    },
+    {
+     "kind": "wall",
+     "x": 174,
+     "y": 88,
+     "w": 48,
+     "h": 56
+    },
+    {
+     "kind": "danger",
+     "x": 187,
+     "y": 71,
+     "w": 22,
+     "h": 14
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "phase": "inactive",
+   "ms": 130,
+   "png": "Animation_Frames/014_Sliding_Wall_Blocks/10.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "wall",
+     "x": 93,
+     "y": 88,
+     "w": 48,
+     "h": 56
+    },
+    {
+     "kind": "danger",
+     "x": 106,
+     "y": 71,
+     "w": 22,
+     "h": 14
+    },
+    {
+     "kind": "wall",
+     "x": 179,
+     "y": 88,
+     "w": 48,
+     "h": 56
+    },
+    {
+     "kind": "danger",
+     "x": 192,
+     "y": 71,
+     "w": 22,
+     "h": 14
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "phase": "reset",
+   "ms": 130,
+   "png": "Animation_Frames/014_Sliding_Wall_Blocks/11.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "wall",
+     "x": 80,
+     "y": 88,
+     "w": 48,
+     "h": 56
+    },
+    {
+     "kind": "danger",
+     "x": 93,
+     "y": 71,
+     "w": 22,
+     "h": 14
+    },
+    {
+     "kind": "wall",
+     "x": 192,
+     "y": 88,
+     "w": 48,
+     "h": 56
+    },
+    {
+     "kind": "danger",
+     "x": 205,
+     "y": 71,
+     "w": 22,
+     "h": 14
+    }
+   ]
+  }
+ ]
+}

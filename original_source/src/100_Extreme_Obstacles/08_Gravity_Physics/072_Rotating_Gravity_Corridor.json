@@ -1,0 +1,459 @@
+{
+ "id": 72,
+ "gameID": 222,
+ "name": "Rotating Gravity Corridor",
+ "tier": "Insane",
+ "category": "08_Gravity_Physics",
+ "solution": "Read the rotating pull and avoid both edges.",
+ "activation": "approach",
+ "settings": {
+  "reset": "cycle",
+  "speed": 1,
+  "delayMs": 120
+ },
+ "frameSize": [
+  320,
+  192
+ ],
+ "pivot": [
+  160,
+  144
+ ],
+ "previewFrame": 5,
+ "image": "Individual_PNG/072_Rotating_Gravity_Corridor.png",
+ "sheet": "Spritesheets/072_Rotating_Gravity_Corridor.png",
+ "frames": [
+  {
+   "index": 0,
+   "phase": "idle",
+   "ms": 112,
+   "png": "Animation_Frames/072_Rotating_Gravity_Corridor/00.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "spin",
+     "x": 24,
+     "y": 0,
+     "w": 266,
+     "h": 156
+    },
+    {
+     "kind": "danger",
+     "x": 145,
+     "y": 10,
+     "w": 30,
+     "h": 31
+    },
+    {
+     "kind": "danger",
+     "x": 198,
+     "y": 110,
+     "w": 31,
+     "h": 27
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "phase": "warning",
+   "ms": 112,
+   "png": "Animation_Frames/072_Rotating_Gravity_Corridor/01.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "spin",
+     "x": 24,
+     "y": 0,
+     "w": 266,
+     "h": 156
+    },
+    {
+     "kind": "danger",
+     "x": 190,
+     "y": 10,
+     "w": 30,
+     "h": 31
+    },
+    {
+     "kind": "danger",
+     "x": 198,
+     "y": 110,
+     "w": 31,
+     "h": 27
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "phase": "activation",
+   "ms": 112,
+   "png": "Animation_Frames/072_Rotating_Gravity_Corridor/02.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "spin",
+     "x": 24,
+     "y": 0,
+     "w": 266,
+     "h": 156
+    },
+    {
+     "kind": "danger",
+     "x": 223,
+     "y": 10,
+     "w": 30,
+     "h": 31
+    },
+    {
+     "kind": "danger",
+     "x": 198,
+     "y": 110,
+     "w": 31,
+     "h": 27
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "phase": "movement",
+   "ms": 112,
+   "png": "Animation_Frames/072_Rotating_Gravity_Corridor/03.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "spin",
+     "x": 24,
+     "y": 0,
+     "w": 266,
+     "h": 156
+    },
+    {
+     "kind": "danger",
+     "x": 235,
+     "y": 10,
+     "w": 30,
+     "h": 31
+    },
+    {
+     "kind": "danger",
+     "x": 198,
+     "y": 110,
+     "w": 31,
+     "h": 27
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "phase": "active",
+   "ms": 112,
+   "png": "Animation_Frames/072_Rotating_Gravity_Corridor/04.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "spin",
+     "x": 24,
+     "y": 0,
+     "w": 266,
+     "h": 156
+    },
+    {
+     "kind": "danger",
+     "x": 223,
+     "y": 10,
+     "w": 30,
+     "h": 31
+    },
+    {
+     "kind": "danger",
+     "x": 198,
+     "y": 110,
+     "w": 31,
+     "h": 27
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "phase": "attack",
+   "ms": 112,
+   "png": "Animation_Frames/072_Rotating_Gravity_Corridor/05.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "spin",
+     "x": 24,
+     "y": 0,
+     "w": 266,
+     "h": 156
+    },
+    {
+     "kind": "danger",
+     "x": 190,
+     "y": 10,
+     "w": 30,
+     "h": 31
+    },
+    {
+     "kind": "danger",
+     "x": 198,
+     "y": 110,
+     "w": 31,
+     "h": 27
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "phase": "attack",
+   "ms": 112,
+   "png": "Animation_Frames/072_Rotating_Gravity_Corridor/06.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "spin",
+     "x": 24,
+     "y": 0,
+     "w": 266,
+     "h": 156
+    },
+    {
+     "kind": "danger",
+     "x": 145,
+     "y": 10,
+     "w": 30,
+     "h": 31
+    },
+    {
+     "kind": "danger",
+     "x": 198,
+     "y": 110,
+     "w": 31,
+     "h": 27
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "phase": "active",
+   "ms": 112,
+   "png": "Animation_Frames/072_Rotating_Gravity_Corridor/07.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "spin",
+     "x": 24,
+     "y": 0,
+     "w": 266,
+     "h": 156
+    },
+    {
+     "kind": "danger",
+     "x": 100,
+     "y": 10,
+     "w": 30,
+     "h": 31
+    },
+    {
+     "kind": "danger",
+     "x": 198,
+     "y": 110,
+     "w": 31,
+     "h": 27
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "phase": "movement",
+   "ms": 112,
+   "png": "Animation_Frames/072_Rotating_Gravity_Corridor/08.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "spin",
+     "x": 24,
+     "y": 0,
+     "w": 266,
+     "h": 156
+    },
+    {
+     "kind": "danger",
+     "x": 67,
+     "y": 10,
+     "w": 30,
+     "h": 31
+    },
+    {
+     "kind": "danger",
+     "x": 198,
+     "y": 110,
+     "w": 31,
+     "h": 27
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "phase": "deactivation",
+   "ms": 112,
+   "png": "Animation_Frames/072_Rotating_Gravity_Corridor/09.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "spin",
+     "x": 24,
+     "y": 0,
+     "w": 266,
+     "h": 156
+    },
+    {
+     "kind": "danger",
+     "x": 55,
+     "y": 10,
+     "w": 30,
+     "h": 31
+    },
+    {
+     "kind": "danger",
+     "x": 198,
+     "y": 110,
+     "w": 31,
+     "h": 27
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "phase": "inactive",
+   "ms": 112,
+   "png": "Animation_Frames/072_Rotating_Gravity_Corridor/10.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "spin",
+     "x": 24,
+     "y": 0,
+     "w": 266,
+     "h": 156
+    },
+    {
+     "kind": "danger",
+     "x": 67,
+     "y": 10,
+     "w": 30,
+     "h": 31
+    },
+    {
+     "kind": "danger",
+     "x": 198,
+     "y": 110,
+     "w": 31,
+     "h": 27
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "phase": "reset",
+   "ms": 112,
+   "png": "Animation_Frames/072_Rotating_Gravity_Corridor/11.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "spin",
+     "x": 24,
+     "y": 0,
+     "w": 266,
+     "h": 156
+    },
+    {
+     "kind": "danger",
+     "x": 100,
+     "y": 10,
+     "w": 30,
+     "h": 31
+    },
+    {
+     "kind": "danger",
+     "x": 198,
+     "y": 110,
+     "w": 31,
+     "h": 27
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,129 @@
+{
+ "id": 14,
+ "name": "Hanging Bomb Dispenser",
+ "image": "Projectile_Traps/14_Hanging_Bomb_Dispenser.png",
+ "sheet": "Animation_Frames/14_Hanging_Bomb_Dispenser/14_Hanging_Bomb_Dispenser_sheet.png",
+ "previewFrame": 5,
+ "frameSize": [
+  128,
+  128
+ ],
+ "pivot": [
+  64,
+  0
+ ],
+ "frames": [
+  {
+   "index": 0,
+   "phase": "idle",
+   "ms": 80,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "circle",
+     "x": 64,
+     "y": 50,
+     "r": 18
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "phase": "activation",
+   "ms": 80,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "circle",
+     "x": 64,
+     "y": 53,
+     "r": 18
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "phase": "movement",
+   "ms": 80,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "circle",
+     "x": 64,
+     "y": 59,
+     "r": 18
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "phase": "movement",
+   "ms": 80,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "circle",
+     "x": 64,
+     "y": 72,
+     "r": 18
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "phase": "attack",
+   "ms": 80,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "circle",
+     "x": 64,
+     "y": 89,
+     "r": 18
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "phase": "attack",
+   "ms": 80,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "circle",
+     "x": 64,
+     "y": 106,
+     "r": 18
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "phase": "retraction",
+   "ms": 80,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "circle",
+     "x": 64,
+     "y": 92,
+     "r": 18
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "phase": "deactivation",
+   "ms": 80,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "circle",
+     "x": 64,
+     "y": 63,
+     "r": 18
+    }
+   ]
+  }
+ ]
+}

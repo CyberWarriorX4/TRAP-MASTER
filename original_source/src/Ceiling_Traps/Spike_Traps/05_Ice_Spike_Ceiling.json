@@ -1,0 +1,299 @@
+{
+ "id": 5,
+ "name": "Ice Spike Ceiling",
+ "image": "Spike_Traps/05_Ice_Spike_Ceiling.png",
+ "sheet": "Animation_Frames/05_Ice_Spike_Ceiling/05_Ice_Spike_Ceiling_sheet.png",
+ "previewFrame": 2,
+ "frameSize": [
+  128,
+  128
+ ],
+ "pivot": [
+  64,
+  0
+ ],
+ "frames": [
+  {
+   "index": 0,
+   "phase": "idle",
+   "ms": 100,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "rect",
+     "x": 16,
+     "y": 26,
+     "w": 12,
+     "h": 38
+    },
+    {
+     "kind": "damage",
+     "shape": "rect",
+     "x": 38,
+     "y": 26,
+     "w": 12,
+     "h": 56
+    },
+    {
+     "kind": "damage",
+     "shape": "rect",
+     "x": 60,
+     "y": 26,
+     "w": 12,
+     "h": 62
+    },
+    {
+     "kind": "damage",
+     "shape": "rect",
+     "x": 82,
+     "y": 26,
+     "w": 12,
+     "h": 46
+    },
+    {
+     "kind": "damage",
+     "shape": "rect",
+     "x": 102,
+     "y": 26,
+     "w": 12,
+     "h": 30
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "phase": "activation",
+   "ms": 100,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "rect",
+     "x": 16,
+     "y": 26,
+     "w": 12,
+     "h": 38
+    },
+    {
+     "kind": "damage",
+     "shape": "rect",
+     "x": 38,
+     "y": 26,
+     "w": 12,
+     "h": 56
+    },
+    {
+     "kind": "damage",
+     "shape": "rect",
+     "x": 60,
+     "y": 28,
+     "w": 12,
+     "h": 62
+    },
+    {
+     "kind": "damage",
+     "shape": "rect",
+     "x": 82,
+     "y": 26,
+     "w": 12,
+     "h": 46
+    },
+    {
+     "kind": "damage",
+     "shape": "rect",
+     "x": 102,
+     "y": 26,
+     "w": 12,
+     "h": 30
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "phase": "movement",
+   "ms": 100,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "rect",
+     "x": 16,
+     "y": 26,
+     "w": 12,
+     "h": 38
+    },
+    {
+     "kind": "damage",
+     "shape": "rect",
+     "x": 38,
+     "y": 26,
+     "w": 12,
+     "h": 56
+    },
+    {
+     "kind": "damage",
+     "shape": "rect",
+     "x": 60,
+     "y": 37,
+     "w": 12,
+     "h": 62
+    },
+    {
+     "kind": "damage",
+     "shape": "rect",
+     "x": 82,
+     "y": 26,
+     "w": 12,
+     "h": 46
+    },
+    {
+     "kind": "damage",
+     "shape": "rect",
+     "x": 102,
+     "y": 26,
+     "w": 12,
+     "h": 30
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "phase": "attack",
+   "ms": 100,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "rect",
+     "x": 16,
+     "y": 26,
+     "w": 12,
+     "h": 38
+    },
+    {
+     "kind": "damage",
+     "shape": "rect",
+     "x": 38,
+     "y": 26,
+     "w": 12,
+     "h": 56
+    },
+    {
+     "kind": "damage",
+     "shape": "rect",
+     "x": 60,
+     "y": 48,
+     "w": 12,
+     "h": 62
+    },
+    {
+     "kind": "damage",
+     "shape": "rect",
+     "x": 82,
+     "y": 26,
+     "w": 12,
+     "h": 46
+    },
+    {
+     "kind": "damage",
+     "shape": "rect",
+     "x": 102,
+     "y": 26,
+     "w": 12,
+     "h": 30
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "phase": "retraction",
+   "ms": 100,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "rect",
+     "x": 16,
+     "y": 26,
+     "w": 12,
+     "h": 38
+    },
+    {
+     "kind": "damage",
+     "shape": "rect",
+     "x": 38,
+     "y": 26,
+     "w": 12,
+     "h": 56
+    },
+    {
+     "kind": "damage",
+     "shape": "rect",
+     "x": 60,
+     "y": 56,
+     "w": 12,
+     "h": 62
+    },
+    {
+     "kind": "damage",
+     "shape": "rect",
+     "x": 82,
+     "y": 26,
+     "w": 12,
+     "h": 46
+    },
+    {
+     "kind": "damage",
+     "shape": "rect",
+     "x": 102,
+     "y": 26,
+     "w": 12,
+     "h": 30
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "phase": "deactivation",
+   "ms": 100,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "rect",
+     "x": 16,
+     "y": 26,
+     "w": 12,
+     "h": 38
+    },
+    {
+     "kind": "damage",
+     "shape": "rect",
+     "x": 38,
+     "y": 26,
+     "w": 12,
+     "h": 56
+    },
+    {
+     "kind": "damage",
+     "shape": "rect",
+     "x": 60,
+     "y": 39,
+     "w": 12,
+     "h": 62
+    },
+    {
+     "kind": "damage",
+     "shape": "rect",
+     "x": 82,
+     "y": 26,
+     "w": 12,
+     "h": 46
+    },
+    {
+     "kind": "damage",
+     "shape": "rect",
+     "x": 102,
+     "y": 26,
+     "w": 12,
+     "h": 30
+    }
+   ]
+  }
+ ]
+}

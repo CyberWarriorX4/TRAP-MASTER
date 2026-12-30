@@ -1,0 +1,185 @@
+{
+ "id": 17,
+ "name": "Falling Fireballs",
+ "image": "Elemental_Traps/17_Falling_Fireballs.png",
+ "sheet": "Animation_Frames/17_Falling_Fireballs/17_Falling_Fireballs_sheet.png",
+ "previewFrame": 5,
+ "frameSize": [
+  128,
+  128
+ ],
+ "pivot": [
+  64,
+  0
+ ],
+ "frames": [
+  {
+   "index": 0,
+   "phase": "idle",
+   "ms": 80,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "circle",
+     "x": 34,
+     "y": 46,
+     "r": 14
+    },
+    {
+     "kind": "damage",
+     "shape": "circle",
+     "x": 90,
+     "y": 69,
+     "r": 14
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "phase": "activation",
+   "ms": 80,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "circle",
+     "x": 34,
+     "y": 49,
+     "r": 14
+    },
+    {
+     "kind": "damage",
+     "shape": "circle",
+     "x": 90,
+     "y": 88,
+     "r": 14
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "phase": "movement",
+   "ms": 80,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "circle",
+     "x": 34,
+     "y": 56,
+     "r": 14
+    },
+    {
+     "kind": "damage",
+     "shape": "circle",
+     "x": 90,
+     "y": 106,
+     "r": 14
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "phase": "movement",
+   "ms": 80,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "circle",
+     "x": 34,
+     "y": 69,
+     "r": 14
+    },
+    {
+     "kind": "damage",
+     "shape": "circle",
+     "x": 90,
+     "y": 91,
+     "r": 14
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "phase": "attack",
+   "ms": 80,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "circle",
+     "x": 34,
+     "y": 88,
+     "r": 14
+    },
+    {
+     "kind": "damage",
+     "shape": "circle",
+     "x": 90,
+     "y": 60,
+     "r": 14
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "phase": "attack",
+   "ms": 80,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "circle",
+     "x": 34,
+     "y": 106,
+     "r": 14
+    },
+    {
+     "kind": "damage",
+     "shape": "circle",
+     "x": 90,
+     "y": 46,
+     "r": 14
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "phase": "retraction",
+   "ms": 80,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "circle",
+     "x": 34,
+     "y": 91,
+     "r": 14
+    },
+    {
+     "kind": "damage",
+     "shape": "circle",
+     "x": 90,
+     "y": 49,
+     "r": 14
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "phase": "deactivation",
+   "ms": 80,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "circle",
+     "x": 34,
+     "y": 60,
+     "r": 14
+    },
+    {
+     "kind": "damage",
+     "shape": "circle",
+     "x": 90,
+     "y": 56,
+     "r": 14
+    }
+   ]
+  }
+ ]
+}

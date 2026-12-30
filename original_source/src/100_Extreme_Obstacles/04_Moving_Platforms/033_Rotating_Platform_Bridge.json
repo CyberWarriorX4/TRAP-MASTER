@@ -1,0 +1,291 @@
+{
+ "id": 33,
+ "gameID": 183,
+ "name": "Rotating Platform Bridge",
+ "tier": "Extreme",
+ "category": "04_Moving_Platforms",
+ "solution": "Transfer across the arc.",
+ "activation": "approach",
+ "settings": {
+  "reset": "cycle",
+  "speed": 1,
+  "delayMs": 120
+ },
+ "frameSize": [
+  320,
+  192
+ ],
+ "pivot": [
+  160,
+  144
+ ],
+ "previewFrame": 5,
+ "image": "Individual_PNG/033_Rotating_Platform_Bridge.png",
+ "sheet": "Spritesheets/033_Rotating_Platform_Bridge.png",
+ "frames": [
+  {
+   "index": 0,
+   "phase": "idle",
+   "ms": 124,
+   "png": "Animation_Frames/033_Rotating_Platform_Bridge/00.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 84,
+     "y": 128,
+     "w": 54,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 236,
+     "y": 128,
+     "w": 54,
+     "h": 18
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "phase": "warning",
+   "ms": 124,
+   "png": "Animation_Frames/033_Rotating_Platform_Bridge/01.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 80,
+     "y": 140,
+     "w": 54,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 232,
+     "y": 116,
+     "w": 54,
+     "h": 18
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "phase": "activation",
+   "ms": 124,
+   "png": "Animation_Frames/033_Rotating_Platform_Bridge/02.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 72,
+     "y": 148,
+     "w": 54,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 224,
+     "y": 108,
+     "w": 54,
+     "h": 18
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "phase": "movement",
+   "ms": 124,
+   "png": "Animation_Frames/033_Rotating_Platform_Bridge/03.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 58,
+     "y": 152,
+     "w": 54,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 210,
+     "y": 104,
+     "w": 54,
+     "h": 18
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "phase": "active",
+   "ms": 124,
+   "png": "Animation_Frames/033_Rotating_Platform_Bridge/04.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 46,
+     "y": 148,
+     "w": 54,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 198,
+     "y": 108,
+     "w": 54,
+     "h": 18
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "phase": "attack",
+   "ms": 124,
+   "png": "Animation_Frames/033_Rotating_Platform_Bridge/05.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 36,
+     "y": 140,
+     "w": 54,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 188,
+     "y": 116,
+     "w": 54,
+     "h": 18
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "phase": "attack",
+   "ms": 124,
+   "png": "Animation_Frames/033_Rotating_Platform_Bridge/06.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 32,
+     "y": 128,
+     "w": 54,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 184,
+     "y": 128,
+     "w": 54,
+     "h": 18
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "phase": "active",
+   "ms": 124,
+   "png": "Animation_Frames/033_Rotating_Platform_Bridge/07.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 36,
+     "y": 116,
+     "w": 54,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 188,
+     "y": 140,
+     "w": 54,
+     "h": 18
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "phase": "movement",
+   "ms": 124,
+   "png": "Animation_Frames/033_Rotating_Platform_Bridge/08.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 44,
+     "y": 108,
+     "w": 54,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 198,
+     "y": 148,
+     "w": 54,
+     "h": 18
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "phase": "deactivation",
+   "ms": 124,
+   "png": "Animation_Frames/033_Rotating_Platform_Bridge/09.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 58,
+     "y": 104,
+     "w": 54,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 210,
+     "y": 152,
+     "w": 54,
+     "h": 18
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "phase": "inactive",
+   "ms": 124,
+   "png": "Animation_Frames/033_Rotating_Platform_Bridge/10.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 72,
+     "y": 108,
+     "w": 54,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 224,
+     "y": 148,
+     "w": 54,
+     "h": 18
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "phase": "reset",
+   "ms": 124,
+   "png": "Animation_Frames/033_Rotating_Platform_Bridge/11.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 80,
+     "y": 116,
+     "w": 54,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 232,
+     "y": 140,
+     "w": 54,
+     "h": 18
+    }
+   ]
+  }
+ ]
+}

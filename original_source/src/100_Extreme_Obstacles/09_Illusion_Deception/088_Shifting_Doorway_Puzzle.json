@@ -1,0 +1,375 @@
+{
+ "id": 88,
+ "gameID": 238,
+ "name": "Shifting Doorway Puzzle",
+ "tier": "Impossible",
+ "category": "09_Illusion_Deception",
+ "solution": "Enter the green arch.",
+ "activation": "approach",
+ "settings": {
+  "reset": "cycle",
+  "speed": 1,
+  "delayMs": 120
+ },
+ "frameSize": [
+  320,
+  192
+ ],
+ "pivot": [
+  160,
+  144
+ ],
+ "previewFrame": 5,
+ "image": "Individual_PNG/088_Shifting_Doorway_Puzzle.png",
+ "sheet": "Spritesheets/088_Shifting_Doorway_Puzzle.png",
+ "frames": [
+  {
+   "index": 0,
+   "phase": "idle",
+   "ms": 106,
+   "png": "Animation_Frames/088_Shifting_Doorway_Puzzle/00.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "next",
+     "x": 72,
+     "y": 80,
+     "w": 31,
+     "h": 64
+    },
+    {
+     "kind": "back",
+     "x": 218,
+     "y": 80,
+     "w": 31,
+     "h": 64
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "phase": "warning",
+   "ms": 106,
+   "png": "Animation_Frames/088_Shifting_Doorway_Puzzle/01.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "next",
+     "x": 72,
+     "y": 80,
+     "w": 31,
+     "h": 64
+    },
+    {
+     "kind": "back",
+     "x": 218,
+     "y": 80,
+     "w": 31,
+     "h": 64
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "phase": "activation",
+   "ms": 106,
+   "png": "Animation_Frames/088_Shifting_Doorway_Puzzle/02.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "next",
+     "x": 72,
+     "y": 80,
+     "w": 31,
+     "h": 64
+    },
+    {
+     "kind": "back",
+     "x": 218,
+     "y": 80,
+     "w": 31,
+     "h": 64
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "phase": "movement",
+   "ms": 106,
+   "png": "Animation_Frames/088_Shifting_Doorway_Puzzle/03.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "next",
+     "x": 72,
+     "y": 80,
+     "w": 31,
+     "h": 64
+    },
+    {
+     "kind": "back",
+     "x": 218,
+     "y": 80,
+     "w": 31,
+     "h": 64
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "phase": "active",
+   "ms": 106,
+   "png": "Animation_Frames/088_Shifting_Doorway_Puzzle/04.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "next",
+     "x": 72,
+     "y": 80,
+     "w": 31,
+     "h": 64
+    },
+    {
+     "kind": "back",
+     "x": 218,
+     "y": 80,
+     "w": 31,
+     "h": 64
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "phase": "attack",
+   "ms": 106,
+   "png": "Animation_Frames/088_Shifting_Doorway_Puzzle/05.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "next",
+     "x": 72,
+     "y": 80,
+     "w": 31,
+     "h": 64
+    },
+    {
+     "kind": "back",
+     "x": 218,
+     "y": 80,
+     "w": 31,
+     "h": 64
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "phase": "attack",
+   "ms": 106,
+   "png": "Animation_Frames/088_Shifting_Doorway_Puzzle/06.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "back",
+     "x": 72,
+     "y": 80,
+     "w": 31,
+     "h": 64
+    },
+    {
+     "kind": "next",
+     "x": 218,
+     "y": 80,
+     "w": 31,
+     "h": 64
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "phase": "active",
+   "ms": 106,
+   "png": "Animation_Frames/088_Shifting_Doorway_Puzzle/07.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "back",
+     "x": 72,
+     "y": 80,
+     "w": 31,
+     "h": 64
+    },
+    {
+     "kind": "next",
+     "x": 218,
+     "y": 80,
+     "w": 31,
+     "h": 64
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "phase": "movement",
+   "ms": 106,
+   "png": "Animation_Frames/088_Shifting_Doorway_Puzzle/08.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "back",
+     "x": 72,
+     "y": 80,
+     "w": 31,
+     "h": 64
+    },
+    {
+     "kind": "next",
+     "x": 218,
+     "y": 80,
+     "w": 31,
+     "h": 64
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "phase": "deactivation",
+   "ms": 106,
+   "png": "Animation_Frames/088_Shifting_Doorway_Puzzle/09.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "back",
+     "x": 72,
+     "y": 80,
+     "w": 31,
+     "h": 64
+    },
+    {
+     "kind": "next",
+     "x": 218,
+     "y": 80,
+     "w": 31,
+     "h": 64
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "phase": "inactive",
+   "ms": 106,
+   "png": "Animation_Frames/088_Shifting_Doorway_Puzzle/10.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "back",
+     "x": 72,
+     "y": 80,
+     "w": 31,
+     "h": 64
+    },
+    {
+     "kind": "next",
+     "x": 218,
+     "y": 80,
+     "w": 31,
+     "h": 64
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "phase": "reset",
+   "ms": 106,
+   "png": "Animation_Frames/088_Shifting_Doorway_Puzzle/11.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "back",
+     "x": 72,
+     "y": 80,
+     "w": 31,
+     "h": 64
+    },
+    {
+     "kind": "next",
+     "x": 218,
+     "y": 80,
+     "w": 31,
+     "h": 64
+    }
+   ]
+  }
+ ]
+}

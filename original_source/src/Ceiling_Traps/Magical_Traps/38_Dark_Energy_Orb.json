@@ -1,0 +1,129 @@
+{
+ "id": 38,
+ "name": "Dark Energy Orb",
+ "image": "Magical_Traps/38_Dark_Energy_Orb.png",
+ "sheet": "Animation_Frames/38_Dark_Energy_Orb/38_Dark_Energy_Orb_sheet.png",
+ "previewFrame": 4,
+ "frameSize": [
+  128,
+  128
+ ],
+ "pivot": [
+  64,
+  0
+ ],
+ "frames": [
+  {
+   "index": 0,
+   "phase": "idle",
+   "ms": 80,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "circle",
+     "x": 64,
+     "y": 58,
+     "r": 26
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "phase": "activation",
+   "ms": 80,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "circle",
+     "x": 64,
+     "y": 62,
+     "r": 27
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "phase": "movement",
+   "ms": 80,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "circle",
+     "x": 64,
+     "y": 71,
+     "r": 29
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "phase": "movement",
+   "ms": 80,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "circle",
+     "x": 64,
+     "y": 80,
+     "r": 31
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "phase": "attack",
+   "ms": 80,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "circle",
+     "x": 64,
+     "y": 84,
+     "r": 32
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "phase": "attack",
+   "ms": 80,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "circle",
+     "x": 64,
+     "y": 80,
+     "r": 31
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "phase": "retraction",
+   "ms": 80,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "circle",
+     "x": 64,
+     "y": 71,
+     "r": 29
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "phase": "deactivation",
+   "ms": 80,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "circle",
+     "x": 64,
+     "y": 62,
+     "r": 27
+    }
+   ]
+  }
+ ]
+}

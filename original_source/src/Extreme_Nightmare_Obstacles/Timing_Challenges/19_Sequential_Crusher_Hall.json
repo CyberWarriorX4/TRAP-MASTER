@@ -1,0 +1,458 @@
+{
+ "id": 19,
+ "name": "Sequential Crusher Hall",
+ "category": "Timing_Challenges",
+ "tier": "Extreme",
+ "solution": "Dash under each raised anvil.",
+ "image": "Individual_PNG/19_Sequential_Crusher_Hall.png",
+ "sheet": "Spritesheets/19_Sequential_Crusher_Hall.png",
+ "frameSize": [
+  320,
+  192
+ ],
+ "previewFrame": 4,
+ "pivot": [
+  160,
+  144
+ ],
+ "activation": "approach within 232 px of centre",
+ "settings": {
+  "speed": 1,
+  "delayMs": 160,
+  "reset": "cycle"
+ },
+ "frames": [
+  {
+   "index": 0,
+   "phase": "idle",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 36,
+     "y": 92,
+     "w": 48,
+     "h": 48
+    },
+    {
+     "kind": "danger",
+     "x": 136,
+     "y": 16,
+     "w": 48,
+     "h": 48
+    },
+    {
+     "kind": "danger",
+     "x": 236,
+     "y": 16,
+     "w": 48,
+     "h": 48
+    }
+   ],
+   "png": "Animation_Frames/19_Sequential_Crusher_Hall/00.png"
+  },
+  {
+   "index": 1,
+   "phase": "activation",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 36,
+     "y": 82,
+     "w": 48,
+     "h": 48
+    },
+    {
+     "kind": "danger",
+     "x": 136,
+     "y": 20,
+     "w": 48,
+     "h": 48
+    },
+    {
+     "kind": "danger",
+     "x": 236,
+     "y": 16,
+     "w": 48,
+     "h": 48
+    }
+   ],
+   "png": "Animation_Frames/19_Sequential_Crusher_Hall/01.png"
+  },
+  {
+   "index": 2,
+   "phase": "movement",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 36,
+     "y": 54,
+     "w": 48,
+     "h": 48
+    },
+    {
+     "kind": "danger",
+     "x": 136,
+     "y": 57,
+     "w": 48,
+     "h": 48
+    },
+    {
+     "kind": "danger",
+     "x": 236,
+     "y": 16,
+     "w": 48,
+     "h": 48
+    }
+   ],
+   "png": "Animation_Frames/19_Sequential_Crusher_Hall/02.png"
+  },
+  {
+   "index": 3,
+   "phase": "movement",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 36,
+     "y": 16,
+     "w": 48,
+     "h": 48
+    },
+    {
+     "kind": "danger",
+     "x": 136,
+     "y": 84,
+     "w": 48,
+     "h": 48
+    },
+    {
+     "kind": "danger",
+     "x": 236,
+     "y": 16,
+     "w": 48,
+     "h": 48
+    }
+   ],
+   "png": "Animation_Frames/19_Sequential_Crusher_Hall/03.png"
+  },
+  {
+   "index": 4,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 36,
+     "y": 16,
+     "w": 48,
+     "h": 48
+    },
+    {
+     "kind": "danger",
+     "x": 136,
+     "y": 92,
+     "w": 48,
+     "h": 48
+    },
+    {
+     "kind": "danger",
+     "x": 236,
+     "y": 16,
+     "w": 48,
+     "h": 48
+    }
+   ],
+   "png": "Animation_Frames/19_Sequential_Crusher_Hall/04.png"
+  },
+  {
+   "index": 5,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 36,
+     "y": 16,
+     "w": 48,
+     "h": 48
+    },
+    {
+     "kind": "danger",
+     "x": 136,
+     "y": 80,
+     "w": 48,
+     "h": 48
+    },
+    {
+     "kind": "danger",
+     "x": 236,
+     "y": 24,
+     "w": 48,
+     "h": 48
+    }
+   ],
+   "png": "Animation_Frames/19_Sequential_Crusher_Hall/05.png"
+  },
+  {
+   "index": 6,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 36,
+     "y": 16,
+     "w": 48,
+     "h": 48
+    },
+    {
+     "kind": "danger",
+     "x": 136,
+     "y": 51,
+     "w": 48,
+     "h": 48
+    },
+    {
+     "kind": "danger",
+     "x": 236,
+     "y": 61,
+     "w": 48,
+     "h": 48
+    }
+   ],
+   "png": "Animation_Frames/19_Sequential_Crusher_Hall/06.png"
+  },
+  {
+   "index": 7,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 36,
+     "y": 16,
+     "w": 48,
+     "h": 48
+    },
+    {
+     "kind": "danger",
+     "x": 136,
+     "y": 16,
+     "w": 48,
+     "h": 48
+    },
+    {
+     "kind": "danger",
+     "x": 236,
+     "y": 85,
+     "w": 48,
+     "h": 48
+    }
+   ],
+   "png": "Animation_Frames/19_Sequential_Crusher_Hall/07.png"
+  },
+  {
+   "index": 8,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 36,
+     "y": 16,
+     "w": 48,
+     "h": 48
+    },
+    {
+     "kind": "danger",
+     "x": 136,
+     "y": 16,
+     "w": 48,
+     "h": 48
+    },
+    {
+     "kind": "danger",
+     "x": 236,
+     "y": 92,
+     "w": 48,
+     "h": 48
+    }
+   ],
+   "png": "Animation_Frames/19_Sequential_Crusher_Hall/08.png"
+  },
+  {
+   "index": 9,
+   "phase": "inactive",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 36,
+     "y": 16,
+     "w": 48,
+     "h": 48
+    },
+    {
+     "kind": "danger",
+     "x": 136,
+     "y": 16,
+     "w": 48,
+     "h": 48
+    },
+    {
+     "kind": "danger",
+     "x": 236,
+     "y": 77,
+     "w": 48,
+     "h": 48
+    }
+   ],
+   "png": "Animation_Frames/19_Sequential_Crusher_Hall/09.png"
+  },
+  {
+   "index": 10,
+   "phase": "inactive",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 36,
+     "y": 54,
+     "w": 48,
+     "h": 48
+    },
+    {
+     "kind": "danger",
+     "x": 136,
+     "y": 16,
+     "w": 48,
+     "h": 48
+    },
+    {
+     "kind": "danger",
+     "x": 236,
+     "y": 47,
+     "w": 48,
+     "h": 48
+    }
+   ],
+   "png": "Animation_Frames/19_Sequential_Crusher_Hall/10.png"
+  },
+  {
+   "index": 11,
+   "phase": "reset",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 36,
+     "y": 82,
+     "w": 48,
+     "h": 48
+    },
+    {
+     "kind": "danger",
+     "x": 136,
+     "y": 16,
+     "w": 48,
+     "h": 48
+    },
+    {
+     "kind": "danger",
+     "x": 236,
+     "y": 16,
+     "w": 48,
+     "h": 48
+    }
+   ],
+   "png": "Animation_Frames/19_Sequential_Crusher_Hall/11.png"
+  }
+ ]
+}

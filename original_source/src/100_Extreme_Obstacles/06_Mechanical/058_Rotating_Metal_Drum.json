@@ -1,0 +1,459 @@
+{
+ "id": 58,
+ "gameID": 208,
+ "name": "Rotating Metal Drum",
+ "tier": "Nightmare",
+ "category": "06_Mechanical",
+ "solution": "Vault the orbiting teeth at their lowest.",
+ "activation": "approach",
+ "settings": {
+  "reset": "cycle",
+  "speed": 1,
+  "delayMs": 120
+ },
+ "frameSize": [
+  320,
+  192
+ ],
+ "pivot": [
+  160,
+  144
+ ],
+ "previewFrame": 5,
+ "image": "Individual_PNG/058_Rotating_Metal_Drum.png",
+ "sheet": "Spritesheets/058_Rotating_Metal_Drum.png",
+ "frames": [
+  {
+   "index": 0,
+   "phase": "idle",
+   "ms": 118,
+   "png": "Animation_Frames/058_Rotating_Metal_Drum/00.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 206,
+     "y": 102,
+     "w": 20,
+     "h": 20
+    },
+    {
+     "kind": "danger",
+     "x": 122,
+     "y": 150,
+     "w": 20,
+     "h": 20
+    },
+    {
+     "kind": "danger",
+     "x": 122,
+     "y": 53,
+     "w": 20,
+     "h": 20
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "phase": "warning",
+   "ms": 118,
+   "png": "Animation_Frames/058_Rotating_Metal_Drum/01.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 198,
+     "y": 130,
+     "w": 20,
+     "h": 20
+    },
+    {
+     "kind": "danger",
+     "x": 101,
+     "y": 130,
+     "w": 20,
+     "h": 20
+    },
+    {
+     "kind": "danger",
+     "x": 150,
+     "y": 46,
+     "w": 20,
+     "h": 20
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "phase": "activation",
+   "ms": 118,
+   "png": "Animation_Frames/058_Rotating_Metal_Drum/02.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 178,
+     "y": 150,
+     "w": 20,
+     "h": 20
+    },
+    {
+     "kind": "danger",
+     "x": 94,
+     "y": 102,
+     "w": 20,
+     "h": 20
+    },
+    {
+     "kind": "danger",
+     "x": 178,
+     "y": 53,
+     "w": 20,
+     "h": 20
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "phase": "movement",
+   "ms": 118,
+   "png": "Animation_Frames/058_Rotating_Metal_Drum/03.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 150,
+     "y": 158,
+     "w": 20,
+     "h": 20
+    },
+    {
+     "kind": "danger",
+     "x": 101,
+     "y": 74,
+     "w": 20,
+     "h": 20
+    },
+    {
+     "kind": "danger",
+     "x": 198,
+     "y": 74,
+     "w": 20,
+     "h": 20
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "phase": "active",
+   "ms": 118,
+   "png": "Animation_Frames/058_Rotating_Metal_Drum/04.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 122,
+     "y": 150,
+     "w": 20,
+     "h": 20
+    },
+    {
+     "kind": "danger",
+     "x": 122,
+     "y": 53,
+     "w": 20,
+     "h": 20
+    },
+    {
+     "kind": "danger",
+     "x": 206,
+     "y": 102,
+     "w": 20,
+     "h": 20
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "phase": "attack",
+   "ms": 118,
+   "png": "Animation_Frames/058_Rotating_Metal_Drum/05.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 101,
+     "y": 130,
+     "w": 20,
+     "h": 20
+    },
+    {
+     "kind": "danger",
+     "x": 150,
+     "y": 46,
+     "w": 20,
+     "h": 20
+    },
+    {
+     "kind": "danger",
+     "x": 198,
+     "y": 130,
+     "w": 20,
+     "h": 20
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "phase": "attack",
+   "ms": 118,
+   "png": "Animation_Frames/058_Rotating_Metal_Drum/06.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 94,
+     "y": 102,
+     "w": 20,
+     "h": 20
+    },
+    {
+     "kind": "danger",
+     "x": 178,
+     "y": 53,
+     "w": 20,
+     "h": 20
+    },
+    {
+     "kind": "danger",
+     "x": 178,
+     "y": 150,
+     "w": 20,
+     "h": 20
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "phase": "active",
+   "ms": 118,
+   "png": "Animation_Frames/058_Rotating_Metal_Drum/07.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 101,
+     "y": 74,
+     "w": 20,
+     "h": 20
+    },
+    {
+     "kind": "danger",
+     "x": 198,
+     "y": 74,
+     "w": 20,
+     "h": 20
+    },
+    {
+     "kind": "danger",
+     "x": 150,
+     "y": 158,
+     "w": 20,
+     "h": 20
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "phase": "movement",
+   "ms": 118,
+   "png": "Animation_Frames/058_Rotating_Metal_Drum/08.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 122,
+     "y": 53,
+     "w": 20,
+     "h": 20
+    },
+    {
+     "kind": "danger",
+     "x": 206,
+     "y": 102,
+     "w": 20,
+     "h": 20
+    },
+    {
+     "kind": "danger",
+     "x": 122,
+     "y": 150,
+     "w": 20,
+     "h": 20
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "phase": "deactivation",
+   "ms": 118,
+   "png": "Animation_Frames/058_Rotating_Metal_Drum/09.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 150,
+     "y": 46,
+     "w": 20,
+     "h": 20
+    },
+    {
+     "kind": "danger",
+     "x": 198,
+     "y": 130,
+     "w": 20,
+     "h": 20
+    },
+    {
+     "kind": "danger",
+     "x": 101,
+     "y": 130,
+     "w": 20,
+     "h": 20
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "phase": "inactive",
+   "ms": 118,
+   "png": "Animation_Frames/058_Rotating_Metal_Drum/10.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 178,
+     "y": 53,
+     "w": 20,
+     "h": 20
+    },
+    {
+     "kind": "danger",
+     "x": 178,
+     "y": 150,
+     "w": 20,
+     "h": 20
+    },
+    {
+     "kind": "danger",
+     "x": 94,
+     "y": 102,
+     "w": 20,
+     "h": 20
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "phase": "reset",
+   "ms": 118,
+   "png": "Animation_Frames/058_Rotating_Metal_Drum/11.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 198,
+     "y": 74,
+     "w": 20,
+     "h": 20
+    },
+    {
+     "kind": "danger",
+     "x": 150,
+     "y": 158,
+     "w": 20,
+     "h": 20
+    },
+    {
+     "kind": "danger",
+     "x": 101,
+     "y": 74,
+     "w": 20,
+     "h": 20
+    }
+   ]
+  }
+ ]
+}

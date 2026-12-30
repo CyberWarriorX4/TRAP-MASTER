@@ -1,0 +1,68 @@
+{
+ "id": 22,
+ "name": "Vertical Laser Beam",
+ "image": "Electric_Laser_Traps/22_Vertical_Laser_Beam.png",
+ "sheet": "Animation_Frames/22_Vertical_Laser_Beam/22_Vertical_Laser_Beam_sheet.png",
+ "previewFrame": 1,
+ "frameSize": [
+  128,
+  128
+ ],
+ "pivot": [
+  64,
+  0
+ ],
+ "frames": [
+  {
+   "index": 0,
+   "phase": "idle",
+   "ms": 100,
+   "colliders": []
+  },
+  {
+   "index": 1,
+   "phase": "activation",
+   "ms": 100,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "rect",
+     "x": 60,
+     "y": 42,
+     "w": 8,
+     "h": 82
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "phase": "attack",
+   "ms": 100,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "rect",
+     "x": 60,
+     "y": 42,
+     "w": 8,
+     "h": 82
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "phase": "deactivation",
+   "ms": 100,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "rect",
+     "x": 60,
+     "y": 42,
+     "w": 8,
+     "h": 82
+    }
+   ]
+  }
+ ]
+}

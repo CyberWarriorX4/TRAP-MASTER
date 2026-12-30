@@ -1,0 +1,375 @@
+{
+ "id": 68,
+ "gameID": 218,
+ "name": "Fireball Projectile Corridor",
+ "tier": "Insane",
+ "category": "07_Elemental",
+ "solution": "Slip between the two fireballs.",
+ "activation": "approach",
+ "settings": {
+  "reset": "cycle",
+  "speed": 1,
+  "delayMs": 120
+ },
+ "frameSize": [
+  320,
+  192
+ ],
+ "pivot": [
+  160,
+  144
+ ],
+ "previewFrame": 5,
+ "image": "Individual_PNG/068_Fireball_Projectile_Corridor.png",
+ "sheet": "Spritesheets/068_Fireball_Projectile_Corridor.png",
+ "frames": [
+  {
+   "index": 0,
+   "phase": "idle",
+   "ms": 112,
+   "png": "Animation_Frames/068_Fireball_Projectile_Corridor/00.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 25,
+     "y": 68,
+     "w": 30,
+     "h": 27
+    },
+    {
+     "kind": "danger",
+     "x": 265,
+     "y": 68,
+     "w": 30,
+     "h": 27
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "phase": "warning",
+   "ms": 112,
+   "png": "Animation_Frames/068_Fireball_Projectile_Corridor/01.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 41,
+     "y": 49,
+     "w": 30,
+     "h": 27
+    },
+    {
+     "kind": "danger",
+     "x": 249,
+     "y": 87,
+     "w": 30,
+     "h": 27
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "phase": "activation",
+   "ms": 112,
+   "png": "Animation_Frames/068_Fireball_Projectile_Corridor/02.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 85,
+     "y": 35,
+     "w": 30,
+     "h": 27
+    },
+    {
+     "kind": "danger",
+     "x": 205,
+     "y": 101,
+     "w": 30,
+     "h": 27
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "phase": "movement",
+   "ms": 112,
+   "png": "Animation_Frames/068_Fireball_Projectile_Corridor/03.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 145,
+     "y": 30,
+     "w": 30,
+     "h": 27
+    },
+    {
+     "kind": "danger",
+     "x": 145,
+     "y": 106,
+     "w": 30,
+     "h": 27
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "phase": "active",
+   "ms": 112,
+   "png": "Animation_Frames/068_Fireball_Projectile_Corridor/04.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 205,
+     "y": 35,
+     "w": 30,
+     "h": 27
+    },
+    {
+     "kind": "danger",
+     "x": 85,
+     "y": 101,
+     "w": 30,
+     "h": 27
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "phase": "attack",
+   "ms": 112,
+   "png": "Animation_Frames/068_Fireball_Projectile_Corridor/05.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 249,
+     "y": 49,
+     "w": 30,
+     "h": 27
+    },
+    {
+     "kind": "danger",
+     "x": 41,
+     "y": 87,
+     "w": 30,
+     "h": 27
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "phase": "attack",
+   "ms": 112,
+   "png": "Animation_Frames/068_Fireball_Projectile_Corridor/06.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 265,
+     "y": 68,
+     "w": 30,
+     "h": 27
+    },
+    {
+     "kind": "danger",
+     "x": 25,
+     "y": 68,
+     "w": 30,
+     "h": 27
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "phase": "active",
+   "ms": 112,
+   "png": "Animation_Frames/068_Fireball_Projectile_Corridor/07.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 249,
+     "y": 87,
+     "w": 30,
+     "h": 27
+    },
+    {
+     "kind": "danger",
+     "x": 41,
+     "y": 49,
+     "w": 30,
+     "h": 27
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "phase": "movement",
+   "ms": 112,
+   "png": "Animation_Frames/068_Fireball_Projectile_Corridor/08.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 205,
+     "y": 101,
+     "w": 30,
+     "h": 27
+    },
+    {
+     "kind": "danger",
+     "x": 85,
+     "y": 35,
+     "w": 30,
+     "h": 27
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "phase": "deactivation",
+   "ms": 112,
+   "png": "Animation_Frames/068_Fireball_Projectile_Corridor/09.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 145,
+     "y": 106,
+     "w": 30,
+     "h": 27
+    },
+    {
+     "kind": "danger",
+     "x": 145,
+     "y": 30,
+     "w": 30,
+     "h": 27
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "phase": "inactive",
+   "ms": 112,
+   "png": "Animation_Frames/068_Fireball_Projectile_Corridor/10.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 85,
+     "y": 101,
+     "w": 30,
+     "h": 27
+    },
+    {
+     "kind": "danger",
+     "x": 205,
+     "y": 35,
+     "w": 30,
+     "h": 27
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "phase": "reset",
+   "ms": 112,
+   "png": "Animation_Frames/068_Fireball_Projectile_Corridor/11.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 41,
+     "y": 87,
+     "w": 30,
+     "h": 27
+    },
+    {
+     "kind": "danger",
+     "x": 249,
+     "y": 49,
+     "w": 30,
+     "h": 27
+    }
+   ]
+  }
+ ]
+}

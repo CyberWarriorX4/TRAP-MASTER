@@ -1,0 +1,710 @@
+{
+ "id": 21,
+ "name": "Gravity Switching Corridor",
+ "category": "Gravity_Physics",
+ "tier": "Nightmare",
+ "solution": "Ride the alternating ceiling bands.",
+ "image": "Individual_PNG/21_Gravity_Switching_Corridor.png",
+ "sheet": "Spritesheets/21_Gravity_Switching_Corridor.png",
+ "frameSize": [
+  320,
+  192
+ ],
+ "previewFrame": 4,
+ "pivot": [
+  160,
+  144
+ ],
+ "activation": "approach within 232 px of centre",
+ "settings": {
+  "speed": 1,
+  "delayMs": 90,
+  "reset": "cycle"
+ },
+ "frames": [
+  {
+   "index": 0,
+   "phase": "idle",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "down",
+     "x": 6,
+     "y": 0,
+     "w": 78,
+     "h": 144
+    },
+    {
+     "kind": "up",
+     "x": 84,
+     "y": 0,
+     "w": 78,
+     "h": 144
+    },
+    {
+     "kind": "danger",
+     "x": 108,
+     "y": 118,
+     "w": 28,
+     "h": 26
+    },
+    {
+     "kind": "down",
+     "x": 162,
+     "y": 0,
+     "w": 78,
+     "h": 144
+    },
+    {
+     "kind": "up",
+     "x": 240,
+     "y": 0,
+     "w": 78,
+     "h": 144
+    },
+    {
+     "kind": "danger",
+     "x": 264,
+     "y": 118,
+     "w": 28,
+     "h": 26
+    }
+   ],
+   "png": "Animation_Frames/21_Gravity_Switching_Corridor/00.png"
+  },
+  {
+   "index": 1,
+   "phase": "activation",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "down",
+     "x": 6,
+     "y": 0,
+     "w": 78,
+     "h": 144
+    },
+    {
+     "kind": "up",
+     "x": 84,
+     "y": 0,
+     "w": 78,
+     "h": 144
+    },
+    {
+     "kind": "danger",
+     "x": 108,
+     "y": 118,
+     "w": 28,
+     "h": 26
+    },
+    {
+     "kind": "down",
+     "x": 162,
+     "y": 0,
+     "w": 78,
+     "h": 144
+    },
+    {
+     "kind": "up",
+     "x": 240,
+     "y": 0,
+     "w": 78,
+     "h": 144
+    },
+    {
+     "kind": "danger",
+     "x": 264,
+     "y": 118,
+     "w": 28,
+     "h": 26
+    }
+   ],
+   "png": "Animation_Frames/21_Gravity_Switching_Corridor/01.png"
+  },
+  {
+   "index": 2,
+   "phase": "movement",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "down",
+     "x": 6,
+     "y": 0,
+     "w": 78,
+     "h": 144
+    },
+    {
+     "kind": "up",
+     "x": 84,
+     "y": 0,
+     "w": 78,
+     "h": 144
+    },
+    {
+     "kind": "danger",
+     "x": 108,
+     "y": 118,
+     "w": 28,
+     "h": 26
+    },
+    {
+     "kind": "down",
+     "x": 162,
+     "y": 0,
+     "w": 78,
+     "h": 144
+    },
+    {
+     "kind": "up",
+     "x": 240,
+     "y": 0,
+     "w": 78,
+     "h": 144
+    },
+    {
+     "kind": "danger",
+     "x": 264,
+     "y": 118,
+     "w": 28,
+     "h": 26
+    }
+   ],
+   "png": "Animation_Frames/21_Gravity_Switching_Corridor/02.png"
+  },
+  {
+   "index": 3,
+   "phase": "movement",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "down",
+     "x": 6,
+     "y": 0,
+     "w": 78,
+     "h": 144
+    },
+    {
+     "kind": "up",
+     "x": 84,
+     "y": 0,
+     "w": 78,
+     "h": 144
+    },
+    {
+     "kind": "danger",
+     "x": 108,
+     "y": 118,
+     "w": 28,
+     "h": 26
+    },
+    {
+     "kind": "down",
+     "x": 162,
+     "y": 0,
+     "w": 78,
+     "h": 144
+    },
+    {
+     "kind": "up",
+     "x": 240,
+     "y": 0,
+     "w": 78,
+     "h": 144
+    },
+    {
+     "kind": "danger",
+     "x": 264,
+     "y": 118,
+     "w": 28,
+     "h": 26
+    }
+   ],
+   "png": "Animation_Frames/21_Gravity_Switching_Corridor/03.png"
+  },
+  {
+   "index": 4,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "down",
+     "x": 6,
+     "y": 0,
+     "w": 78,
+     "h": 144
+    },
+    {
+     "kind": "up",
+     "x": 84,
+     "y": 0,
+     "w": 78,
+     "h": 144
+    },
+    {
+     "kind": "danger",
+     "x": 108,
+     "y": 118,
+     "w": 28,
+     "h": 26
+    },
+    {
+     "kind": "down",
+     "x": 162,
+     "y": 0,
+     "w": 78,
+     "h": 144
+    },
+    {
+     "kind": "up",
+     "x": 240,
+     "y": 0,
+     "w": 78,
+     "h": 144
+    },
+    {
+     "kind": "danger",
+     "x": 264,
+     "y": 118,
+     "w": 28,
+     "h": 26
+    }
+   ],
+   "png": "Animation_Frames/21_Gravity_Switching_Corridor/04.png"
+  },
+  {
+   "index": 5,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "down",
+     "x": 6,
+     "y": 0,
+     "w": 78,
+     "h": 144
+    },
+    {
+     "kind": "up",
+     "x": 84,
+     "y": 0,
+     "w": 78,
+     "h": 144
+    },
+    {
+     "kind": "danger",
+     "x": 108,
+     "y": 118,
+     "w": 28,
+     "h": 26
+    },
+    {
+     "kind": "down",
+     "x": 162,
+     "y": 0,
+     "w": 78,
+     "h": 144
+    },
+    {
+     "kind": "up",
+     "x": 240,
+     "y": 0,
+     "w": 78,
+     "h": 144
+    },
+    {
+     "kind": "danger",
+     "x": 264,
+     "y": 118,
+     "w": 28,
+     "h": 26
+    }
+   ],
+   "png": "Animation_Frames/21_Gravity_Switching_Corridor/05.png"
+  },
+  {
+   "index": 6,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "down",
+     "x": 6,
+     "y": 0,
+     "w": 78,
+     "h": 144
+    },
+    {
+     "kind": "up",
+     "x": 84,
+     "y": 0,
+     "w": 78,
+     "h": 144
+    },
+    {
+     "kind": "danger",
+     "x": 108,
+     "y": 118,
+     "w": 28,
+     "h": 26
+    },
+    {
+     "kind": "down",
+     "x": 162,
+     "y": 0,
+     "w": 78,
+     "h": 144
+    },
+    {
+     "kind": "up",
+     "x": 240,
+     "y": 0,
+     "w": 78,
+     "h": 144
+    },
+    {
+     "kind": "danger",
+     "x": 264,
+     "y": 118,
+     "w": 28,
+     "h": 26
+    }
+   ],
+   "png": "Animation_Frames/21_Gravity_Switching_Corridor/06.png"
+  },
+  {
+   "index": 7,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "down",
+     "x": 6,
+     "y": 0,
+     "w": 78,
+     "h": 144
+    },
+    {
+     "kind": "up",
+     "x": 84,
+     "y": 0,
+     "w": 78,
+     "h": 144
+    },
+    {
+     "kind": "danger",
+     "x": 108,
+     "y": 118,
+     "w": 28,
+     "h": 26
+    },
+    {
+     "kind": "down",
+     "x": 162,
+     "y": 0,
+     "w": 78,
+     "h": 144
+    },
+    {
+     "kind": "up",
+     "x": 240,
+     "y": 0,
+     "w": 78,
+     "h": 144
+    },
+    {
+     "kind": "danger",
+     "x": 264,
+     "y": 118,
+     "w": 28,
+     "h": 26
+    }
+   ],
+   "png": "Animation_Frames/21_Gravity_Switching_Corridor/07.png"
+  },
+  {
+   "index": 8,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "down",
+     "x": 6,
+     "y": 0,
+     "w": 78,
+     "h": 144
+    },
+    {
+     "kind": "up",
+     "x": 84,
+     "y": 0,
+     "w": 78,
+     "h": 144
+    },
+    {
+     "kind": "danger",
+     "x": 108,
+     "y": 118,
+     "w": 28,
+     "h": 26
+    },
+    {
+     "kind": "down",
+     "x": 162,
+     "y": 0,
+     "w": 78,
+     "h": 144
+    },
+    {
+     "kind": "up",
+     "x": 240,
+     "y": 0,
+     "w": 78,
+     "h": 144
+    },
+    {
+     "kind": "danger",
+     "x": 264,
+     "y": 118,
+     "w": 28,
+     "h": 26
+    }
+   ],
+   "png": "Animation_Frames/21_Gravity_Switching_Corridor/08.png"
+  },
+  {
+   "index": 9,
+   "phase": "inactive",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "down",
+     "x": 6,
+     "y": 0,
+     "w": 78,
+     "h": 144
+    },
+    {
+     "kind": "up",
+     "x": 84,
+     "y": 0,
+     "w": 78,
+     "h": 144
+    },
+    {
+     "kind": "danger",
+     "x": 108,
+     "y": 118,
+     "w": 28,
+     "h": 26
+    },
+    {
+     "kind": "down",
+     "x": 162,
+     "y": 0,
+     "w": 78,
+     "h": 144
+    },
+    {
+     "kind": "up",
+     "x": 240,
+     "y": 0,
+     "w": 78,
+     "h": 144
+    },
+    {
+     "kind": "danger",
+     "x": 264,
+     "y": 118,
+     "w": 28,
+     "h": 26
+    }
+   ],
+   "png": "Animation_Frames/21_Gravity_Switching_Corridor/09.png"
+  },
+  {
+   "index": 10,
+   "phase": "inactive",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "down",
+     "x": 6,
+     "y": 0,
+     "w": 78,
+     "h": 144
+    },
+    {
+     "kind": "up",
+     "x": 84,
+     "y": 0,
+     "w": 78,
+     "h": 144
+    },
+    {
+     "kind": "danger",
+     "x": 108,
+     "y": 118,
+     "w": 28,
+     "h": 26
+    },
+    {
+     "kind": "down",
+     "x": 162,
+     "y": 0,
+     "w": 78,
+     "h": 144
+    },
+    {
+     "kind": "up",
+     "x": 240,
+     "y": 0,
+     "w": 78,
+     "h": 144
+    },
+    {
+     "kind": "danger",
+     "x": 264,
+     "y": 118,
+     "w": 28,
+     "h": 26
+    }
+   ],
+   "png": "Animation_Frames/21_Gravity_Switching_Corridor/10.png"
+  },
+  {
+   "index": 11,
+   "phase": "reset",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "down",
+     "x": 6,
+     "y": 0,
+     "w": 78,
+     "h": 144
+    },
+    {
+     "kind": "up",
+     "x": 84,
+     "y": 0,
+     "w": 78,
+     "h": 144
+    },
+    {
+     "kind": "danger",
+     "x": 108,
+     "y": 118,
+     "w": 28,
+     "h": 26
+    },
+    {
+     "kind": "down",
+     "x": 162,
+     "y": 0,
+     "w": 78,
+     "h": 144
+    },
+    {
+     "kind": "up",
+     "x": 240,
+     "y": 0,
+     "w": 78,
+     "h": 144
+    },
+    {
+     "kind": "danger",
+     "x": 264,
+     "y": 118,
+     "w": 28,
+     "h": 26
+    }
+   ],
+   "png": "Animation_Frames/21_Gravity_Switching_Corridor/11.png"
+  }
+ ]
+}

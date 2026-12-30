@@ -1,0 +1,375 @@
+{
+ "id": 98,
+ "gameID": 248,
+ "name": "Endless Falling Platform Tower",
+ "tier": "Impossible",
+ "category": "10_Impossible_Combinations",
+ "solution": "Climb the recycling lifts.",
+ "activation": "approach",
+ "settings": {
+  "reset": "cycle",
+  "speed": 1,
+  "delayMs": 120
+ },
+ "frameSize": [
+  320,
+  192
+ ],
+ "pivot": [
+  160,
+  144
+ ],
+ "previewFrame": 5,
+ "image": "Individual_PNG/098_Endless_Falling_Platform_Tower.png",
+ "sheet": "Spritesheets/098_Endless_Falling_Platform_Tower.png",
+ "frames": [
+  {
+   "index": 0,
+   "phase": "idle",
+   "ms": 106,
+   "png": "Animation_Frames/098_Endless_Falling_Platform_Tower/00.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 44,
+     "y": 68,
+     "w": 30,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 146,
+     "y": 104,
+     "w": 30,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 248,
+     "y": 140,
+     "w": 30,
+     "h": 18
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "phase": "warning",
+   "ms": 106,
+   "png": "Animation_Frames/098_Endless_Falling_Platform_Tower/01.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 44,
+     "y": 76,
+     "w": 30,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 146,
+     "y": 112,
+     "w": 30,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 248,
+     "y": 148,
+     "w": 30,
+     "h": 18
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "phase": "activation",
+   "ms": 106,
+   "png": "Animation_Frames/098_Endless_Falling_Platform_Tower/02.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 44,
+     "y": 84,
+     "w": 30,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 146,
+     "y": 120,
+     "w": 30,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 248,
+     "y": 156,
+     "w": 30,
+     "h": 18
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "phase": "movement",
+   "ms": 106,
+   "png": "Animation_Frames/098_Endless_Falling_Platform_Tower/03.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 44,
+     "y": 92,
+     "w": 30,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 146,
+     "y": 128,
+     "w": 30,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 248,
+     "y": 68,
+     "w": 30,
+     "h": 18
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "phase": "active",
+   "ms": 106,
+   "png": "Animation_Frames/098_Endless_Falling_Platform_Tower/04.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 44,
+     "y": 100,
+     "w": 30,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 146,
+     "y": 136,
+     "w": 30,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 248,
+     "y": 76,
+     "w": 30,
+     "h": 18
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "phase": "attack",
+   "ms": 106,
+   "png": "Animation_Frames/098_Endless_Falling_Platform_Tower/05.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 44,
+     "y": 108,
+     "w": 30,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 146,
+     "y": 144,
+     "w": 30,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 248,
+     "y": 84,
+     "w": 30,
+     "h": 18
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "phase": "attack",
+   "ms": 106,
+   "png": "Animation_Frames/098_Endless_Falling_Platform_Tower/06.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 44,
+     "y": 116,
+     "w": 30,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 146,
+     "y": 152,
+     "w": 30,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 248,
+     "y": 92,
+     "w": 30,
+     "h": 18
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "phase": "active",
+   "ms": 106,
+   "png": "Animation_Frames/098_Endless_Falling_Platform_Tower/07.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 44,
+     "y": 124,
+     "w": 30,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 146,
+     "y": 160,
+     "w": 30,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 248,
+     "y": 100,
+     "w": 30,
+     "h": 18
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "phase": "movement",
+   "ms": 106,
+   "png": "Animation_Frames/098_Endless_Falling_Platform_Tower/08.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 44,
+     "y": 132,
+     "w": 30,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 146,
+     "y": 72,
+     "w": 30,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 248,
+     "y": 108,
+     "w": 30,
+     "h": 18
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "phase": "deactivation",
+   "ms": 106,
+   "png": "Animation_Frames/098_Endless_Falling_Platform_Tower/09.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 44,
+     "y": 140,
+     "w": 30,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 146,
+     "y": 80,
+     "w": 30,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 248,
+     "y": 116,
+     "w": 30,
+     "h": 18
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "phase": "inactive",
+   "ms": 106,
+   "png": "Animation_Frames/098_Endless_Falling_Platform_Tower/10.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 44,
+     "y": 148,
+     "w": 30,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 146,
+     "y": 88,
+     "w": 30,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 248,
+     "y": 124,
+     "w": 30,
+     "h": 18
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "phase": "reset",
+   "ms": 106,
+   "png": "Animation_Frames/098_Endless_Falling_Platform_Tower/11.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 44,
+     "y": 156,
+     "w": 30,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 146,
+     "y": 96,
+     "w": 30,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 248,
+     "y": 132,
+     "w": 30,
+     "h": 18
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,107 @@
+{
+ "id": 12,
+ "name": "Ceiling Arrow Launcher",
+ "image": "Projectile_Traps/12_Ceiling_Arrow_Launcher.png",
+ "sheet": "Animation_Frames/12_Ceiling_Arrow_Launcher/12_Ceiling_Arrow_Launcher_sheet.png",
+ "previewFrame": 4,
+ "frameSize": [
+  128,
+  128
+ ],
+ "pivot": [
+  64,
+  0
+ ],
+ "frames": [
+  {
+   "index": 0,
+   "phase": "idle",
+   "ms": 100,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "rect",
+     "x": 57,
+     "y": 17,
+     "w": 14,
+     "h": 62
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "phase": "activation",
+   "ms": 100,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "rect",
+     "x": 57,
+     "y": 20,
+     "w": 14,
+     "h": 62
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "phase": "movement",
+   "ms": 100,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "rect",
+     "x": 57,
+     "y": 32,
+     "w": 14,
+     "h": 62
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "phase": "attack",
+   "ms": 100,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "rect",
+     "x": 57,
+     "y": 46,
+     "w": 14,
+     "h": 62
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "phase": "retraction",
+   "ms": 100,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "rect",
+     "x": 57,
+     "y": 57,
+     "w": 14,
+     "h": 62
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "phase": "deactivation",
+   "ms": 100,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "rect",
+     "x": 57,
+     "y": 35,
+     "w": 14,
+     "h": 62
+    }
+   ]
+  }
+ ]
+}

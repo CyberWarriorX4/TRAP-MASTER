@@ -1,0 +1,543 @@
+{
+ "id": 99,
+ "gameID": 249,
+ "name": "Final Nightmare Obstacle Gauntlet",
+ "tier": "Impossible",
+ "category": "10_Impossible_Combinations",
+ "solution": "Chain the moving steps between the drill and flame.",
+ "activation": "approach",
+ "settings": {
+  "reset": "cycle",
+  "speed": 1,
+  "delayMs": 120
+ },
+ "frameSize": [
+  320,
+  192
+ ],
+ "pivot": [
+  160,
+  144
+ ],
+ "previewFrame": 5,
+ "image": "Individual_PNG/099_Final_Nightmare_Obstacle_Gauntlet.png",
+ "sheet": "Spritesheets/099_Final_Nightmare_Obstacle_Gauntlet.png",
+ "frames": [
+  {
+   "index": 0,
+   "phase": "idle",
+   "ms": 106,
+   "png": "Animation_Frames/099_Final_Nightmare_Obstacle_Gauntlet/00.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 36,
+     "y": 126,
+     "w": 34,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 160,
+     "y": 100,
+     "w": 34,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 268,
+     "y": 126,
+     "w": 34,
+     "h": 18
+    },
+    {
+     "kind": "danger",
+     "x": 89,
+     "y": 58,
+     "w": 34,
+     "h": 29
+    },
+    {
+     "kind": "danger",
+     "x": 198,
+     "y": 124,
+     "w": 23,
+     "h": 20
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "phase": "warning",
+   "ms": 106,
+   "png": "Animation_Frames/099_Final_Nightmare_Obstacle_Gauntlet/01.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 46,
+     "y": 126,
+     "w": 34,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 162,
+     "y": 100,
+     "w": 34,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 262,
+     "y": 126,
+     "w": 34,
+     "h": 18
+    },
+    {
+     "kind": "danger",
+     "x": 89,
+     "y": 52,
+     "w": 34,
+     "h": 29
+    },
+    {
+     "kind": "danger",
+     "x": 198,
+     "y": 134,
+     "w": 23,
+     "h": 20
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "phase": "activation",
+   "ms": 106,
+   "png": "Animation_Frames/099_Final_Nightmare_Obstacle_Gauntlet/02.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 52,
+     "y": 126,
+     "w": 34,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 160,
+     "y": 100,
+     "w": 34,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 254,
+     "y": 126,
+     "w": 34,
+     "h": 18
+    },
+    {
+     "kind": "danger",
+     "x": 89,
+     "y": 38,
+     "w": 34,
+     "h": 29
+    },
+    {
+     "kind": "danger",
+     "x": 198,
+     "y": 141,
+     "w": 23,
+     "h": 20
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "phase": "movement",
+   "ms": 106,
+   "png": "Animation_Frames/099_Final_Nightmare_Obstacle_Gauntlet/03.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 54,
+     "y": 126,
+     "w": 34,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 154,
+     "y": 100,
+     "w": 34,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 244,
+     "y": 126,
+     "w": 34,
+     "h": 18
+    },
+    {
+     "kind": "danger",
+     "x": 89,
+     "y": 18,
+     "w": 34,
+     "h": 29
+    },
+    {
+     "kind": "danger",
+     "x": 198,
+     "y": 144,
+     "w": 23,
+     "h": 20
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "phase": "active",
+   "ms": 106,
+   "png": "Animation_Frames/099_Final_Nightmare_Obstacle_Gauntlet/04.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 52,
+     "y": 126,
+     "w": 34,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 144,
+     "y": 100,
+     "w": 34,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 238,
+     "y": 126,
+     "w": 34,
+     "h": 18
+    },
+    {
+     "kind": "danger",
+     "x": 89,
+     "y": 18,
+     "w": 34,
+     "h": 29
+    },
+    {
+     "kind": "danger",
+     "x": 198,
+     "y": 141,
+     "w": 23,
+     "h": 20
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "phase": "attack",
+   "ms": 106,
+   "png": "Animation_Frames/099_Final_Nightmare_Obstacle_Gauntlet/05.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 46,
+     "y": 126,
+     "w": 34,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 136,
+     "y": 100,
+     "w": 34,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 234,
+     "y": 126,
+     "w": 34,
+     "h": 18
+    },
+    {
+     "kind": "danger",
+     "x": 89,
+     "y": 18,
+     "w": 34,
+     "h": 29
+    },
+    {
+     "kind": "danger",
+     "x": 198,
+     "y": 134,
+     "w": 23,
+     "h": 20
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "phase": "attack",
+   "ms": 106,
+   "png": "Animation_Frames/099_Final_Nightmare_Obstacle_Gauntlet/06.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 36,
+     "y": 126,
+     "w": 34,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 128,
+     "y": 100,
+     "w": 34,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 236,
+     "y": 126,
+     "w": 34,
+     "h": 18
+    },
+    {
+     "kind": "danger",
+     "x": 89,
+     "y": 18,
+     "w": 34,
+     "h": 29
+    },
+    {
+     "kind": "danger",
+     "x": 198,
+     "y": 124,
+     "w": 23,
+     "h": 20
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "phase": "active",
+   "ms": 106,
+   "png": "Animation_Frames/099_Final_Nightmare_Obstacle_Gauntlet/07.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 28,
+     "y": 126,
+     "w": 34,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 126,
+     "y": 100,
+     "w": 34,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 242,
+     "y": 126,
+     "w": 34,
+     "h": 18
+    },
+    {
+     "kind": "danger",
+     "x": 89,
+     "y": 18,
+     "w": 34,
+     "h": 29
+    },
+    {
+     "kind": "danger",
+     "x": 198,
+     "y": 114,
+     "w": 23,
+     "h": 20
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "phase": "movement",
+   "ms": 106,
+   "png": "Animation_Frames/099_Final_Nightmare_Obstacle_Gauntlet/08.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 20,
+     "y": 126,
+     "w": 34,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 128,
+     "y": 100,
+     "w": 34,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 250,
+     "y": 126,
+     "w": 34,
+     "h": 18
+    },
+    {
+     "kind": "danger",
+     "x": 89,
+     "y": 18,
+     "w": 34,
+     "h": 29
+    },
+    {
+     "kind": "danger",
+     "x": 198,
+     "y": 106,
+     "w": 23,
+     "h": 20
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "phase": "deactivation",
+   "ms": 106,
+   "png": "Animation_Frames/099_Final_Nightmare_Obstacle_Gauntlet/09.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 18,
+     "y": 126,
+     "w": 34,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 134,
+     "y": 100,
+     "w": 34,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 260,
+     "y": 126,
+     "w": 34,
+     "h": 18
+    },
+    {
+     "kind": "danger",
+     "x": 89,
+     "y": 18,
+     "w": 34,
+     "h": 29
+    },
+    {
+     "kind": "danger",
+     "x": 198,
+     "y": 104,
+     "w": 23,
+     "h": 20
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "phase": "inactive",
+   "ms": 106,
+   "png": "Animation_Frames/099_Final_Nightmare_Obstacle_Gauntlet/10.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 20,
+     "y": 126,
+     "w": 34,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 144,
+     "y": 100,
+     "w": 34,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 266,
+     "y": 126,
+     "w": 34,
+     "h": 18
+    },
+    {
+     "kind": "danger",
+     "x": 89,
+     "y": 38,
+     "w": 34,
+     "h": 29
+    },
+    {
+     "kind": "danger",
+     "x": 198,
+     "y": 106,
+     "w": 23,
+     "h": 20
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "phase": "reset",
+   "ms": 106,
+   "png": "Animation_Frames/099_Final_Nightmare_Obstacle_Gauntlet/11.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 26,
+     "y": 126,
+     "w": 34,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 152,
+     "y": 100,
+     "w": 34,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 270,
+     "y": 126,
+     "w": 34,
+     "h": 18
+    },
+    {
+     "kind": "danger",
+     "x": 89,
+     "y": 52,
+     "w": 34,
+     "h": 29
+    },
+    {
+     "kind": "danger",
+     "x": 198,
+     "y": 114,
+     "w": 23,
+     "h": 20
+    }
+   ]
+  }
+ ]
+}

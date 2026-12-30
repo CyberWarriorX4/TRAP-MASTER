@@ -1,0 +1,129 @@
+{
+ "id": 6,
+ "name": "Rotating Ceiling Saw",
+ "image": "Mechanical_Traps/06_Rotating_Ceiling_Saw.png",
+ "sheet": "Animation_Frames/06_Rotating_Ceiling_Saw/06_Rotating_Ceiling_Saw_sheet.png",
+ "previewFrame": 7,
+ "frameSize": [
+  128,
+  128
+ ],
+ "pivot": [
+  64,
+  0
+ ],
+ "frames": [
+  {
+   "index": 0,
+   "phase": "idle",
+   "ms": 80,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "circle",
+     "x": 64,
+     "y": 70,
+     "r": 39
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "phase": "activation",
+   "ms": 80,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "circle",
+     "x": 64,
+     "y": 70,
+     "r": 39
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "phase": "movement",
+   "ms": 80,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "circle",
+     "x": 64,
+     "y": 70,
+     "r": 39
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "phase": "movement",
+   "ms": 80,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "circle",
+     "x": 64,
+     "y": 70,
+     "r": 39
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "phase": "attack",
+   "ms": 80,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "circle",
+     "x": 64,
+     "y": 70,
+     "r": 39
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "phase": "attack",
+   "ms": 80,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "circle",
+     "x": 64,
+     "y": 70,
+     "r": 39
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "phase": "retraction",
+   "ms": 80,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "circle",
+     "x": 64,
+     "y": 70,
+     "r": 39
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "phase": "deactivation",
+   "ms": 80,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "circle",
+     "x": 64,
+     "y": 70,
+     "r": 39
+    }
+   ]
+  }
+ ]
+}

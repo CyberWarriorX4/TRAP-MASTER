@@ -1,0 +1,459 @@
+{
+ "id": 18,
+ "gameID": 168,
+ "name": "Retracting Wall Columns",
+ "tier": "Very Hard",
+ "category": "02_Wall",
+ "solution": "Run across the descending posts.",
+ "activation": "approach",
+ "settings": {
+  "reset": "cycle",
+  "speed": 1,
+  "delayMs": 120
+ },
+ "frameSize": [
+  320,
+  192
+ ],
+ "pivot": [
+  160,
+  144
+ ],
+ "previewFrame": 5,
+ "image": "Individual_PNG/018_Retracting_Wall_Columns.png",
+ "sheet": "Spritesheets/018_Retracting_Wall_Columns.png",
+ "frames": [
+  {
+   "index": 0,
+   "phase": "idle",
+   "ms": 130,
+   "png": "Animation_Frames/018_Retracting_Wall_Columns/00.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "wall",
+     "x": 44,
+     "y": 96,
+     "w": 40,
+     "h": 48
+    },
+    {
+     "kind": "wall",
+     "x": 140,
+     "y": 66,
+     "w": 40,
+     "h": 78
+    },
+    {
+     "kind": "wall",
+     "x": 236,
+     "y": 122,
+     "w": 40,
+     "h": 22
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "phase": "warning",
+   "ms": 130,
+   "png": "Animation_Frames/018_Retracting_Wall_Columns/01.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "wall",
+     "x": 44,
+     "y": 80,
+     "w": 40,
+     "h": 64
+    },
+    {
+     "kind": "wall",
+     "x": 140,
+     "y": 76,
+     "w": 40,
+     "h": 68
+    },
+    {
+     "kind": "wall",
+     "x": 236,
+     "y": 130,
+     "w": 40,
+     "h": 14
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "phase": "activation",
+   "ms": 130,
+   "png": "Animation_Frames/018_Retracting_Wall_Columns/02.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "wall",
+     "x": 44,
+     "y": 66,
+     "w": 40,
+     "h": 78
+    },
+    {
+     "kind": "wall",
+     "x": 140,
+     "y": 92,
+     "w": 40,
+     "h": 52
+    },
+    {
+     "kind": "wall",
+     "x": 236,
+     "y": 128,
+     "w": 40,
+     "h": 16
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "phase": "movement",
+   "ms": 130,
+   "png": "Animation_Frames/018_Retracting_Wall_Columns/03.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "wall",
+     "x": 44,
+     "y": 62,
+     "w": 40,
+     "h": 82
+    },
+    {
+     "kind": "wall",
+     "x": 140,
+     "y": 110,
+     "w": 40,
+     "h": 34
+    },
+    {
+     "kind": "wall",
+     "x": 236,
+     "y": 118,
+     "w": 40,
+     "h": 26
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "phase": "active",
+   "ms": 130,
+   "png": "Animation_Frames/018_Retracting_Wall_Columns/04.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "wall",
+     "x": 44,
+     "y": 66,
+     "w": 40,
+     "h": 78
+    },
+    {
+     "kind": "wall",
+     "x": 140,
+     "y": 124,
+     "w": 40,
+     "h": 20
+    },
+    {
+     "kind": "wall",
+     "x": 236,
+     "y": 102,
+     "w": 40,
+     "h": 42
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "phase": "attack",
+   "ms": 130,
+   "png": "Animation_Frames/018_Retracting_Wall_Columns/05.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "wall",
+     "x": 44,
+     "y": 80,
+     "w": 40,
+     "h": 64
+    },
+    {
+     "kind": "wall",
+     "x": 140,
+     "y": 130,
+     "w": 40,
+     "h": 14
+    },
+    {
+     "kind": "wall",
+     "x": 236,
+     "y": 84,
+     "w": 40,
+     "h": 60
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "phase": "attack",
+   "ms": 130,
+   "png": "Animation_Frames/018_Retracting_Wall_Columns/06.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "wall",
+     "x": 44,
+     "y": 96,
+     "w": 40,
+     "h": 48
+    },
+    {
+     "kind": "wall",
+     "x": 140,
+     "y": 126,
+     "w": 40,
+     "h": 18
+    },
+    {
+     "kind": "wall",
+     "x": 236,
+     "y": 70,
+     "w": 40,
+     "h": 74
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "phase": "active",
+   "ms": 130,
+   "png": "Animation_Frames/018_Retracting_Wall_Columns/07.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "wall",
+     "x": 44,
+     "y": 112,
+     "w": 40,
+     "h": 32
+    },
+    {
+     "kind": "wall",
+     "x": 140,
+     "y": 116,
+     "w": 40,
+     "h": 28
+    },
+    {
+     "kind": "wall",
+     "x": 236,
+     "y": 62,
+     "w": 40,
+     "h": 82
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "phase": "movement",
+   "ms": 130,
+   "png": "Animation_Frames/018_Retracting_Wall_Columns/08.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "wall",
+     "x": 44,
+     "y": 126,
+     "w": 40,
+     "h": 18
+    },
+    {
+     "kind": "wall",
+     "x": 140,
+     "y": 100,
+     "w": 40,
+     "h": 44
+    },
+    {
+     "kind": "wall",
+     "x": 236,
+     "y": 64,
+     "w": 40,
+     "h": 80
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "phase": "deactivation",
+   "ms": 130,
+   "png": "Animation_Frames/018_Retracting_Wall_Columns/09.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "wall",
+     "x": 44,
+     "y": 130,
+     "w": 40,
+     "h": 14
+    },
+    {
+     "kind": "wall",
+     "x": 140,
+     "y": 82,
+     "w": 40,
+     "h": 62
+    },
+    {
+     "kind": "wall",
+     "x": 236,
+     "y": 74,
+     "w": 40,
+     "h": 70
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "phase": "inactive",
+   "ms": 130,
+   "png": "Animation_Frames/018_Retracting_Wall_Columns/10.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "wall",
+     "x": 44,
+     "y": 126,
+     "w": 40,
+     "h": 18
+    },
+    {
+     "kind": "wall",
+     "x": 140,
+     "y": 68,
+     "w": 40,
+     "h": 76
+    },
+    {
+     "kind": "wall",
+     "x": 236,
+     "y": 90,
+     "w": 40,
+     "h": 54
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "phase": "reset",
+   "ms": 130,
+   "png": "Animation_Frames/018_Retracting_Wall_Columns/11.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "wall",
+     "x": 44,
+     "y": 114,
+     "w": 40,
+     "h": 30
+    },
+    {
+     "kind": "wall",
+     "x": 140,
+     "y": 62,
+     "w": 40,
+     "h": 82
+    },
+    {
+     "kind": "wall",
+     "x": 236,
+     "y": 108,
+     "w": 40,
+     "h": 36
+    }
+   ]
+  }
+ ]
+}

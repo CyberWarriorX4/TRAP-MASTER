@@ -1,0 +1,459 @@
+{
+ "id": 60,
+ "gameID": 210,
+ "name": "Giant Mechanical Press Room",
+ "tier": "Nightmare",
+ "category": "06_Mechanical",
+ "solution": "Follow the returning presses.",
+ "activation": "approach",
+ "settings": {
+  "reset": "cycle",
+  "speed": 1,
+  "delayMs": 120
+ },
+ "frameSize": [
+  320,
+  192
+ ],
+ "pivot": [
+  160,
+  144
+ ],
+ "previewFrame": 5,
+ "image": "Individual_PNG/060_Giant_Mechanical_Press_Room.png",
+ "sheet": "Spritesheets/060_Giant_Mechanical_Press_Room.png",
+ "frames": [
+  {
+   "index": 0,
+   "phase": "idle",
+   "ms": 118,
+   "png": "Animation_Frames/060_Giant_Mechanical_Press_Room/00.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 37,
+     "y": 13,
+     "w": 61,
+     "h": 34
+    },
+    {
+     "kind": "danger",
+     "x": 129,
+     "y": 96,
+     "w": 61,
+     "h": 34
+    },
+    {
+     "kind": "danger",
+     "x": 221,
+     "y": 57,
+     "w": 61,
+     "h": 34
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "phase": "warning",
+   "ms": 118,
+   "png": "Animation_Frames/060_Giant_Mechanical_Press_Room/01.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 37,
+     "y": 56,
+     "w": 61,
+     "h": 34
+    },
+    {
+     "kind": "danger",
+     "x": 129,
+     "y": 96,
+     "w": 61,
+     "h": 34
+    },
+    {
+     "kind": "danger",
+     "x": 221,
+     "y": 15,
+     "w": 61,
+     "h": 34
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "phase": "activation",
+   "ms": 118,
+   "png": "Animation_Frames/060_Giant_Mechanical_Press_Room/02.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 37,
+     "y": 87,
+     "w": 61,
+     "h": 34
+    },
+    {
+     "kind": "danger",
+     "x": 129,
+     "y": 74,
+     "w": 61,
+     "h": 34
+    },
+    {
+     "kind": "danger",
+     "x": 221,
+     "y": 13,
+     "w": 61,
+     "h": 34
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "phase": "movement",
+   "ms": 118,
+   "png": "Animation_Frames/060_Giant_Mechanical_Press_Room/03.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 37,
+     "y": 99,
+     "w": 61,
+     "h": 34
+    },
+    {
+     "kind": "danger",
+     "x": 129,
+     "y": 36,
+     "w": 61,
+     "h": 34
+    },
+    {
+     "kind": "danger",
+     "x": 221,
+     "y": 13,
+     "w": 61,
+     "h": 34
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "phase": "active",
+   "ms": 118,
+   "png": "Animation_Frames/060_Giant_Mechanical_Press_Room/04.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 37,
+     "y": 87,
+     "w": 61,
+     "h": 34
+    },
+    {
+     "kind": "danger",
+     "x": 129,
+     "y": 13,
+     "w": 61,
+     "h": 34
+    },
+    {
+     "kind": "danger",
+     "x": 221,
+     "y": 13,
+     "w": 61,
+     "h": 34
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "phase": "attack",
+   "ms": 118,
+   "png": "Animation_Frames/060_Giant_Mechanical_Press_Room/05.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 37,
+     "y": 56,
+     "w": 61,
+     "h": 34
+    },
+    {
+     "kind": "danger",
+     "x": 129,
+     "y": 13,
+     "w": 61,
+     "h": 34
+    },
+    {
+     "kind": "danger",
+     "x": 221,
+     "y": 13,
+     "w": 61,
+     "h": 34
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "phase": "attack",
+   "ms": 118,
+   "png": "Animation_Frames/060_Giant_Mechanical_Press_Room/06.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 37,
+     "y": 13,
+     "w": 61,
+     "h": 34
+    },
+    {
+     "kind": "danger",
+     "x": 129,
+     "y": 13,
+     "w": 61,
+     "h": 34
+    },
+    {
+     "kind": "danger",
+     "x": 221,
+     "y": 13,
+     "w": 61,
+     "h": 34
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "phase": "active",
+   "ms": 118,
+   "png": "Animation_Frames/060_Giant_Mechanical_Press_Room/07.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 37,
+     "y": 13,
+     "w": 61,
+     "h": 34
+    },
+    {
+     "kind": "danger",
+     "x": 129,
+     "y": 13,
+     "w": 61,
+     "h": 34
+    },
+    {
+     "kind": "danger",
+     "x": 221,
+     "y": 13,
+     "w": 61,
+     "h": 34
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "phase": "movement",
+   "ms": 118,
+   "png": "Animation_Frames/060_Giant_Mechanical_Press_Room/08.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 37,
+     "y": 13,
+     "w": 61,
+     "h": 34
+    },
+    {
+     "kind": "danger",
+     "x": 129,
+     "y": 13,
+     "w": 61,
+     "h": 34
+    },
+    {
+     "kind": "danger",
+     "x": 221,
+     "y": 55,
+     "w": 61,
+     "h": 34
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "phase": "deactivation",
+   "ms": 118,
+   "png": "Animation_Frames/060_Giant_Mechanical_Press_Room/09.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 37,
+     "y": 13,
+     "w": 61,
+     "h": 34
+    },
+    {
+     "kind": "danger",
+     "x": 129,
+     "y": 13,
+     "w": 61,
+     "h": 34
+    },
+    {
+     "kind": "danger",
+     "x": 221,
+     "y": 87,
+     "w": 61,
+     "h": 34
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "phase": "inactive",
+   "ms": 118,
+   "png": "Animation_Frames/060_Giant_Mechanical_Press_Room/10.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 37,
+     "y": 13,
+     "w": 61,
+     "h": 34
+    },
+    {
+     "kind": "danger",
+     "x": 129,
+     "y": 35,
+     "w": 61,
+     "h": 34
+    },
+    {
+     "kind": "danger",
+     "x": 221,
+     "y": 99,
+     "w": 61,
+     "h": 34
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "phase": "reset",
+   "ms": 118,
+   "png": "Animation_Frames/060_Giant_Mechanical_Press_Room/11.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 37,
+     "y": 13,
+     "w": 61,
+     "h": 34
+    },
+    {
+     "kind": "danger",
+     "x": 129,
+     "y": 73,
+     "w": 61,
+     "h": 34
+    },
+    {
+     "kind": "danger",
+     "x": 221,
+     "y": 88,
+     "w": 61,
+     "h": 34
+    }
+   ]
+  }
+ ]
+}

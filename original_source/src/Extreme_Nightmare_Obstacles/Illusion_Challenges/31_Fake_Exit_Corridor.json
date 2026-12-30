@@ -1,0 +1,458 @@
+{
+ "id": 31,
+ "name": "Fake Exit Corridor",
+ "category": "Illusion_Challenges",
+ "tier": "Insane",
+ "solution": "Avoid every red door on the way across.",
+ "image": "Individual_PNG/31_Fake_Exit_Corridor.png",
+ "sheet": "Spritesheets/31_Fake_Exit_Corridor.png",
+ "frameSize": [
+  320,
+  192
+ ],
+ "previewFrame": 4,
+ "pivot": [
+  160,
+  144
+ ],
+ "activation": "approach within 232 px of centre",
+ "settings": {
+  "speed": 1,
+  "delayMs": 160,
+  "reset": "cycle"
+ },
+ "frames": [
+  {
+   "index": 0,
+   "phase": "idle",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 49,
+     "y": 80,
+     "w": 30,
+     "h": 64
+    },
+    {
+     "kind": "danger",
+     "x": 145,
+     "y": 80,
+     "w": 30,
+     "h": 64
+    },
+    {
+     "kind": "danger",
+     "x": 241,
+     "y": 80,
+     "w": 30,
+     "h": 64
+    }
+   ],
+   "png": "Animation_Frames/31_Fake_Exit_Corridor/00.png"
+  },
+  {
+   "index": 1,
+   "phase": "activation",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 49,
+     "y": 80,
+     "w": 30,
+     "h": 64
+    },
+    {
+     "kind": "danger",
+     "x": 145,
+     "y": 80,
+     "w": 30,
+     "h": 64
+    },
+    {
+     "kind": "danger",
+     "x": 241,
+     "y": 80,
+     "w": 30,
+     "h": 64
+    }
+   ],
+   "png": "Animation_Frames/31_Fake_Exit_Corridor/01.png"
+  },
+  {
+   "index": 2,
+   "phase": "movement",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 49,
+     "y": 80,
+     "w": 30,
+     "h": 64
+    },
+    {
+     "kind": "danger",
+     "x": 145,
+     "y": 80,
+     "w": 30,
+     "h": 64
+    },
+    {
+     "kind": "danger",
+     "x": 241,
+     "y": 80,
+     "w": 30,
+     "h": 64
+    }
+   ],
+   "png": "Animation_Frames/31_Fake_Exit_Corridor/02.png"
+  },
+  {
+   "index": 3,
+   "phase": "movement",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 49,
+     "y": 80,
+     "w": 30,
+     "h": 64
+    },
+    {
+     "kind": "danger",
+     "x": 145,
+     "y": 80,
+     "w": 30,
+     "h": 64
+    },
+    {
+     "kind": "danger",
+     "x": 241,
+     "y": 80,
+     "w": 30,
+     "h": 64
+    }
+   ],
+   "png": "Animation_Frames/31_Fake_Exit_Corridor/03.png"
+  },
+  {
+   "index": 4,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 49,
+     "y": 80,
+     "w": 30,
+     "h": 64
+    },
+    {
+     "kind": "danger",
+     "x": 145,
+     "y": 80,
+     "w": 30,
+     "h": 64
+    },
+    {
+     "kind": "danger",
+     "x": 241,
+     "y": 80,
+     "w": 30,
+     "h": 64
+    }
+   ],
+   "png": "Animation_Frames/31_Fake_Exit_Corridor/04.png"
+  },
+  {
+   "index": 5,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 49,
+     "y": 80,
+     "w": 30,
+     "h": 64
+    },
+    {
+     "kind": "danger",
+     "x": 145,
+     "y": 80,
+     "w": 30,
+     "h": 64
+    },
+    {
+     "kind": "danger",
+     "x": 241,
+     "y": 80,
+     "w": 30,
+     "h": 64
+    }
+   ],
+   "png": "Animation_Frames/31_Fake_Exit_Corridor/05.png"
+  },
+  {
+   "index": 6,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 49,
+     "y": 80,
+     "w": 30,
+     "h": 64
+    },
+    {
+     "kind": "danger",
+     "x": 145,
+     "y": 80,
+     "w": 30,
+     "h": 64
+    },
+    {
+     "kind": "danger",
+     "x": 241,
+     "y": 80,
+     "w": 30,
+     "h": 64
+    }
+   ],
+   "png": "Animation_Frames/31_Fake_Exit_Corridor/06.png"
+  },
+  {
+   "index": 7,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 49,
+     "y": 80,
+     "w": 30,
+     "h": 64
+    },
+    {
+     "kind": "danger",
+     "x": 145,
+     "y": 80,
+     "w": 30,
+     "h": 64
+    },
+    {
+     "kind": "danger",
+     "x": 241,
+     "y": 80,
+     "w": 30,
+     "h": 64
+    }
+   ],
+   "png": "Animation_Frames/31_Fake_Exit_Corridor/07.png"
+  },
+  {
+   "index": 8,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 49,
+     "y": 80,
+     "w": 30,
+     "h": 64
+    },
+    {
+     "kind": "danger",
+     "x": 145,
+     "y": 80,
+     "w": 30,
+     "h": 64
+    },
+    {
+     "kind": "danger",
+     "x": 241,
+     "y": 80,
+     "w": 30,
+     "h": 64
+    }
+   ],
+   "png": "Animation_Frames/31_Fake_Exit_Corridor/08.png"
+  },
+  {
+   "index": 9,
+   "phase": "inactive",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 49,
+     "y": 80,
+     "w": 30,
+     "h": 64
+    },
+    {
+     "kind": "danger",
+     "x": 145,
+     "y": 80,
+     "w": 30,
+     "h": 64
+    },
+    {
+     "kind": "danger",
+     "x": 241,
+     "y": 80,
+     "w": 30,
+     "h": 64
+    }
+   ],
+   "png": "Animation_Frames/31_Fake_Exit_Corridor/09.png"
+  },
+  {
+   "index": 10,
+   "phase": "inactive",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 49,
+     "y": 80,
+     "w": 30,
+     "h": 64
+    },
+    {
+     "kind": "danger",
+     "x": 145,
+     "y": 80,
+     "w": 30,
+     "h": 64
+    },
+    {
+     "kind": "danger",
+     "x": 241,
+     "y": 80,
+     "w": 30,
+     "h": 64
+    }
+   ],
+   "png": "Animation_Frames/31_Fake_Exit_Corridor/10.png"
+  },
+  {
+   "index": 11,
+   "phase": "reset",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 49,
+     "y": 80,
+     "w": 30,
+     "h": 64
+    },
+    {
+     "kind": "danger",
+     "x": 145,
+     "y": 80,
+     "w": 30,
+     "h": 64
+    },
+    {
+     "kind": "danger",
+     "x": 241,
+     "y": 80,
+     "w": 30,
+     "h": 64
+    }
+   ],
+   "png": "Animation_Frames/31_Fake_Exit_Corridor/11.png"
+  }
+ ]
+}

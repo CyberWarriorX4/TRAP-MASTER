@@ -1,0 +1,459 @@
+{
+ "id": 94,
+ "gameID": 244,
+ "name": "Chase Sequence with Moving Walls",
+ "tier": "Impossible",
+ "category": "10_Impossible_Combinations",
+ "solution": "Keep ahead of the beast over the walls.",
+ "activation": "pass hunter",
+ "settings": {
+  "reset": "hold",
+  "speed": 1,
+  "delayMs": 60
+ },
+ "frameSize": [
+  320,
+  192
+ ],
+ "pivot": [
+  160,
+  144
+ ],
+ "previewFrame": 5,
+ "image": "Individual_PNG/094_Chase_Sequence_with_Moving_Walls.png",
+ "sheet": "Spritesheets/094_Chase_Sequence_with_Moving_Walls.png",
+ "frames": [
+  {
+   "index": 0,
+   "phase": "idle",
+   "ms": 106,
+   "png": "Animation_Frames/094_Chase_Sequence_with_Moving_Walls/00.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "wall",
+     "x": 88,
+     "y": 84,
+     "w": 40,
+     "h": 60
+    },
+    {
+     "kind": "wall",
+     "x": 236,
+     "y": 84,
+     "w": 40,
+     "h": 60
+    },
+    {
+     "kind": "hunter",
+     "x": 10,
+     "y": 59,
+     "w": 39,
+     "h": 54
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "phase": "warning",
+   "ms": 106,
+   "png": "Animation_Frames/094_Chase_Sequence_with_Moving_Walls/01.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "wall",
+     "x": 85,
+     "y": 84,
+     "w": 40,
+     "h": 60
+    },
+    {
+     "kind": "wall",
+     "x": 233,
+     "y": 84,
+     "w": 40,
+     "h": 60
+    },
+    {
+     "kind": "hunter",
+     "x": 32,
+     "y": 59,
+     "w": 39,
+     "h": 54
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "phase": "activation",
+   "ms": 106,
+   "png": "Animation_Frames/094_Chase_Sequence_with_Moving_Walls/02.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "wall",
+     "x": 77,
+     "y": 84,
+     "w": 40,
+     "h": 60
+    },
+    {
+     "kind": "wall",
+     "x": 225,
+     "y": 84,
+     "w": 40,
+     "h": 60
+    },
+    {
+     "kind": "hunter",
+     "x": 54,
+     "y": 59,
+     "w": 39,
+     "h": 54
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "phase": "movement",
+   "ms": 106,
+   "png": "Animation_Frames/094_Chase_Sequence_with_Moving_Walls/03.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "wall",
+     "x": 66,
+     "y": 84,
+     "w": 40,
+     "h": 60
+    },
+    {
+     "kind": "wall",
+     "x": 214,
+     "y": 84,
+     "w": 40,
+     "h": 60
+    },
+    {
+     "kind": "hunter",
+     "x": 76,
+     "y": 59,
+     "w": 39,
+     "h": 54
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "phase": "active",
+   "ms": 106,
+   "png": "Animation_Frames/094_Chase_Sequence_with_Moving_Walls/04.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "wall",
+     "x": 55,
+     "y": 84,
+     "w": 40,
+     "h": 60
+    },
+    {
+     "kind": "wall",
+     "x": 203,
+     "y": 84,
+     "w": 40,
+     "h": 60
+    },
+    {
+     "kind": "hunter",
+     "x": 98,
+     "y": 59,
+     "w": 39,
+     "h": 54
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "phase": "attack",
+   "ms": 106,
+   "png": "Animation_Frames/094_Chase_Sequence_with_Moving_Walls/05.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "wall",
+     "x": 47,
+     "y": 84,
+     "w": 40,
+     "h": 60
+    },
+    {
+     "kind": "wall",
+     "x": 195,
+     "y": 84,
+     "w": 40,
+     "h": 60
+    },
+    {
+     "kind": "hunter",
+     "x": 119,
+     "y": 59,
+     "w": 39,
+     "h": 54
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "phase": "attack",
+   "ms": 106,
+   "png": "Animation_Frames/094_Chase_Sequence_with_Moving_Walls/06.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "wall",
+     "x": 44,
+     "y": 84,
+     "w": 40,
+     "h": 60
+    },
+    {
+     "kind": "wall",
+     "x": 192,
+     "y": 84,
+     "w": 40,
+     "h": 60
+    },
+    {
+     "kind": "hunter",
+     "x": 141,
+     "y": 59,
+     "w": 39,
+     "h": 54
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "phase": "active",
+   "ms": 106,
+   "png": "Animation_Frames/094_Chase_Sequence_with_Moving_Walls/07.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "wall",
+     "x": 47,
+     "y": 84,
+     "w": 40,
+     "h": 60
+    },
+    {
+     "kind": "wall",
+     "x": 195,
+     "y": 84,
+     "w": 40,
+     "h": 60
+    },
+    {
+     "kind": "hunter",
+     "x": 163,
+     "y": 59,
+     "w": 39,
+     "h": 54
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "phase": "movement",
+   "ms": 106,
+   "png": "Animation_Frames/094_Chase_Sequence_with_Moving_Walls/08.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "wall",
+     "x": 55,
+     "y": 84,
+     "w": 40,
+     "h": 60
+    },
+    {
+     "kind": "wall",
+     "x": 203,
+     "y": 84,
+     "w": 40,
+     "h": 60
+    },
+    {
+     "kind": "hunter",
+     "x": 185,
+     "y": 59,
+     "w": 39,
+     "h": 54
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "phase": "deactivation",
+   "ms": 106,
+   "png": "Animation_Frames/094_Chase_Sequence_with_Moving_Walls/09.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "wall",
+     "x": 66,
+     "y": 84,
+     "w": 40,
+     "h": 60
+    },
+    {
+     "kind": "wall",
+     "x": 214,
+     "y": 84,
+     "w": 40,
+     "h": 60
+    },
+    {
+     "kind": "hunter",
+     "x": 207,
+     "y": 59,
+     "w": 39,
+     "h": 54
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "phase": "inactive",
+   "ms": 106,
+   "png": "Animation_Frames/094_Chase_Sequence_with_Moving_Walls/10.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "wall",
+     "x": 77,
+     "y": 84,
+     "w": 40,
+     "h": 60
+    },
+    {
+     "kind": "wall",
+     "x": 225,
+     "y": 84,
+     "w": 40,
+     "h": 60
+    },
+    {
+     "kind": "hunter",
+     "x": 228,
+     "y": 59,
+     "w": 39,
+     "h": 54
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "phase": "reset",
+   "ms": 106,
+   "png": "Animation_Frames/094_Chase_Sequence_with_Moving_Walls/11.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "wall",
+     "x": 85,
+     "y": 84,
+     "w": 40,
+     "h": 60
+    },
+    {
+     "kind": "wall",
+     "x": 233,
+     "y": 84,
+     "w": 40,
+     "h": 60
+    },
+    {
+     "kind": "hunter",
+     "x": 250,
+     "y": 59,
+     "w": 39,
+     "h": 54
+    }
+   ]
+  }
+ ]
+}

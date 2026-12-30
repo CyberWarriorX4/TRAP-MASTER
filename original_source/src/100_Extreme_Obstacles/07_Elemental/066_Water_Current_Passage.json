@@ -1,0 +1,375 @@
+{
+ "id": 66,
+ "gameID": 216,
+ "name": "Water Current Passage",
+ "tier": "Insane",
+ "category": "07_Elemental",
+ "solution": "Jump into the current at speed.",
+ "activation": "approach",
+ "settings": {
+  "reset": "cycle",
+  "speed": 1,
+  "delayMs": 120
+ },
+ "frameSize": [
+  320,
+  192
+ ],
+ "pivot": [
+  160,
+  144
+ ],
+ "previewFrame": 5,
+ "image": "Individual_PNG/066_Water_Current_Passage.png",
+ "sheet": "Spritesheets/066_Water_Current_Passage.png",
+ "frames": [
+  {
+   "index": 0,
+   "phase": "idle",
+   "ms": 112,
+   "png": "Animation_Frames/066_Water_Current_Passage/00.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "current",
+     "x": 0,
+     "y": 0,
+     "w": 320,
+     "h": 156
+    },
+    {
+     "kind": "danger",
+     "x": 159,
+     "y": 100,
+     "w": 30,
+     "h": 29
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "phase": "warning",
+   "ms": 112,
+   "png": "Animation_Frames/066_Water_Current_Passage/01.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "current",
+     "x": 0,
+     "y": 0,
+     "w": 320,
+     "h": 156
+    },
+    {
+     "kind": "danger",
+     "x": 177,
+     "y": 100,
+     "w": 30,
+     "h": 29
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "phase": "activation",
+   "ms": 112,
+   "png": "Animation_Frames/066_Water_Current_Passage/02.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "current",
+     "x": 0,
+     "y": 0,
+     "w": 320,
+     "h": 156
+    },
+    {
+     "kind": "danger",
+     "x": 190,
+     "y": 100,
+     "w": 30,
+     "h": 29
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "phase": "movement",
+   "ms": 112,
+   "png": "Animation_Frames/066_Water_Current_Passage/03.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "current",
+     "x": 0,
+     "y": 0,
+     "w": 320,
+     "h": 156
+    },
+    {
+     "kind": "danger",
+     "x": 195,
+     "y": 100,
+     "w": 30,
+     "h": 29
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "phase": "active",
+   "ms": 112,
+   "png": "Animation_Frames/066_Water_Current_Passage/04.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "current",
+     "x": 0,
+     "y": 0,
+     "w": 320,
+     "h": 156
+    },
+    {
+     "kind": "danger",
+     "x": 190,
+     "y": 100,
+     "w": 30,
+     "h": 29
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "phase": "attack",
+   "ms": 112,
+   "png": "Animation_Frames/066_Water_Current_Passage/05.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "current",
+     "x": 0,
+     "y": 0,
+     "w": 320,
+     "h": 156
+    },
+    {
+     "kind": "danger",
+     "x": 177,
+     "y": 100,
+     "w": 30,
+     "h": 29
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "phase": "attack",
+   "ms": 112,
+   "png": "Animation_Frames/066_Water_Current_Passage/06.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "current",
+     "x": 0,
+     "y": 0,
+     "w": 320,
+     "h": 156
+    },
+    {
+     "kind": "danger",
+     "x": 159,
+     "y": 100,
+     "w": 30,
+     "h": 29
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "phase": "active",
+   "ms": 112,
+   "png": "Animation_Frames/066_Water_Current_Passage/07.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "current",
+     "x": 0,
+     "y": 0,
+     "w": 320,
+     "h": 156
+    },
+    {
+     "kind": "danger",
+     "x": 141,
+     "y": 100,
+     "w": 30,
+     "h": 29
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "phase": "movement",
+   "ms": 112,
+   "png": "Animation_Frames/066_Water_Current_Passage/08.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "current",
+     "x": 0,
+     "y": 0,
+     "w": 320,
+     "h": 156
+    },
+    {
+     "kind": "danger",
+     "x": 128,
+     "y": 100,
+     "w": 30,
+     "h": 29
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "phase": "deactivation",
+   "ms": 112,
+   "png": "Animation_Frames/066_Water_Current_Passage/09.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "current",
+     "x": 0,
+     "y": 0,
+     "w": 320,
+     "h": 156
+    },
+    {
+     "kind": "danger",
+     "x": 123,
+     "y": 100,
+     "w": 30,
+     "h": 29
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "phase": "inactive",
+   "ms": 112,
+   "png": "Animation_Frames/066_Water_Current_Passage/10.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "current",
+     "x": 0,
+     "y": 0,
+     "w": 320,
+     "h": 156
+    },
+    {
+     "kind": "danger",
+     "x": 128,
+     "y": 100,
+     "w": 30,
+     "h": 29
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "phase": "reset",
+   "ms": 112,
+   "png": "Animation_Frames/066_Water_Current_Passage/11.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "current",
+     "x": 0,
+     "y": 0,
+     "w": 320,
+     "h": 156
+    },
+    {
+     "kind": "danger",
+     "x": 141,
+     "y": 100,
+     "w": 30,
+     "h": 29
+    }
+   ]
+  }
+ ]
+}

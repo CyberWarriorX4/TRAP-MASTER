@@ -1,0 +1,375 @@
+{
+ "id": 22,
+ "gameID": 172,
+ "name": "Rotating Ceiling Saw Chains",
+ "tier": "Extreme",
+ "category": "03_Ceiling",
+ "solution": "Run under a rising chain.",
+ "activation": "approach",
+ "settings": {
+  "reset": "cycle",
+  "speed": 1,
+  "delayMs": 120
+ },
+ "frameSize": [
+  320,
+  192
+ ],
+ "pivot": [
+  160,
+  144
+ ],
+ "previewFrame": 5,
+ "image": "Individual_PNG/022_Rotating_Ceiling_Saw_Chains.png",
+ "sheet": "Spritesheets/022_Rotating_Ceiling_Saw_Chains.png",
+ "frames": [
+  {
+   "index": 0,
+   "phase": "idle",
+   "ms": 124,
+   "png": "Animation_Frames/022_Rotating_Ceiling_Saw_Chains/00.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 18,
+     "y": 70,
+     "w": 33,
+     "h": 35
+    },
+    {
+     "kind": "danger",
+     "x": 270,
+     "y": 70,
+     "w": 33,
+     "h": 35
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "phase": "warning",
+   "ms": 124,
+   "png": "Animation_Frames/022_Rotating_Ceiling_Saw_Chains/01.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 27,
+     "y": 79,
+     "w": 33,
+     "h": 35
+    },
+    {
+     "kind": "danger",
+     "x": 264,
+     "y": 76,
+     "w": 33,
+     "h": 35
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "phase": "activation",
+   "ms": 124,
+   "png": "Animation_Frames/022_Rotating_Ceiling_Saw_Chains/02.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 48,
+     "y": 93,
+     "w": 33,
+     "h": 35
+    },
+    {
+     "kind": "danger",
+     "x": 246,
+     "y": 90,
+     "w": 33,
+     "h": 35
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "phase": "movement",
+   "ms": 124,
+   "png": "Animation_Frames/022_Rotating_Ceiling_Saw_Chains/03.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 75,
+     "y": 98,
+     "w": 33,
+     "h": 35
+    },
+    {
+     "kind": "danger",
+     "x": 219,
+     "y": 98,
+     "w": 33,
+     "h": 35
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "phase": "active",
+   "ms": 124,
+   "png": "Animation_Frames/022_Rotating_Ceiling_Saw_Chains/04.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 102,
+     "y": 90,
+     "w": 33,
+     "h": 35
+    },
+    {
+     "kind": "danger",
+     "x": 192,
+     "y": 93,
+     "w": 33,
+     "h": 35
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "phase": "attack",
+   "ms": 124,
+   "png": "Animation_Frames/022_Rotating_Ceiling_Saw_Chains/05.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 120,
+     "y": 76,
+     "w": 33,
+     "h": 35
+    },
+    {
+     "kind": "danger",
+     "x": 171,
+     "y": 79,
+     "w": 33,
+     "h": 35
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "phase": "attack",
+   "ms": 124,
+   "png": "Animation_Frames/022_Rotating_Ceiling_Saw_Chains/06.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 126,
+     "y": 70,
+     "w": 33,
+     "h": 35
+    },
+    {
+     "kind": "danger",
+     "x": 162,
+     "y": 70,
+     "w": 33,
+     "h": 35
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "phase": "active",
+   "ms": 124,
+   "png": "Animation_Frames/022_Rotating_Ceiling_Saw_Chains/07.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 116,
+     "y": 79,
+     "w": 33,
+     "h": 35
+    },
+    {
+     "kind": "danger",
+     "x": 167,
+     "y": 76,
+     "w": 33,
+     "h": 35
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "phase": "movement",
+   "ms": 124,
+   "png": "Animation_Frames/022_Rotating_Ceiling_Saw_Chains/08.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 95,
+     "y": 93,
+     "w": 33,
+     "h": 35
+    },
+    {
+     "kind": "danger",
+     "x": 185,
+     "y": 90,
+     "w": 33,
+     "h": 35
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "phase": "deactivation",
+   "ms": 124,
+   "png": "Animation_Frames/022_Rotating_Ceiling_Saw_Chains/09.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 68,
+     "y": 98,
+     "w": 33,
+     "h": 35
+    },
+    {
+     "kind": "danger",
+     "x": 212,
+     "y": 98,
+     "w": 33,
+     "h": 35
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "phase": "inactive",
+   "ms": 124,
+   "png": "Animation_Frames/022_Rotating_Ceiling_Saw_Chains/10.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 41,
+     "y": 90,
+     "w": 33,
+     "h": 35
+    },
+    {
+     "kind": "danger",
+     "x": 239,
+     "y": 93,
+     "w": 33,
+     "h": 35
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "phase": "reset",
+   "ms": 124,
+   "png": "Animation_Frames/022_Rotating_Ceiling_Saw_Chains/11.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 23,
+     "y": 76,
+     "w": 33,
+     "h": 35
+    },
+    {
+     "kind": "danger",
+     "x": 260,
+     "y": 79,
+     "w": 33,
+     "h": 35
+    }
+   ]
+  }
+ ]
+}

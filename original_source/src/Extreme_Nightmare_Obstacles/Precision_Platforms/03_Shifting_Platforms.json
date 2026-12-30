@@ -1,0 +1,206 @@
+{
+ "id": 3,
+ "name": "Shifting Platforms",
+ "category": "Precision_Platforms",
+ "tier": "Very Hard",
+ "solution": "Aim for the moving sapphire while airborne.",
+ "image": "Individual_PNG/03_Shifting_Platforms.png",
+ "sheet": "Spritesheets/03_Shifting_Platforms.png",
+ "frameSize": [
+  320,
+  192
+ ],
+ "previewFrame": 4,
+ "pivot": [
+  160,
+  144
+ ],
+ "activation": "approach within 232 px of centre",
+ "settings": {
+  "speed": 1,
+  "delayMs": 160,
+  "reset": "cycle"
+ },
+ "frames": [
+  {
+   "index": 0,
+   "phase": "idle",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 130,
+     "y": 126,
+     "w": 60,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/03_Shifting_Platforms/00.png"
+  },
+  {
+   "index": 1,
+   "phase": "activation",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 162,
+     "y": 126,
+     "w": 60,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/03_Shifting_Platforms/01.png"
+  },
+  {
+   "index": 2,
+   "phase": "movement",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 184,
+     "y": 126,
+     "w": 60,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/03_Shifting_Platforms/02.png"
+  },
+  {
+   "index": 3,
+   "phase": "movement",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 192,
+     "y": 126,
+     "w": 60,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/03_Shifting_Platforms/03.png"
+  },
+  {
+   "index": 4,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 184,
+     "y": 126,
+     "w": 60,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/03_Shifting_Platforms/04.png"
+  },
+  {
+   "index": 5,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 162,
+     "y": 126,
+     "w": 60,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/03_Shifting_Platforms/05.png"
+  },
+  {
+   "index": 6,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 130,
+     "y": 126,
+     "w": 60,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/03_Shifting_Platforms/06.png"
+  },
+  {
+   "index": 7,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 100,
+     "y": 126,
+     "w": 60,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/03_Shifting_Platforms/07.png"
+  },
+  {
+   "index": 8,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 76,
+     "y": 126,
+     "w": 60,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/03_Shifting_Platforms/08.png"
+  },
+  {
+   "index": 9,
+   "phase": "inactive",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 68,
+     "y": 126,
+     "w": 60,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/03_Shifting_Platforms/09.png"
+  },
+  {
+   "index": 10,
+   "phase": "inactive",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 76,
+     "y": 126,
+     "w": 60,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/03_Shifting_Platforms/10.png"
+  },
+  {
+   "index": 11,
+   "phase": "reset",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 98,
+     "y": 126,
+     "w": 60,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/03_Shifting_Platforms/11.png"
+  }
+ ]
+}

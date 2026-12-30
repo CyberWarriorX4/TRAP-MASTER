@@ -1,0 +1,375 @@
+{
+ "id": 29,
+ "gameID": 179,
+ "name": "Falling Mechanical Drill",
+ "tier": "Extreme",
+ "category": "03_Ceiling",
+ "solution": "Cross after the drill rises.",
+ "activation": "approach",
+ "settings": {
+  "reset": "cycle",
+  "speed": 1,
+  "delayMs": 120
+ },
+ "frameSize": [
+  320,
+  192
+ ],
+ "pivot": [
+  160,
+  144
+ ],
+ "previewFrame": 5,
+ "image": "Individual_PNG/029_Falling_Mechanical_Drill.png",
+ "sheet": "Spritesheets/029_Falling_Mechanical_Drill.png",
+ "frames": [
+  {
+   "index": 0,
+   "phase": "idle",
+   "ms": 124,
+   "png": "Animation_Frames/029_Falling_Mechanical_Drill/00.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 186,
+     "y": 22,
+     "w": 35,
+     "h": 29
+    },
+    {
+     "kind": "danger",
+     "x": 184,
+     "y": 14,
+     "w": 40,
+     "h": 10
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "phase": "warning",
+   "ms": 124,
+   "png": "Animation_Frames/029_Falling_Mechanical_Drill/01.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 180,
+     "y": 61,
+     "w": 35,
+     "h": 29
+    },
+    {
+     "kind": "danger",
+     "x": 178,
+     "y": 53,
+     "w": 40,
+     "h": 10
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "phase": "activation",
+   "ms": 124,
+   "png": "Animation_Frames/029_Falling_Mechanical_Drill/02.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 164,
+     "y": 89,
+     "w": 35,
+     "h": 29
+    },
+    {
+     "kind": "danger",
+     "x": 162,
+     "y": 82,
+     "w": 40,
+     "h": 10
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "phase": "movement",
+   "ms": 124,
+   "png": "Animation_Frames/029_Falling_Mechanical_Drill/03.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 142,
+     "y": 100,
+     "w": 35,
+     "h": 29
+    },
+    {
+     "kind": "danger",
+     "x": 140,
+     "y": 92,
+     "w": 40,
+     "h": 10
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "phase": "active",
+   "ms": 124,
+   "png": "Animation_Frames/029_Falling_Mechanical_Drill/04.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 120,
+     "y": 89,
+     "w": 35,
+     "h": 29
+    },
+    {
+     "kind": "danger",
+     "x": 118,
+     "y": 82,
+     "w": 40,
+     "h": 10
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "phase": "attack",
+   "ms": 124,
+   "png": "Animation_Frames/029_Falling_Mechanical_Drill/05.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 104,
+     "y": 61,
+     "w": 35,
+     "h": 29
+    },
+    {
+     "kind": "danger",
+     "x": 102,
+     "y": 53,
+     "w": 40,
+     "h": 10
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "phase": "attack",
+   "ms": 124,
+   "png": "Animation_Frames/029_Falling_Mechanical_Drill/06.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 98,
+     "y": 22,
+     "w": 35,
+     "h": 29
+    },
+    {
+     "kind": "danger",
+     "x": 96,
+     "y": 14,
+     "w": 40,
+     "h": 10
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "phase": "active",
+   "ms": 124,
+   "png": "Animation_Frames/029_Falling_Mechanical_Drill/07.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 104,
+     "y": 22,
+     "w": 35,
+     "h": 29
+    },
+    {
+     "kind": "danger",
+     "x": 102,
+     "y": 14,
+     "w": 40,
+     "h": 10
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "phase": "movement",
+   "ms": 124,
+   "png": "Animation_Frames/029_Falling_Mechanical_Drill/08.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 120,
+     "y": 22,
+     "w": 35,
+     "h": 29
+    },
+    {
+     "kind": "danger",
+     "x": 118,
+     "y": 14,
+     "w": 40,
+     "h": 10
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "phase": "deactivation",
+   "ms": 124,
+   "png": "Animation_Frames/029_Falling_Mechanical_Drill/09.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 142,
+     "y": 22,
+     "w": 35,
+     "h": 29
+    },
+    {
+     "kind": "danger",
+     "x": 140,
+     "y": 14,
+     "w": 40,
+     "h": 10
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "phase": "inactive",
+   "ms": 124,
+   "png": "Animation_Frames/029_Falling_Mechanical_Drill/10.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 164,
+     "y": 22,
+     "w": 35,
+     "h": 29
+    },
+    {
+     "kind": "danger",
+     "x": 162,
+     "y": 14,
+     "w": 40,
+     "h": 10
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "phase": "reset",
+   "ms": 124,
+   "png": "Animation_Frames/029_Falling_Mechanical_Drill/11.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 180,
+     "y": 22,
+     "w": 35,
+     "h": 29
+    },
+    {
+     "kind": "danger",
+     "x": 178,
+     "y": 14,
+     "w": 40,
+     "h": 10
+    }
+   ]
+  }
+ ]
+}

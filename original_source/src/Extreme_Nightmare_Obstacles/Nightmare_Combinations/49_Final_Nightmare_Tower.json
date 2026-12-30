@@ -1,0 +1,353 @@
+{
+ "id": 49,
+ "name": "Final Nightmare Tower",
+ "category": "Nightmare_Combinations",
+ "tier": "Nearly Impossible",
+ "solution": "Scale the tower before the steps break.",
+ "image": "Individual_PNG/49_Final_Nightmare_Tower.png",
+ "sheet": "Spritesheets/49_Final_Nightmare_Tower.png",
+ "frameSize": [
+  320,
+  192
+ ],
+ "previewFrame": 4,
+ "pivot": [
+  160,
+  144
+ ],
+ "activation": "first landing",
+ "settings": {
+  "speed": 1,
+  "delayMs": 260,
+  "reset": "respawn"
+ },
+ "frames": [
+  {
+   "index": 0,
+   "phase": "idle",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 12,
+     "y": 140,
+     "w": 74,
+     "h": 18
+    },
+    {
+     "kind": "crumb",
+     "x": 122,
+     "y": 88,
+     "w": 74,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 232,
+     "y": 36,
+     "w": 74,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/49_Final_Nightmare_Tower/00.png"
+  },
+  {
+   "index": 1,
+   "phase": "activation",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 12,
+     "y": 140,
+     "w": 74,
+     "h": 18
+    },
+    {
+     "kind": "crumb",
+     "x": 122,
+     "y": 88,
+     "w": 74,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 232,
+     "y": 36,
+     "w": 74,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/49_Final_Nightmare_Tower/01.png"
+  },
+  {
+   "index": 2,
+   "phase": "movement",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 12,
+     "y": 140,
+     "w": 74,
+     "h": 18
+    },
+    {
+     "kind": "crumb",
+     "x": 122,
+     "y": 88,
+     "w": 74,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 232,
+     "y": 36,
+     "w": 74,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/49_Final_Nightmare_Tower/02.png"
+  },
+  {
+   "index": 3,
+   "phase": "movement",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 12,
+     "y": 140,
+     "w": 74,
+     "h": 18
+    },
+    {
+     "kind": "crumb",
+     "x": 122,
+     "y": 88,
+     "w": 74,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 232,
+     "y": 36,
+     "w": 74,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/49_Final_Nightmare_Tower/03.png"
+  },
+  {
+   "index": 4,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 12,
+     "y": 140,
+     "w": 74,
+     "h": 18
+    },
+    {
+     "kind": "crumb",
+     "x": 122,
+     "y": 88,
+     "w": 74,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 232,
+     "y": 36,
+     "w": 74,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/49_Final_Nightmare_Tower/04.png"
+  },
+  {
+   "index": 5,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 12,
+     "y": 140,
+     "w": 74,
+     "h": 18
+    },
+    {
+     "kind": "crumb",
+     "x": 122,
+     "y": 88,
+     "w": 74,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 232,
+     "y": 36,
+     "w": 74,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/49_Final_Nightmare_Tower/05.png"
+  },
+  {
+   "index": 6,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 12,
+     "y": 140,
+     "w": 74,
+     "h": 18
+    },
+    {
+     "kind": "crumb",
+     "x": 122,
+     "y": 88,
+     "w": 74,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 232,
+     "y": 36,
+     "w": 74,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/49_Final_Nightmare_Tower/06.png"
+  },
+  {
+   "index": 7,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 12,
+     "y": 140,
+     "w": 74,
+     "h": 18
+    },
+    {
+     "kind": "crumb",
+     "x": 122,
+     "y": 88,
+     "w": 74,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 232,
+     "y": 36,
+     "w": 74,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/49_Final_Nightmare_Tower/07.png"
+  },
+  {
+   "index": 8,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 12,
+     "y": 140,
+     "w": 74,
+     "h": 18
+    },
+    {
+     "kind": "crumb",
+     "x": 122,
+     "y": 88,
+     "w": 74,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 232,
+     "y": 36,
+     "w": 74,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/49_Final_Nightmare_Tower/08.png"
+  },
+  {
+   "index": 9,
+   "phase": "inactive",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 12,
+     "y": 140,
+     "w": 74,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 232,
+     "y": 36,
+     "w": 74,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/49_Final_Nightmare_Tower/09.png"
+  },
+  {
+   "index": 10,
+   "phase": "inactive",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 12,
+     "y": 140,
+     "w": 74,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 232,
+     "y": 36,
+     "w": 74,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/49_Final_Nightmare_Tower/10.png"
+  },
+  {
+   "index": 11,
+   "phase": "reset",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 12,
+     "y": 140,
+     "w": 74,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 232,
+     "y": 36,
+     "w": 74,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/49_Final_Nightmare_Tower/11.png"
+  }
+ ]
+}

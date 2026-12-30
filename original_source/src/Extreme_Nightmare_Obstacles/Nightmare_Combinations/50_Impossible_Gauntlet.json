@@ -1,0 +1,521 @@
+{
+ "id": 50,
+ "name": "Impossible Gauntlet",
+ "category": "Nightmare_Combinations",
+ "tier": "Nearly Impossible",
+ "solution": "Link the moving pad, fading bridge, low gravity and false door.",
+ "image": "Individual_PNG/50_Impossible_Gauntlet.png",
+ "sheet": "Spritesheets/50_Impossible_Gauntlet.png",
+ "frameSize": [
+  320,
+  192
+ ],
+ "previewFrame": 4,
+ "pivot": [
+  160,
+  144
+ ],
+ "activation": "approach within 232 px of centre",
+ "settings": {
+  "speed": 1,
+  "delayMs": 125,
+  "reset": "cycle"
+ },
+ "frames": [
+  {
+   "index": 0,
+   "phase": "idle",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 40,
+     "y": 122,
+     "w": 50,
+     "h": 18
+    },
+    {
+     "kind": "crumb",
+     "x": 180,
+     "y": 144,
+     "w": 42,
+     "h": 18
+    },
+    {
+     "kind": "danger",
+     "x": 267,
+     "y": 80,
+     "w": 25,
+     "h": 64
+    },
+    {
+     "kind": "light",
+     "x": 76,
+     "y": 0,
+     "w": 144,
+     "h": 184
+    },
+    {
+     "kind": "danger",
+     "x": 120,
+     "y": 134,
+     "w": 32,
+     "h": 32
+    }
+   ],
+   "png": "Animation_Frames/50_Impossible_Gauntlet/00.png"
+  },
+  {
+   "index": 1,
+   "phase": "activation",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 52,
+     "y": 122,
+     "w": 50,
+     "h": 18
+    },
+    {
+     "kind": "crumb",
+     "x": 180,
+     "y": 144,
+     "w": 42,
+     "h": 18
+    },
+    {
+     "kind": "danger",
+     "x": 267,
+     "y": 80,
+     "w": 25,
+     "h": 64
+    },
+    {
+     "kind": "light",
+     "x": 76,
+     "y": 0,
+     "w": 144,
+     "h": 184
+    },
+    {
+     "kind": "danger",
+     "x": 120,
+     "y": 131,
+     "w": 32,
+     "h": 32
+    }
+   ],
+   "png": "Animation_Frames/50_Impossible_Gauntlet/01.png"
+  },
+  {
+   "index": 2,
+   "phase": "movement",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 60,
+     "y": 122,
+     "w": 50,
+     "h": 18
+    },
+    {
+     "kind": "crumb",
+     "x": 180,
+     "y": 144,
+     "w": 42,
+     "h": 18
+    },
+    {
+     "kind": "danger",
+     "x": 267,
+     "y": 80,
+     "w": 25,
+     "h": 64
+    },
+    {
+     "kind": "light",
+     "x": 76,
+     "y": 0,
+     "w": 144,
+     "h": 184
+    },
+    {
+     "kind": "danger",
+     "x": 120,
+     "y": 122,
+     "w": 32,
+     "h": 32
+    }
+   ],
+   "png": "Animation_Frames/50_Impossible_Gauntlet/02.png"
+  },
+  {
+   "index": 3,
+   "phase": "movement",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 62,
+     "y": 122,
+     "w": 50,
+     "h": 18
+    },
+    {
+     "kind": "crumb",
+     "x": 180,
+     "y": 144,
+     "w": 42,
+     "h": 18
+    },
+    {
+     "kind": "danger",
+     "x": 267,
+     "y": 80,
+     "w": 25,
+     "h": 64
+    },
+    {
+     "kind": "light",
+     "x": 76,
+     "y": 0,
+     "w": 144,
+     "h": 184
+    },
+    {
+     "kind": "danger",
+     "x": 120,
+     "y": 110,
+     "w": 32,
+     "h": 32
+    }
+   ],
+   "png": "Animation_Frames/50_Impossible_Gauntlet/03.png"
+  },
+  {
+   "index": 4,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 60,
+     "y": 122,
+     "w": 50,
+     "h": 18
+    },
+    {
+     "kind": "crumb",
+     "x": 180,
+     "y": 144,
+     "w": 42,
+     "h": 18
+    },
+    {
+     "kind": "danger",
+     "x": 267,
+     "y": 80,
+     "w": 25,
+     "h": 64
+    },
+    {
+     "kind": "light",
+     "x": 76,
+     "y": 0,
+     "w": 144,
+     "h": 184
+    },
+    {
+     "kind": "danger",
+     "x": 120,
+     "y": 98,
+     "w": 32,
+     "h": 32
+    }
+   ],
+   "png": "Animation_Frames/50_Impossible_Gauntlet/04.png"
+  },
+  {
+   "index": 5,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 52,
+     "y": 122,
+     "w": 50,
+     "h": 18
+    },
+    {
+     "kind": "crumb",
+     "x": 180,
+     "y": 144,
+     "w": 42,
+     "h": 18
+    },
+    {
+     "kind": "danger",
+     "x": 267,
+     "y": 80,
+     "w": 25,
+     "h": 64
+    },
+    {
+     "kind": "light",
+     "x": 76,
+     "y": 0,
+     "w": 144,
+     "h": 184
+    },
+    {
+     "kind": "danger",
+     "x": 120,
+     "y": 89,
+     "w": 32,
+     "h": 32
+    }
+   ],
+   "png": "Animation_Frames/50_Impossible_Gauntlet/05.png"
+  },
+  {
+   "index": 6,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 40,
+     "y": 122,
+     "w": 50,
+     "h": 18
+    },
+    {
+     "kind": "crumb",
+     "x": 180,
+     "y": 144,
+     "w": 42,
+     "h": 18
+    },
+    {
+     "kind": "danger",
+     "x": 267,
+     "y": 80,
+     "w": 25,
+     "h": 64
+    },
+    {
+     "kind": "light",
+     "x": 76,
+     "y": 0,
+     "w": 144,
+     "h": 184
+    },
+    {
+     "kind": "danger",
+     "x": 120,
+     "y": 86,
+     "w": 32,
+     "h": 32
+    }
+   ],
+   "png": "Animation_Frames/50_Impossible_Gauntlet/06.png"
+  },
+  {
+   "index": 7,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 30,
+     "y": 122,
+     "w": 50,
+     "h": 18
+    },
+    {
+     "kind": "crumb",
+     "x": 180,
+     "y": 144,
+     "w": 42,
+     "h": 18
+    },
+    {
+     "kind": "danger",
+     "x": 267,
+     "y": 80,
+     "w": 25,
+     "h": 64
+    },
+    {
+     "kind": "light",
+     "x": 76,
+     "y": 0,
+     "w": 144,
+     "h": 184
+    },
+    {
+     "kind": "danger",
+     "x": 120,
+     "y": 89,
+     "w": 32,
+     "h": 32
+    }
+   ],
+   "png": "Animation_Frames/50_Impossible_Gauntlet/07.png"
+  },
+  {
+   "index": 8,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 20,
+     "y": 122,
+     "w": 50,
+     "h": 18
+    },
+    {
+     "kind": "crumb",
+     "x": 180,
+     "y": 144,
+     "w": 42,
+     "h": 18
+    },
+    {
+     "kind": "danger",
+     "x": 267,
+     "y": 80,
+     "w": 25,
+     "h": 64
+    },
+    {
+     "kind": "light",
+     "x": 76,
+     "y": 0,
+     "w": 144,
+     "h": 184
+    },
+    {
+     "kind": "danger",
+     "x": 120,
+     "y": 98,
+     "w": 32,
+     "h": 32
+    }
+   ],
+   "png": "Animation_Frames/50_Impossible_Gauntlet/08.png"
+  },
+  {
+   "index": 9,
+   "phase": "inactive",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 18,
+     "y": 122,
+     "w": 50,
+     "h": 18
+    },
+    {
+     "kind": "danger",
+     "x": 267,
+     "y": 80,
+     "w": 25,
+     "h": 64
+    },
+    {
+     "kind": "light",
+     "x": 76,
+     "y": 0,
+     "w": 144,
+     "h": 184
+    },
+    {
+     "kind": "danger",
+     "x": 120,
+     "y": 110,
+     "w": 32,
+     "h": 32
+    }
+   ],
+   "png": "Animation_Frames/50_Impossible_Gauntlet/09.png"
+  },
+  {
+   "index": 10,
+   "phase": "inactive",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 20,
+     "y": 122,
+     "w": 50,
+     "h": 18
+    },
+    {
+     "kind": "danger",
+     "x": 267,
+     "y": 80,
+     "w": 25,
+     "h": 64
+    },
+    {
+     "kind": "light",
+     "x": 76,
+     "y": 0,
+     "w": 144,
+     "h": 184
+    },
+    {
+     "kind": "danger",
+     "x": 120,
+     "y": 122,
+     "w": 32,
+     "h": 32
+    }
+   ],
+   "png": "Animation_Frames/50_Impossible_Gauntlet/10.png"
+  },
+  {
+   "index": 11,
+   "phase": "reset",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 28,
+     "y": 122,
+     "w": 50,
+     "h": 18
+    },
+    {
+     "kind": "danger",
+     "x": 267,
+     "y": 80,
+     "w": 25,
+     "h": 64
+    },
+    {
+     "kind": "light",
+     "x": 76,
+     "y": 0,
+     "w": 144,
+     "h": 184
+    },
+    {
+     "kind": "danger",
+     "x": 120,
+     "y": 131,
+     "w": 32,
+     "h": 32
+    }
+   ],
+   "png": "Animation_Frames/50_Impossible_Gauntlet/11.png"
+  }
+ ]
+}

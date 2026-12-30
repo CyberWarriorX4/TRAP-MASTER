@@ -1,0 +1,206 @@
+{
+ "id": 5,
+ "name": "Rotating Landing Platform",
+ "category": "Precision_Platforms",
+ "tier": "Very Hard",
+ "solution": "Wait for the outer step to swing in.",
+ "image": "Individual_PNG/05_Rotating_Landing_Platform.png",
+ "sheet": "Spritesheets/05_Rotating_Landing_Platform.png",
+ "frameSize": [
+  320,
+  192
+ ],
+ "previewFrame": 4,
+ "pivot": [
+  160,
+  144
+ ],
+ "activation": "approach within 232 px of centre",
+ "settings": {
+  "speed": 1,
+  "delayMs": 90,
+  "reset": "cycle"
+ },
+ "frames": [
+  {
+   "index": 0,
+   "phase": "idle",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 178,
+     "y": 106,
+     "w": 64,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/05_Rotating_Landing_Platform/00.png"
+  },
+  {
+   "index": 1,
+   "phase": "activation",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 172,
+     "y": 126,
+     "w": 64,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/05_Rotating_Landing_Platform/01.png"
+  },
+  {
+   "index": 2,
+   "phase": "movement",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 154,
+     "y": 138,
+     "w": 64,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/05_Rotating_Landing_Platform/02.png"
+  },
+  {
+   "index": 3,
+   "phase": "movement",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 128,
+     "y": 144,
+     "w": 64,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/05_Rotating_Landing_Platform/03.png"
+  },
+  {
+   "index": 4,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 104,
+     "y": 138,
+     "w": 64,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/05_Rotating_Landing_Platform/04.png"
+  },
+  {
+   "index": 5,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 84,
+     "y": 126,
+     "w": 64,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/05_Rotating_Landing_Platform/05.png"
+  },
+  {
+   "index": 6,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 78,
+     "y": 106,
+     "w": 64,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/05_Rotating_Landing_Platform/06.png"
+  },
+  {
+   "index": 7,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 84,
+     "y": 88,
+     "w": 64,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/05_Rotating_Landing_Platform/07.png"
+  },
+  {
+   "index": 8,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 102,
+     "y": 74,
+     "w": 64,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/05_Rotating_Landing_Platform/08.png"
+  },
+  {
+   "index": 9,
+   "phase": "inactive",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 128,
+     "y": 68,
+     "w": 64,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/05_Rotating_Landing_Platform/09.png"
+  },
+  {
+   "index": 10,
+   "phase": "inactive",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 154,
+     "y": 74,
+     "w": 64,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/05_Rotating_Landing_Platform/10.png"
+  },
+  {
+   "index": 11,
+   "phase": "reset",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 172,
+     "y": 86,
+     "w": 64,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/05_Rotating_Landing_Platform/11.png"
+  }
+ ]
+}

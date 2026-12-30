@@ -1,0 +1,458 @@
+{
+ "id": 27,
+ "name": "Reverse Momentum Zone",
+ "category": "Gravity_Physics",
+ "tier": "Nightmare",
+ "solution": "Rebuild speed after the magnet flips momentum.",
+ "image": "Individual_PNG/27_Reverse_Momentum_Zone.png",
+ "sheet": "Spritesheets/27_Reverse_Momentum_Zone.png",
+ "frameSize": [
+  320,
+  192
+ ],
+ "previewFrame": 4,
+ "pivot": [
+  160,
+  144
+ ],
+ "activation": "approach within 232 px of centre",
+ "settings": {
+  "speed": 1,
+  "delayMs": 160,
+  "reset": "cycle"
+ },
+ "frames": [
+  {
+   "index": 0,
+   "phase": "idle",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 50,
+     "y": 116,
+     "w": 24,
+     "h": 28
+    },
+    {
+     "kind": "danger",
+     "x": 246,
+     "y": 116,
+     "w": 24,
+     "h": 28
+    },
+    {
+     "kind": "reverse",
+     "x": 140,
+     "y": 0,
+     "w": 40,
+     "h": 144
+    }
+   ],
+   "png": "Animation_Frames/27_Reverse_Momentum_Zone/00.png"
+  },
+  {
+   "index": 1,
+   "phase": "activation",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 50,
+     "y": 116,
+     "w": 24,
+     "h": 28
+    },
+    {
+     "kind": "danger",
+     "x": 246,
+     "y": 116,
+     "w": 24,
+     "h": 28
+    },
+    {
+     "kind": "reverse",
+     "x": 140,
+     "y": 0,
+     "w": 40,
+     "h": 144
+    }
+   ],
+   "png": "Animation_Frames/27_Reverse_Momentum_Zone/01.png"
+  },
+  {
+   "index": 2,
+   "phase": "movement",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 50,
+     "y": 116,
+     "w": 24,
+     "h": 28
+    },
+    {
+     "kind": "danger",
+     "x": 246,
+     "y": 116,
+     "w": 24,
+     "h": 28
+    },
+    {
+     "kind": "reverse",
+     "x": 140,
+     "y": 0,
+     "w": 40,
+     "h": 144
+    }
+   ],
+   "png": "Animation_Frames/27_Reverse_Momentum_Zone/02.png"
+  },
+  {
+   "index": 3,
+   "phase": "movement",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 50,
+     "y": 116,
+     "w": 24,
+     "h": 28
+    },
+    {
+     "kind": "danger",
+     "x": 246,
+     "y": 116,
+     "w": 24,
+     "h": 28
+    },
+    {
+     "kind": "reverse",
+     "x": 140,
+     "y": 0,
+     "w": 40,
+     "h": 144
+    }
+   ],
+   "png": "Animation_Frames/27_Reverse_Momentum_Zone/03.png"
+  },
+  {
+   "index": 4,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 50,
+     "y": 116,
+     "w": 24,
+     "h": 28
+    },
+    {
+     "kind": "danger",
+     "x": 246,
+     "y": 116,
+     "w": 24,
+     "h": 28
+    },
+    {
+     "kind": "reverse",
+     "x": 140,
+     "y": 0,
+     "w": 40,
+     "h": 144
+    }
+   ],
+   "png": "Animation_Frames/27_Reverse_Momentum_Zone/04.png"
+  },
+  {
+   "index": 5,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 50,
+     "y": 116,
+     "w": 24,
+     "h": 28
+    },
+    {
+     "kind": "danger",
+     "x": 246,
+     "y": 116,
+     "w": 24,
+     "h": 28
+    },
+    {
+     "kind": "reverse",
+     "x": 140,
+     "y": 0,
+     "w": 40,
+     "h": 144
+    }
+   ],
+   "png": "Animation_Frames/27_Reverse_Momentum_Zone/05.png"
+  },
+  {
+   "index": 6,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 50,
+     "y": 116,
+     "w": 24,
+     "h": 28
+    },
+    {
+     "kind": "danger",
+     "x": 246,
+     "y": 116,
+     "w": 24,
+     "h": 28
+    },
+    {
+     "kind": "reverse",
+     "x": 140,
+     "y": 0,
+     "w": 40,
+     "h": 144
+    }
+   ],
+   "png": "Animation_Frames/27_Reverse_Momentum_Zone/06.png"
+  },
+  {
+   "index": 7,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 50,
+     "y": 116,
+     "w": 24,
+     "h": 28
+    },
+    {
+     "kind": "danger",
+     "x": 246,
+     "y": 116,
+     "w": 24,
+     "h": 28
+    },
+    {
+     "kind": "reverse",
+     "x": 140,
+     "y": 0,
+     "w": 40,
+     "h": 144
+    }
+   ],
+   "png": "Animation_Frames/27_Reverse_Momentum_Zone/07.png"
+  },
+  {
+   "index": 8,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 50,
+     "y": 116,
+     "w": 24,
+     "h": 28
+    },
+    {
+     "kind": "danger",
+     "x": 246,
+     "y": 116,
+     "w": 24,
+     "h": 28
+    },
+    {
+     "kind": "reverse",
+     "x": 140,
+     "y": 0,
+     "w": 40,
+     "h": 144
+    }
+   ],
+   "png": "Animation_Frames/27_Reverse_Momentum_Zone/08.png"
+  },
+  {
+   "index": 9,
+   "phase": "inactive",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 50,
+     "y": 116,
+     "w": 24,
+     "h": 28
+    },
+    {
+     "kind": "danger",
+     "x": 246,
+     "y": 116,
+     "w": 24,
+     "h": 28
+    },
+    {
+     "kind": "reverse",
+     "x": 140,
+     "y": 0,
+     "w": 40,
+     "h": 144
+    }
+   ],
+   "png": "Animation_Frames/27_Reverse_Momentum_Zone/09.png"
+  },
+  {
+   "index": 10,
+   "phase": "inactive",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 50,
+     "y": 116,
+     "w": 24,
+     "h": 28
+    },
+    {
+     "kind": "danger",
+     "x": 246,
+     "y": 116,
+     "w": 24,
+     "h": 28
+    },
+    {
+     "kind": "reverse",
+     "x": 140,
+     "y": 0,
+     "w": 40,
+     "h": 144
+    }
+   ],
+   "png": "Animation_Frames/27_Reverse_Momentum_Zone/10.png"
+  },
+  {
+   "index": 11,
+   "phase": "reset",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 50,
+     "y": 116,
+     "w": 24,
+     "h": 28
+    },
+    {
+     "kind": "danger",
+     "x": 246,
+     "y": 116,
+     "w": 24,
+     "h": 28
+    },
+    {
+     "kind": "reverse",
+     "x": 140,
+     "y": 0,
+     "w": 40,
+     "h": 144
+    }
+   ],
+   "png": "Animation_Frames/27_Reverse_Momentum_Zone/11.png"
+  }
+ ]
+}

@@ -1,0 +1,291 @@
+{
+ "id": 38,
+ "gameID": 188,
+ "name": "Platforms That Change Size",
+ "tier": "Extreme",
+ "category": "04_Moving_Platforms",
+ "solution": "Land on the widening side.",
+ "activation": "approach",
+ "settings": {
+  "reset": "cycle",
+  "speed": 1,
+  "delayMs": 120
+ },
+ "frameSize": [
+  320,
+  192
+ ],
+ "pivot": [
+  160,
+  144
+ ],
+ "previewFrame": 5,
+ "image": "Individual_PNG/038_Platforms_That_Change_Size.png",
+ "sheet": "Spritesheets/038_Platforms_That_Change_Size.png",
+ "frames": [
+  {
+   "index": 0,
+   "phase": "idle",
+   "ms": 124,
+   "png": "Animation_Frames/038_Platforms_That_Change_Size/00.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 56,
+     "y": 128,
+     "w": 56,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 208,
+     "y": 128,
+     "w": 56,
+     "h": 18
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "phase": "warning",
+   "ms": 124,
+   "png": "Animation_Frames/038_Platforms_That_Change_Size/01.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 66,
+     "y": 128,
+     "w": 38,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 200,
+     "y": 128,
+     "w": 74,
+     "h": 18
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "phase": "activation",
+   "ms": 124,
+   "png": "Animation_Frames/038_Platforms_That_Change_Size/02.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 72,
+     "y": 128,
+     "w": 24,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 192,
+     "y": 128,
+     "w": 88,
+     "h": 18
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "phase": "movement",
+   "ms": 124,
+   "png": "Animation_Frames/038_Platforms_That_Change_Size/03.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 74,
+     "y": 128,
+     "w": 20,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 190,
+     "y": 128,
+     "w": 92,
+     "h": 18
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "phase": "active",
+   "ms": 124,
+   "png": "Animation_Frames/038_Platforms_That_Change_Size/04.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 72,
+     "y": 128,
+     "w": 24,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 192,
+     "y": 128,
+     "w": 88,
+     "h": 18
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "phase": "attack",
+   "ms": 124,
+   "png": "Animation_Frames/038_Platforms_That_Change_Size/05.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 66,
+     "y": 128,
+     "w": 38,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 200,
+     "y": 128,
+     "w": 74,
+     "h": 18
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "phase": "attack",
+   "ms": 124,
+   "png": "Animation_Frames/038_Platforms_That_Change_Size/06.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 56,
+     "y": 128,
+     "w": 56,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 208,
+     "y": 128,
+     "w": 56,
+     "h": 18
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "phase": "active",
+   "ms": 124,
+   "png": "Animation_Frames/038_Platforms_That_Change_Size/07.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 48,
+     "y": 128,
+     "w": 74,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 218,
+     "y": 128,
+     "w": 38,
+     "h": 18
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "phase": "movement",
+   "ms": 124,
+   "png": "Animation_Frames/038_Platforms_That_Change_Size/08.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 40,
+     "y": 128,
+     "w": 88,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 224,
+     "y": 128,
+     "w": 24,
+     "h": 18
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "phase": "deactivation",
+   "ms": 124,
+   "png": "Animation_Frames/038_Platforms_That_Change_Size/09.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 38,
+     "y": 128,
+     "w": 92,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 226,
+     "y": 128,
+     "w": 20,
+     "h": 18
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "phase": "inactive",
+   "ms": 124,
+   "png": "Animation_Frames/038_Platforms_That_Change_Size/10.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 40,
+     "y": 128,
+     "w": 88,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 224,
+     "y": 128,
+     "w": 24,
+     "h": 18
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "phase": "reset",
+   "ms": 124,
+   "png": "Animation_Frames/038_Platforms_That_Change_Size/11.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 48,
+     "y": 128,
+     "w": 74,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 218,
+     "y": 128,
+     "w": 38,
+     "h": 18
+    }
+   ]
+  }
+ ]
+}

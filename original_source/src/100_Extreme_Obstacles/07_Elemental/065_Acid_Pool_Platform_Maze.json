@@ -1,0 +1,459 @@
+{
+ "id": 65,
+ "gameID": 215,
+ "name": "Acid Pool Platform Maze",
+ "tier": "Insane",
+ "category": "07_Elemental",
+ "solution": "Observe the acid tide before landing.",
+ "activation": "approach",
+ "settings": {
+  "reset": "cycle",
+  "speed": 1,
+  "delayMs": 120
+ },
+ "frameSize": [
+  320,
+  192
+ ],
+ "pivot": [
+  160,
+  144
+ ],
+ "previewFrame": 5,
+ "image": "Individual_PNG/065_Acid_Pool_Platform_Maze.png",
+ "sheet": "Spritesheets/065_Acid_Pool_Platform_Maze.png",
+ "frames": [
+  {
+   "index": 0,
+   "phase": "idle",
+   "ms": 112,
+   "png": "Animation_Frames/065_Acid_Pool_Platform_Maze/00.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 28,
+     "y": 116,
+     "w": 42,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 140,
+     "y": 130,
+     "w": 42,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 252,
+     "y": 130,
+     "w": 42,
+     "h": 18
+    },
+    {
+     "kind": "danger",
+     "x": 0,
+     "y": 158,
+     "w": 320,
+     "h": 30
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "phase": "warning",
+   "ms": 112,
+   "png": "Animation_Frames/065_Acid_Pool_Platform_Maze/01.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 28,
+     "y": 124,
+     "w": 42,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 140,
+     "y": 132,
+     "w": 42,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 252,
+     "y": 126,
+     "w": 42,
+     "h": 18
+    },
+    {
+     "kind": "danger",
+     "x": 0,
+     "y": 163,
+     "w": 320,
+     "h": 25
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "phase": "activation",
+   "ms": 112,
+   "png": "Animation_Frames/065_Acid_Pool_Platform_Maze/02.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 28,
+     "y": 130,
+     "w": 42,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 140,
+     "y": 130,
+     "w": 42,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 252,
+     "y": 118,
+     "w": 42,
+     "h": 18
+    },
+    {
+     "kind": "danger",
+     "x": 0,
+     "y": 167,
+     "w": 320,
+     "h": 21
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "phase": "movement",
+   "ms": 112,
+   "png": "Animation_Frames/065_Acid_Pool_Platform_Maze/03.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 28,
+     "y": 132,
+     "w": 42,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 140,
+     "y": 124,
+     "w": 42,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 252,
+     "y": 110,
+     "w": 42,
+     "h": 18
+    },
+    {
+     "kind": "danger",
+     "x": 0,
+     "y": 168,
+     "w": 320,
+     "h": 20
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "phase": "active",
+   "ms": 112,
+   "png": "Animation_Frames/065_Acid_Pool_Platform_Maze/04.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 28,
+     "y": 130,
+     "w": 42,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 140,
+     "y": 116,
+     "w": 42,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 252,
+     "y": 102,
+     "w": 42,
+     "h": 18
+    },
+    {
+     "kind": "danger",
+     "x": 0,
+     "y": 167,
+     "w": 320,
+     "h": 21
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "phase": "attack",
+   "ms": 112,
+   "png": "Animation_Frames/065_Acid_Pool_Platform_Maze/05.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 28,
+     "y": 124,
+     "w": 42,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 140,
+     "y": 108,
+     "w": 42,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 252,
+     "y": 100,
+     "w": 42,
+     "h": 18
+    },
+    {
+     "kind": "danger",
+     "x": 0,
+     "y": 163,
+     "w": 320,
+     "h": 25
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "phase": "attack",
+   "ms": 112,
+   "png": "Animation_Frames/065_Acid_Pool_Platform_Maze/06.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 28,
+     "y": 116,
+     "w": 42,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 140,
+     "y": 102,
+     "w": 42,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 252,
+     "y": 102,
+     "w": 42,
+     "h": 18
+    },
+    {
+     "kind": "danger",
+     "x": 0,
+     "y": 158,
+     "w": 320,
+     "h": 30
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "phase": "active",
+   "ms": 112,
+   "png": "Animation_Frames/065_Acid_Pool_Platform_Maze/07.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 28,
+     "y": 108,
+     "w": 42,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 140,
+     "y": 100,
+     "w": 42,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 252,
+     "y": 106,
+     "w": 42,
+     "h": 18
+    },
+    {
+     "kind": "danger",
+     "x": 0,
+     "y": 153,
+     "w": 320,
+     "h": 35
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "phase": "movement",
+   "ms": 112,
+   "png": "Animation_Frames/065_Acid_Pool_Platform_Maze/08.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 28,
+     "y": 102,
+     "w": 42,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 140,
+     "y": 102,
+     "w": 42,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 252,
+     "y": 114,
+     "w": 42,
+     "h": 18
+    },
+    {
+     "kind": "danger",
+     "x": 0,
+     "y": 149,
+     "w": 320,
+     "h": 39
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "phase": "deactivation",
+   "ms": 112,
+   "png": "Animation_Frames/065_Acid_Pool_Platform_Maze/09.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 28,
+     "y": 100,
+     "w": 42,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 140,
+     "y": 108,
+     "w": 42,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 252,
+     "y": 122,
+     "w": 42,
+     "h": 18
+    },
+    {
+     "kind": "danger",
+     "x": 0,
+     "y": 148,
+     "w": 320,
+     "h": 40
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "phase": "inactive",
+   "ms": 112,
+   "png": "Animation_Frames/065_Acid_Pool_Platform_Maze/10.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 28,
+     "y": 102,
+     "w": 42,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 140,
+     "y": 116,
+     "w": 42,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 252,
+     "y": 130,
+     "w": 42,
+     "h": 18
+    },
+    {
+     "kind": "danger",
+     "x": 0,
+     "y": 149,
+     "w": 320,
+     "h": 39
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "phase": "reset",
+   "ms": 112,
+   "png": "Animation_Frames/065_Acid_Pool_Platform_Maze/11.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 28,
+     "y": 108,
+     "w": 42,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 140,
+     "y": 124,
+     "w": 42,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 252,
+     "y": 132,
+     "w": 42,
+     "h": 18
+    },
+    {
+     "kind": "danger",
+     "x": 0,
+     "y": 153,
+     "w": 320,
+     "h": 35
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,500 @@
+{
+ "id": 12,
+ "name": "Rapid Spike Corridor",
+ "category": "Timing_Challenges",
+ "tier": "Extreme",
+ "solution": "Hop over the live pair.",
+ "image": "Individual_PNG/12_Rapid_Spike_Corridor.png",
+ "sheet": "Spritesheets/12_Rapid_Spike_Corridor.png",
+ "frameSize": [
+  320,
+  192
+ ],
+ "previewFrame": 3,
+ "pivot": [
+  160,
+  144
+ ],
+ "activation": "approach within 232 px of centre",
+ "settings": {
+  "speed": 1,
+  "delayMs": 195,
+  "reset": "cycle"
+ },
+ "frames": [
+  {
+   "index": 0,
+   "phase": "idle",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 16,
+     "y": 96,
+     "w": 28,
+     "h": 42
+    },
+    {
+     "kind": "danger",
+     "x": 104,
+     "y": 96,
+     "w": 28,
+     "h": 42
+    },
+    {
+     "kind": "danger",
+     "x": 192,
+     "y": 96,
+     "w": 28,
+     "h": 42
+    },
+    {
+     "kind": "danger",
+     "x": 280,
+     "y": 96,
+     "w": 28,
+     "h": 42
+    }
+   ],
+   "png": "Animation_Frames/12_Rapid_Spike_Corridor/00.png"
+  },
+  {
+   "index": 1,
+   "phase": "activation",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 16,
+     "y": 96,
+     "w": 28,
+     "h": 42
+    },
+    {
+     "kind": "danger",
+     "x": 104,
+     "y": 96,
+     "w": 28,
+     "h": 42
+    },
+    {
+     "kind": "danger",
+     "x": 192,
+     "y": 96,
+     "w": 28,
+     "h": 42
+    },
+    {
+     "kind": "danger",
+     "x": 280,
+     "y": 96,
+     "w": 28,
+     "h": 42
+    }
+   ],
+   "png": "Animation_Frames/12_Rapid_Spike_Corridor/01.png"
+  },
+  {
+   "index": 2,
+   "phase": "movement",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 16,
+     "y": 96,
+     "w": 28,
+     "h": 42
+    },
+    {
+     "kind": "danger",
+     "x": 104,
+     "y": 96,
+     "w": 28,
+     "h": 42
+    },
+    {
+     "kind": "danger",
+     "x": 192,
+     "y": 96,
+     "w": 28,
+     "h": 42
+    },
+    {
+     "kind": "danger",
+     "x": 280,
+     "y": 96,
+     "w": 28,
+     "h": 42
+    }
+   ],
+   "png": "Animation_Frames/12_Rapid_Spike_Corridor/02.png"
+  },
+  {
+   "index": 3,
+   "phase": "movement",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 60,
+     "y": 96,
+     "w": 28,
+     "h": 42
+    },
+    {
+     "kind": "danger",
+     "x": 148,
+     "y": 96,
+     "w": 28,
+     "h": 42
+    },
+    {
+     "kind": "danger",
+     "x": 236,
+     "y": 96,
+     "w": 28,
+     "h": 42
+    }
+   ],
+   "png": "Animation_Frames/12_Rapid_Spike_Corridor/03.png"
+  },
+  {
+   "index": 4,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 60,
+     "y": 96,
+     "w": 28,
+     "h": 42
+    },
+    {
+     "kind": "danger",
+     "x": 148,
+     "y": 96,
+     "w": 28,
+     "h": 42
+    },
+    {
+     "kind": "danger",
+     "x": 236,
+     "y": 96,
+     "w": 28,
+     "h": 42
+    }
+   ],
+   "png": "Animation_Frames/12_Rapid_Spike_Corridor/04.png"
+  },
+  {
+   "index": 5,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 60,
+     "y": 96,
+     "w": 28,
+     "h": 42
+    },
+    {
+     "kind": "danger",
+     "x": 148,
+     "y": 96,
+     "w": 28,
+     "h": 42
+    },
+    {
+     "kind": "danger",
+     "x": 236,
+     "y": 96,
+     "w": 28,
+     "h": 42
+    }
+   ],
+   "png": "Animation_Frames/12_Rapid_Spike_Corridor/05.png"
+  },
+  {
+   "index": 6,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 16,
+     "y": 96,
+     "w": 28,
+     "h": 42
+    },
+    {
+     "kind": "danger",
+     "x": 104,
+     "y": 96,
+     "w": 28,
+     "h": 42
+    },
+    {
+     "kind": "danger",
+     "x": 192,
+     "y": 96,
+     "w": 28,
+     "h": 42
+    },
+    {
+     "kind": "danger",
+     "x": 280,
+     "y": 96,
+     "w": 28,
+     "h": 42
+    }
+   ],
+   "png": "Animation_Frames/12_Rapid_Spike_Corridor/06.png"
+  },
+  {
+   "index": 7,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 16,
+     "y": 96,
+     "w": 28,
+     "h": 42
+    },
+    {
+     "kind": "danger",
+     "x": 104,
+     "y": 96,
+     "w": 28,
+     "h": 42
+    },
+    {
+     "kind": "danger",
+     "x": 192,
+     "y": 96,
+     "w": 28,
+     "h": 42
+    },
+    {
+     "kind": "danger",
+     "x": 280,
+     "y": 96,
+     "w": 28,
+     "h": 42
+    }
+   ],
+   "png": "Animation_Frames/12_Rapid_Spike_Corridor/07.png"
+  },
+  {
+   "index": 8,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 16,
+     "y": 96,
+     "w": 28,
+     "h": 42
+    },
+    {
+     "kind": "danger",
+     "x": 104,
+     "y": 96,
+     "w": 28,
+     "h": 42
+    },
+    {
+     "kind": "danger",
+     "x": 192,
+     "y": 96,
+     "w": 28,
+     "h": 42
+    },
+    {
+     "kind": "danger",
+     "x": 280,
+     "y": 96,
+     "w": 28,
+     "h": 42
+    }
+   ],
+   "png": "Animation_Frames/12_Rapid_Spike_Corridor/08.png"
+  },
+  {
+   "index": 9,
+   "phase": "inactive",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 60,
+     "y": 96,
+     "w": 28,
+     "h": 42
+    },
+    {
+     "kind": "danger",
+     "x": 148,
+     "y": 96,
+     "w": 28,
+     "h": 42
+    },
+    {
+     "kind": "danger",
+     "x": 236,
+     "y": 96,
+     "w": 28,
+     "h": 42
+    }
+   ],
+   "png": "Animation_Frames/12_Rapid_Spike_Corridor/09.png"
+  },
+  {
+   "index": 10,
+   "phase": "inactive",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 60,
+     "y": 96,
+     "w": 28,
+     "h": 42
+    },
+    {
+     "kind": "danger",
+     "x": 148,
+     "y": 96,
+     "w": 28,
+     "h": 42
+    },
+    {
+     "kind": "danger",
+     "x": 236,
+     "y": 96,
+     "w": 28,
+     "h": 42
+    }
+   ],
+   "png": "Animation_Frames/12_Rapid_Spike_Corridor/10.png"
+  },
+  {
+   "index": 11,
+   "phase": "reset",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 60,
+     "y": 96,
+     "w": 28,
+     "h": 42
+    },
+    {
+     "kind": "danger",
+     "x": 148,
+     "y": 96,
+     "w": 28,
+     "h": 42
+    },
+    {
+     "kind": "danger",
+     "x": 236,
+     "y": 96,
+     "w": 28,
+     "h": 42
+    }
+   ],
+   "png": "Animation_Frames/12_Rapid_Spike_Corridor/11.png"
+  }
+ ]
+}

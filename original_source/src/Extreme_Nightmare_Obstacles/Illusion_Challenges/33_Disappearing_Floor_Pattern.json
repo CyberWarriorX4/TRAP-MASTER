@@ -1,0 +1,367 @@
+{
+ "id": 33,
+ "name": "Disappearing Floor Pattern",
+ "category": "Illusion_Challenges",
+ "tier": "Insane",
+ "solution": "Follow the tiles that have just returned.",
+ "image": "Individual_PNG/33_Disappearing_Floor_Pattern.png",
+ "sheet": "Spritesheets/33_Disappearing_Floor_Pattern.png",
+ "frameSize": [
+  320,
+  192
+ ],
+ "previewFrame": 4,
+ "pivot": [
+  160,
+  144
+ ],
+ "activation": "approach within 232 px of centre",
+ "settings": {
+  "speed": 1,
+  "delayMs": 90,
+  "reset": "cycle"
+ },
+ "frames": [
+  {
+   "index": 0,
+   "phase": "idle",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 66,
+     "y": 136,
+     "w": 60,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 130,
+     "y": 136,
+     "w": 60,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 194,
+     "y": 136,
+     "w": 60,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/33_Disappearing_Floor_Pattern/00.png"
+  },
+  {
+   "index": 1,
+   "phase": "activation",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 66,
+     "y": 136,
+     "w": 60,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 130,
+     "y": 136,
+     "w": 60,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 194,
+     "y": 136,
+     "w": 60,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 258,
+     "y": 136,
+     "w": 60,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/33_Disappearing_Floor_Pattern/01.png"
+  },
+  {
+   "index": 2,
+   "phase": "movement",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 130,
+     "y": 136,
+     "w": 60,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 194,
+     "y": 136,
+     "w": 60,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 258,
+     "y": 136,
+     "w": 60,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/33_Disappearing_Floor_Pattern/02.png"
+  },
+  {
+   "index": 3,
+   "phase": "movement",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 130,
+     "y": 136,
+     "w": 60,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 194,
+     "y": 136,
+     "w": 60,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 258,
+     "y": 136,
+     "w": 60,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/33_Disappearing_Floor_Pattern/03.png"
+  },
+  {
+   "index": 4,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 194,
+     "y": 136,
+     "w": 60,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 258,
+     "y": 136,
+     "w": 60,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/33_Disappearing_Floor_Pattern/04.png"
+  },
+  {
+   "index": 5,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 2,
+     "y": 136,
+     "w": 60,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 194,
+     "y": 136,
+     "w": 60,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 258,
+     "y": 136,
+     "w": 60,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/33_Disappearing_Floor_Pattern/05.png"
+  },
+  {
+   "index": 6,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 2,
+     "y": 136,
+     "w": 60,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 258,
+     "y": 136,
+     "w": 60,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/33_Disappearing_Floor_Pattern/06.png"
+  },
+  {
+   "index": 7,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 2,
+     "y": 136,
+     "w": 60,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 66,
+     "y": 136,
+     "w": 60,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 258,
+     "y": 136,
+     "w": 60,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/33_Disappearing_Floor_Pattern/07.png"
+  },
+  {
+   "index": 8,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 2,
+     "y": 136,
+     "w": 60,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 66,
+     "y": 136,
+     "w": 60,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/33_Disappearing_Floor_Pattern/08.png"
+  },
+  {
+   "index": 9,
+   "phase": "inactive",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 2,
+     "y": 136,
+     "w": 60,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 66,
+     "y": 136,
+     "w": 60,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 130,
+     "y": 136,
+     "w": 60,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/33_Disappearing_Floor_Pattern/09.png"
+  },
+  {
+   "index": 10,
+   "phase": "inactive",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 2,
+     "y": 136,
+     "w": 60,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 66,
+     "y": 136,
+     "w": 60,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 130,
+     "y": 136,
+     "w": 60,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/33_Disappearing_Floor_Pattern/10.png"
+  },
+  {
+   "index": 11,
+   "phase": "reset",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 2,
+     "y": 136,
+     "w": 60,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 66,
+     "y": 136,
+     "w": 60,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 130,
+     "y": 136,
+     "w": 60,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 194,
+     "y": 136,
+     "w": 60,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/33_Disappearing_Floor_Pattern/11.png"
+  }
+ ]
+}

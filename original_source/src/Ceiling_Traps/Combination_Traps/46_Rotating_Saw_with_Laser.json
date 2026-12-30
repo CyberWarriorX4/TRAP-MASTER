@@ -1,0 +1,169 @@
+{
+ "id": 46,
+ "name": "Rotating Saw with Laser",
+ "image": "Combination_Traps/46_Rotating_Saw_with_Laser.png",
+ "sheet": "Animation_Frames/46_Rotating_Saw_with_Laser/46_Rotating_Saw_with_Laser_sheet.png",
+ "previewFrame": 4,
+ "frameSize": [
+  128,
+  128
+ ],
+ "pivot": [
+  64,
+  0
+ ],
+ "frames": [
+  {
+   "index": 0,
+   "phase": "idle",
+   "ms": 80,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "circle",
+     "x": 48,
+     "y": 70,
+     "r": 31
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "phase": "activation",
+   "ms": 80,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "circle",
+     "x": 48,
+     "y": 70,
+     "r": 31
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "phase": "movement",
+   "ms": 80,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "circle",
+     "x": 48,
+     "y": 70,
+     "r": 31
+    },
+    {
+     "kind": "damage",
+     "shape": "rect",
+     "x": 98,
+     "y": 38,
+     "w": 8,
+     "h": 44
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "phase": "movement",
+   "ms": 80,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "circle",
+     "x": 48,
+     "y": 70,
+     "r": 31
+    },
+    {
+     "kind": "damage",
+     "shape": "rect",
+     "x": 98,
+     "y": 38,
+     "w": 8,
+     "h": 68
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "phase": "attack",
+   "ms": 80,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "circle",
+     "x": 48,
+     "y": 70,
+     "r": 31
+    },
+    {
+     "kind": "damage",
+     "shape": "rect",
+     "x": 98,
+     "y": 38,
+     "w": 8,
+     "h": 78
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "phase": "attack",
+   "ms": 80,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "circle",
+     "x": 48,
+     "y": 70,
+     "r": 31
+    },
+    {
+     "kind": "damage",
+     "shape": "rect",
+     "x": 98,
+     "y": 38,
+     "w": 8,
+     "h": 68
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "phase": "retraction",
+   "ms": 80,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "circle",
+     "x": 48,
+     "y": 70,
+     "r": 31
+    },
+    {
+     "kind": "damage",
+     "shape": "rect",
+     "x": 98,
+     "y": 38,
+     "w": 8,
+     "h": 44
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "phase": "deactivation",
+   "ms": 80,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "circle",
+     "x": 48,
+     "y": 70,
+     "r": 31
+    }
+   ]
+  }
+ ]
+}

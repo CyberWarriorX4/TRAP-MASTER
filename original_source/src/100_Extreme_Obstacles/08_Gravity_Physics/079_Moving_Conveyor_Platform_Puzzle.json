@@ -1,0 +1,459 @@
+{
+ "id": 79,
+ "gameID": 229,
+ "name": "Moving Conveyor Platform Puzzle",
+ "tier": "Insane",
+ "category": "08_Gravity_Physics",
+ "solution": "Jump before the belts drag you back.",
+ "activation": "approach",
+ "settings": {
+  "reset": "cycle",
+  "speed": 1,
+  "delayMs": 120
+ },
+ "frameSize": [
+  320,
+  192
+ ],
+ "pivot": [
+  160,
+  144
+ ],
+ "previewFrame": 5,
+ "image": "Individual_PNG/079_Moving_Conveyor_Platform_Puzzle.png",
+ "sheet": "Spritesheets/079_Moving_Conveyor_Platform_Puzzle.png",
+ "frames": [
+  {
+   "index": 0,
+   "phase": "idle",
+   "ms": 112,
+   "png": "Animation_Frames/079_Moving_Conveyor_Platform_Puzzle/00.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 38,
+     "y": 110,
+     "w": 92,
+     "h": 18
+    },
+    {
+     "kind": "right",
+     "x": 38,
+     "y": 0,
+     "w": 92,
+     "h": 156
+    },
+    {
+     "kind": "solid",
+     "x": 190,
+     "y": 138,
+     "w": 92,
+     "h": 18
+    },
+    {
+     "kind": "left",
+     "x": 190,
+     "y": 0,
+     "w": 92,
+     "h": 156
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "phase": "warning",
+   "ms": 112,
+   "png": "Animation_Frames/079_Moving_Conveyor_Platform_Puzzle/01.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 48,
+     "y": 110,
+     "w": 92,
+     "h": 18
+    },
+    {
+     "kind": "right",
+     "x": 48,
+     "y": 0,
+     "w": 92,
+     "h": 156
+    },
+    {
+     "kind": "solid",
+     "x": 200,
+     "y": 138,
+     "w": 92,
+     "h": 18
+    },
+    {
+     "kind": "left",
+     "x": 200,
+     "y": 0,
+     "w": 92,
+     "h": 156
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "phase": "activation",
+   "ms": 112,
+   "png": "Animation_Frames/079_Moving_Conveyor_Platform_Puzzle/02.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 56,
+     "y": 110,
+     "w": 92,
+     "h": 18
+    },
+    {
+     "kind": "right",
+     "x": 55,
+     "y": 0,
+     "w": 92,
+     "h": 156
+    },
+    {
+     "kind": "solid",
+     "x": 208,
+     "y": 138,
+     "w": 92,
+     "h": 18
+    },
+    {
+     "kind": "left",
+     "x": 207,
+     "y": 0,
+     "w": 92,
+     "h": 156
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "phase": "movement",
+   "ms": 112,
+   "png": "Animation_Frames/079_Moving_Conveyor_Platform_Puzzle/03.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 58,
+     "y": 110,
+     "w": 92,
+     "h": 18
+    },
+    {
+     "kind": "right",
+     "x": 58,
+     "y": 0,
+     "w": 92,
+     "h": 156
+    },
+    {
+     "kind": "solid",
+     "x": 210,
+     "y": 138,
+     "w": 92,
+     "h": 18
+    },
+    {
+     "kind": "left",
+     "x": 210,
+     "y": 0,
+     "w": 92,
+     "h": 156
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "phase": "active",
+   "ms": 112,
+   "png": "Animation_Frames/079_Moving_Conveyor_Platform_Puzzle/04.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 56,
+     "y": 110,
+     "w": 92,
+     "h": 18
+    },
+    {
+     "kind": "right",
+     "x": 55,
+     "y": 0,
+     "w": 92,
+     "h": 156
+    },
+    {
+     "kind": "solid",
+     "x": 208,
+     "y": 138,
+     "w": 92,
+     "h": 18
+    },
+    {
+     "kind": "left",
+     "x": 207,
+     "y": 0,
+     "w": 92,
+     "h": 156
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "phase": "attack",
+   "ms": 112,
+   "png": "Animation_Frames/079_Moving_Conveyor_Platform_Puzzle/05.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 48,
+     "y": 110,
+     "w": 92,
+     "h": 18
+    },
+    {
+     "kind": "right",
+     "x": 48,
+     "y": 0,
+     "w": 92,
+     "h": 156
+    },
+    {
+     "kind": "solid",
+     "x": 200,
+     "y": 138,
+     "w": 92,
+     "h": 18
+    },
+    {
+     "kind": "left",
+     "x": 200,
+     "y": 0,
+     "w": 92,
+     "h": 156
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "phase": "attack",
+   "ms": 112,
+   "png": "Animation_Frames/079_Moving_Conveyor_Platform_Puzzle/06.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 38,
+     "y": 110,
+     "w": 92,
+     "h": 18
+    },
+    {
+     "kind": "right",
+     "x": 38,
+     "y": 0,
+     "w": 92,
+     "h": 156
+    },
+    {
+     "kind": "solid",
+     "x": 190,
+     "y": 138,
+     "w": 92,
+     "h": 18
+    },
+    {
+     "kind": "left",
+     "x": 190,
+     "y": 0,
+     "w": 92,
+     "h": 156
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "phase": "active",
+   "ms": 112,
+   "png": "Animation_Frames/079_Moving_Conveyor_Platform_Puzzle/07.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 28,
+     "y": 110,
+     "w": 92,
+     "h": 18
+    },
+    {
+     "kind": "right",
+     "x": 28,
+     "y": 0,
+     "w": 92,
+     "h": 156
+    },
+    {
+     "kind": "solid",
+     "x": 180,
+     "y": 138,
+     "w": 92,
+     "h": 18
+    },
+    {
+     "kind": "left",
+     "x": 180,
+     "y": 0,
+     "w": 92,
+     "h": 156
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "phase": "movement",
+   "ms": 112,
+   "png": "Animation_Frames/079_Moving_Conveyor_Platform_Puzzle/08.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 20,
+     "y": 110,
+     "w": 92,
+     "h": 18
+    },
+    {
+     "kind": "right",
+     "x": 21,
+     "y": 0,
+     "w": 92,
+     "h": 156
+    },
+    {
+     "kind": "solid",
+     "x": 172,
+     "y": 138,
+     "w": 92,
+     "h": 18
+    },
+    {
+     "kind": "left",
+     "x": 173,
+     "y": 0,
+     "w": 92,
+     "h": 156
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "phase": "deactivation",
+   "ms": 112,
+   "png": "Animation_Frames/079_Moving_Conveyor_Platform_Puzzle/09.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 18,
+     "y": 110,
+     "w": 92,
+     "h": 18
+    },
+    {
+     "kind": "right",
+     "x": 18,
+     "y": 0,
+     "w": 92,
+     "h": 156
+    },
+    {
+     "kind": "solid",
+     "x": 170,
+     "y": 138,
+     "w": 92,
+     "h": 18
+    },
+    {
+     "kind": "left",
+     "x": 170,
+     "y": 0,
+     "w": 92,
+     "h": 156
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "phase": "inactive",
+   "ms": 112,
+   "png": "Animation_Frames/079_Moving_Conveyor_Platform_Puzzle/10.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 20,
+     "y": 110,
+     "w": 92,
+     "h": 18
+    },
+    {
+     "kind": "right",
+     "x": 21,
+     "y": 0,
+     "w": 92,
+     "h": 156
+    },
+    {
+     "kind": "solid",
+     "x": 172,
+     "y": 138,
+     "w": 92,
+     "h": 18
+    },
+    {
+     "kind": "left",
+     "x": 173,
+     "y": 0,
+     "w": 92,
+     "h": 156
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "phase": "reset",
+   "ms": 112,
+   "png": "Animation_Frames/079_Moving_Conveyor_Platform_Puzzle/11.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 28,
+     "y": 110,
+     "w": 92,
+     "h": 18
+    },
+    {
+     "kind": "right",
+     "x": 28,
+     "y": 0,
+     "w": 92,
+     "h": 156
+    },
+    {
+     "kind": "solid",
+     "x": 180,
+     "y": 138,
+     "w": 92,
+     "h": 18
+    },
+    {
+     "kind": "left",
+     "x": 180,
+     "y": 0,
+     "w": 92,
+     "h": 156
+    }
+   ]
+  }
+ ]
+}

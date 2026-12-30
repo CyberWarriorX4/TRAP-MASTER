@@ -1,0 +1,326 @@
+{
+ "id": 100,
+ "gameID": 250,
+ "name": "THE IMPOSSIBLE ROOM",
+ "tier": "Impossible",
+ "category": "10_Impossible_Combinations",
+ "solution": "Link every chamber then cross the crown beam without touching the false centre.",
+ "activation": "approach",
+ "settings": {
+  "reset": "cycle",
+  "speed": 1,
+  "delayMs": 120
+ },
+ "frameSize": [
+  320,
+  192
+ ],
+ "pivot": [
+  160,
+  144
+ ],
+ "previewFrame": 5,
+ "image": "Individual_PNG/100_THE_IMPOSSIBLE_ROOM.png",
+ "sheet": "Spritesheets/100_THE_IMPOSSIBLE_ROOM.png",
+ "frames": [
+  {
+   "index": 0,
+   "phase": "idle",
+   "ms": 106,
+   "png": "Animation_Frames/100_THE_IMPOSSIBLE_ROOM/00.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 60,
+     "y": 100,
+     "w": 28,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 232,
+     "y": 140,
+     "w": 28,
+     "h": 18
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "phase": "warning",
+   "ms": 106,
+   "png": "Animation_Frames/100_THE_IMPOSSIBLE_ROOM/01.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 72,
+     "y": 102,
+     "w": 28,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 244,
+     "y": 138,
+     "w": 28,
+     "h": 18
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "phase": "activation",
+   "ms": 106,
+   "png": "Animation_Frames/100_THE_IMPOSSIBLE_ROOM/02.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 80,
+     "y": 110,
+     "w": 28,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 252,
+     "y": 130,
+     "w": 28,
+     "h": 18
+    },
+    {
+     "kind": "danger",
+     "x": 154,
+     "y": 64,
+     "w": 14,
+     "h": 78
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "phase": "movement",
+   "ms": 106,
+   "png": "Animation_Frames/100_THE_IMPOSSIBLE_ROOM/03.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 82,
+     "y": 120,
+     "w": 28,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 254,
+     "y": 120,
+     "w": 28,
+     "h": 18
+    },
+    {
+     "kind": "danger",
+     "x": 154,
+     "y": 64,
+     "w": 14,
+     "h": 78
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "phase": "active",
+   "ms": 106,
+   "png": "Animation_Frames/100_THE_IMPOSSIBLE_ROOM/04.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 80,
+     "y": 130,
+     "w": 28,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 252,
+     "y": 110,
+     "w": 28,
+     "h": 18
+    },
+    {
+     "kind": "danger",
+     "x": 154,
+     "y": 64,
+     "w": 14,
+     "h": 78
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "phase": "attack",
+   "ms": 106,
+   "png": "Animation_Frames/100_THE_IMPOSSIBLE_ROOM/05.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 72,
+     "y": 138,
+     "w": 28,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 244,
+     "y": 102,
+     "w": 28,
+     "h": 18
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "phase": "attack",
+   "ms": 106,
+   "png": "Animation_Frames/100_THE_IMPOSSIBLE_ROOM/06.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 60,
+     "y": 140,
+     "w": 28,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 232,
+     "y": 100,
+     "w": 28,
+     "h": 18
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "phase": "active",
+   "ms": 106,
+   "png": "Animation_Frames/100_THE_IMPOSSIBLE_ROOM/07.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 50,
+     "y": 138,
+     "w": 28,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 222,
+     "y": 102,
+     "w": 28,
+     "h": 18
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "phase": "movement",
+   "ms": 106,
+   "png": "Animation_Frames/100_THE_IMPOSSIBLE_ROOM/08.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 40,
+     "y": 130,
+     "w": 28,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 212,
+     "y": 110,
+     "w": 28,
+     "h": 18
+    },
+    {
+     "kind": "danger",
+     "x": 154,
+     "y": 64,
+     "w": 14,
+     "h": 78
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "phase": "deactivation",
+   "ms": 106,
+   "png": "Animation_Frames/100_THE_IMPOSSIBLE_ROOM/09.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 38,
+     "y": 120,
+     "w": 28,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 210,
+     "y": 120,
+     "w": 28,
+     "h": 18
+    },
+    {
+     "kind": "danger",
+     "x": 154,
+     "y": 64,
+     "w": 14,
+     "h": 78
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "phase": "inactive",
+   "ms": 106,
+   "png": "Animation_Frames/100_THE_IMPOSSIBLE_ROOM/10.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 40,
+     "y": 110,
+     "w": 28,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 212,
+     "y": 130,
+     "w": 28,
+     "h": 18
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "phase": "reset",
+   "ms": 106,
+   "png": "Animation_Frames/100_THE_IMPOSSIBLE_ROOM/11.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 48,
+     "y": 102,
+     "w": 28,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 222,
+     "y": 138,
+     "w": 28,
+     "h": 18
+    }
+   ]
+  }
+ ]
+}

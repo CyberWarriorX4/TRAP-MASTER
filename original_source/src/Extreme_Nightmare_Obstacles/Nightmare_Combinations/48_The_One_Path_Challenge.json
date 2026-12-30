@@ -1,0 +1,374 @@
+{
+ "id": 48,
+ "name": "The One-Path Challenge",
+ "category": "Nightmare_Combinations",
+ "tier": "Nearly Impossible",
+ "solution": "Follow the real gem over the false steps.",
+ "image": "Individual_PNG/48_The_One_Path_Challenge.png",
+ "sheet": "Spritesheets/48_The_One_Path_Challenge.png",
+ "frameSize": [
+  320,
+  192
+ ],
+ "previewFrame": 4,
+ "pivot": [
+  160,
+  144
+ ],
+ "activation": "approach within 232 px of centre",
+ "settings": {
+  "speed": 1,
+  "delayMs": 195,
+  "reset": "cycle"
+ },
+ "frames": [
+  {
+   "index": 0,
+   "phase": "idle",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 50,
+     "y": 134,
+     "w": 68,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 198,
+     "y": 134,
+     "w": 68,
+     "h": 18
+    },
+    {
+     "kind": "danger",
+     "x": 136,
+     "y": 72,
+     "w": 48,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/48_The_One_Path_Challenge/00.png"
+  },
+  {
+   "index": 1,
+   "phase": "activation",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 50,
+     "y": 134,
+     "w": 68,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 198,
+     "y": 134,
+     "w": 68,
+     "h": 18
+    },
+    {
+     "kind": "danger",
+     "x": 136,
+     "y": 72,
+     "w": 48,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/48_The_One_Path_Challenge/01.png"
+  },
+  {
+   "index": 2,
+   "phase": "movement",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 50,
+     "y": 134,
+     "w": 68,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 198,
+     "y": 134,
+     "w": 68,
+     "h": 18
+    },
+    {
+     "kind": "danger",
+     "x": 136,
+     "y": 72,
+     "w": 48,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/48_The_One_Path_Challenge/02.png"
+  },
+  {
+   "index": 3,
+   "phase": "movement",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 50,
+     "y": 134,
+     "w": 68,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 198,
+     "y": 134,
+     "w": 68,
+     "h": 18
+    },
+    {
+     "kind": "danger",
+     "x": 136,
+     "y": 72,
+     "w": 48,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/48_The_One_Path_Challenge/03.png"
+  },
+  {
+   "index": 4,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 50,
+     "y": 134,
+     "w": 68,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 198,
+     "y": 134,
+     "w": 68,
+     "h": 18
+    },
+    {
+     "kind": "danger",
+     "x": 136,
+     "y": 72,
+     "w": 48,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/48_The_One_Path_Challenge/04.png"
+  },
+  {
+   "index": 5,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 50,
+     "y": 134,
+     "w": 68,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 198,
+     "y": 134,
+     "w": 68,
+     "h": 18
+    },
+    {
+     "kind": "danger",
+     "x": 136,
+     "y": 72,
+     "w": 48,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/48_The_One_Path_Challenge/05.png"
+  },
+  {
+   "index": 6,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 50,
+     "y": 134,
+     "w": 68,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 198,
+     "y": 134,
+     "w": 68,
+     "h": 18
+    },
+    {
+     "kind": "danger",
+     "x": 136,
+     "y": 72,
+     "w": 48,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/48_The_One_Path_Challenge/06.png"
+  },
+  {
+   "index": 7,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 50,
+     "y": 134,
+     "w": 68,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 198,
+     "y": 134,
+     "w": 68,
+     "h": 18
+    },
+    {
+     "kind": "danger",
+     "x": 136,
+     "y": 72,
+     "w": 48,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/48_The_One_Path_Challenge/07.png"
+  },
+  {
+   "index": 8,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 50,
+     "y": 134,
+     "w": 68,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 198,
+     "y": 134,
+     "w": 68,
+     "h": 18
+    },
+    {
+     "kind": "danger",
+     "x": 136,
+     "y": 72,
+     "w": 48,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/48_The_One_Path_Challenge/08.png"
+  },
+  {
+   "index": 9,
+   "phase": "inactive",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 50,
+     "y": 134,
+     "w": 68,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 198,
+     "y": 134,
+     "w": 68,
+     "h": 18
+    },
+    {
+     "kind": "danger",
+     "x": 136,
+     "y": 72,
+     "w": 48,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/48_The_One_Path_Challenge/09.png"
+  },
+  {
+   "index": 10,
+   "phase": "inactive",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 50,
+     "y": 134,
+     "w": 68,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 198,
+     "y": 134,
+     "w": 68,
+     "h": 18
+    },
+    {
+     "kind": "danger",
+     "x": 136,
+     "y": 72,
+     "w": 48,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/48_The_One_Path_Challenge/10.png"
+  },
+  {
+   "index": 11,
+   "phase": "reset",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 50,
+     "y": 134,
+     "w": 68,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 198,
+     "y": 134,
+     "w": 68,
+     "h": 18
+    },
+    {
+     "kind": "danger",
+     "x": 136,
+     "y": 72,
+     "w": 48,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/48_The_One_Path_Challenge/11.png"
+  }
+ ]
+}

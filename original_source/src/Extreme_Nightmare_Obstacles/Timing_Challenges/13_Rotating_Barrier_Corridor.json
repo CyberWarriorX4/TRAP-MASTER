@@ -1,0 +1,1718 @@
+{
+ "id": 13,
+ "name": "Rotating Barrier Corridor",
+ "category": "Timing_Challenges",
+ "tier": "Extreme",
+ "solution": "Jump as the blades sweep down.",
+ "image": "Individual_PNG/13_Rotating_Barrier_Corridor.png",
+ "sheet": "Spritesheets/13_Rotating_Barrier_Corridor.png",
+ "frameSize": [
+  320,
+  192
+ ],
+ "previewFrame": 4,
+ "pivot": [
+  160,
+  144
+ ],
+ "activation": "approach within 232 px of centre",
+ "settings": {
+  "speed": 1,
+  "delayMs": 90,
+  "reset": "cycle"
+ },
+ "frames": [
+  {
+   "index": 0,
+   "phase": "idle",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 16,
+     "y": 106,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 28,
+     "y": 106,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 40,
+     "y": 106,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 52,
+     "y": 106,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 64,
+     "y": 106,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 76,
+     "y": 106,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 88,
+     "y": 106,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 100,
+     "y": 106,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 112,
+     "y": 106,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 244,
+     "y": 58,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 244,
+     "y": 70,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 244,
+     "y": 82,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 244,
+     "y": 94,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 244,
+     "y": 106,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 244,
+     "y": 118,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 244,
+     "y": 130,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 244,
+     "y": 142,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 244,
+     "y": 154,
+     "w": 12,
+     "h": 12
+    }
+   ],
+   "png": "Animation_Frames/13_Rotating_Barrier_Corridor/00.png"
+  },
+  {
+   "index": 1,
+   "phase": "activation",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 22,
+     "y": 82,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 33,
+     "y": 88,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 43,
+     "y": 94,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 54,
+     "y": 100,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 64,
+     "y": 106,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 74,
+     "y": 112,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 85,
+     "y": 118,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 95,
+     "y": 124,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 106,
+     "y": 130,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 220,
+     "y": 64,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 226,
+     "y": 75,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 232,
+     "y": 85,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 238,
+     "y": 96,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 244,
+     "y": 106,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 250,
+     "y": 116,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 256,
+     "y": 127,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 262,
+     "y": 137,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 268,
+     "y": 148,
+     "w": 12,
+     "h": 12
+    }
+   ],
+   "png": "Animation_Frames/13_Rotating_Barrier_Corridor/01.png"
+  },
+  {
+   "index": 2,
+   "phase": "movement",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 40,
+     "y": 64,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 46,
+     "y": 75,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 52,
+     "y": 85,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 58,
+     "y": 96,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 64,
+     "y": 106,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 70,
+     "y": 116,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 76,
+     "y": 127,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 82,
+     "y": 137,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 88,
+     "y": 148,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 202,
+     "y": 82,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 213,
+     "y": 88,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 223,
+     "y": 94,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 234,
+     "y": 100,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 244,
+     "y": 106,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 254,
+     "y": 112,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 265,
+     "y": 118,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 275,
+     "y": 124,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 286,
+     "y": 130,
+     "w": 12,
+     "h": 12
+    }
+   ],
+   "png": "Animation_Frames/13_Rotating_Barrier_Corridor/02.png"
+  },
+  {
+   "index": 3,
+   "phase": "movement",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 64,
+     "y": 58,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 64,
+     "y": 70,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 64,
+     "y": 82,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 64,
+     "y": 94,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 64,
+     "y": 106,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 64,
+     "y": 118,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 64,
+     "y": 130,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 64,
+     "y": 142,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 64,
+     "y": 154,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 196,
+     "y": 106,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 208,
+     "y": 106,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 220,
+     "y": 106,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 232,
+     "y": 106,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 244,
+     "y": 106,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 256,
+     "y": 106,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 268,
+     "y": 106,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 280,
+     "y": 106,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 292,
+     "y": 106,
+     "w": 12,
+     "h": 12
+    }
+   ],
+   "png": "Animation_Frames/13_Rotating_Barrier_Corridor/03.png"
+  },
+  {
+   "index": 4,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 88,
+     "y": 64,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 82,
+     "y": 75,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 76,
+     "y": 85,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 70,
+     "y": 96,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 64,
+     "y": 106,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 58,
+     "y": 116,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 52,
+     "y": 127,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 46,
+     "y": 137,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 40,
+     "y": 148,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 202,
+     "y": 130,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 213,
+     "y": 124,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 223,
+     "y": 118,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 234,
+     "y": 112,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 244,
+     "y": 106,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 254,
+     "y": 100,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 265,
+     "y": 94,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 275,
+     "y": 88,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 286,
+     "y": 82,
+     "w": 12,
+     "h": 12
+    }
+   ],
+   "png": "Animation_Frames/13_Rotating_Barrier_Corridor/04.png"
+  },
+  {
+   "index": 5,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 106,
+     "y": 82,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 95,
+     "y": 88,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 85,
+     "y": 94,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 74,
+     "y": 100,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 64,
+     "y": 106,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 54,
+     "y": 112,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 43,
+     "y": 118,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 33,
+     "y": 124,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 22,
+     "y": 130,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 220,
+     "y": 148,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 226,
+     "y": 137,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 232,
+     "y": 127,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 238,
+     "y": 116,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 244,
+     "y": 106,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 250,
+     "y": 96,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 256,
+     "y": 85,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 262,
+     "y": 75,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 268,
+     "y": 64,
+     "w": 12,
+     "h": 12
+    }
+   ],
+   "png": "Animation_Frames/13_Rotating_Barrier_Corridor/05.png"
+  },
+  {
+   "index": 6,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 112,
+     "y": 106,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 100,
+     "y": 106,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 88,
+     "y": 106,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 76,
+     "y": 106,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 64,
+     "y": 106,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 52,
+     "y": 106,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 40,
+     "y": 106,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 28,
+     "y": 106,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 16,
+     "y": 106,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 244,
+     "y": 154,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 244,
+     "y": 142,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 244,
+     "y": 130,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 244,
+     "y": 118,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 244,
+     "y": 106,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 244,
+     "y": 94,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 244,
+     "y": 82,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 244,
+     "y": 70,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 244,
+     "y": 58,
+     "w": 12,
+     "h": 12
+    }
+   ],
+   "png": "Animation_Frames/13_Rotating_Barrier_Corridor/06.png"
+  },
+  {
+   "index": 7,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 106,
+     "y": 130,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 95,
+     "y": 124,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 85,
+     "y": 118,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 74,
+     "y": 112,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 64,
+     "y": 106,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 54,
+     "y": 100,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 43,
+     "y": 94,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 33,
+     "y": 88,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 22,
+     "y": 82,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 268,
+     "y": 148,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 262,
+     "y": 137,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 256,
+     "y": 127,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 250,
+     "y": 116,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 244,
+     "y": 106,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 238,
+     "y": 96,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 232,
+     "y": 85,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 226,
+     "y": 75,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 220,
+     "y": 64,
+     "w": 12,
+     "h": 12
+    }
+   ],
+   "png": "Animation_Frames/13_Rotating_Barrier_Corridor/07.png"
+  },
+  {
+   "index": 8,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 88,
+     "y": 148,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 82,
+     "y": 137,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 76,
+     "y": 127,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 70,
+     "y": 116,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 64,
+     "y": 106,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 58,
+     "y": 96,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 52,
+     "y": 85,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 46,
+     "y": 75,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 40,
+     "y": 64,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 286,
+     "y": 130,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 275,
+     "y": 124,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 265,
+     "y": 118,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 254,
+     "y": 112,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 244,
+     "y": 106,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 234,
+     "y": 100,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 223,
+     "y": 94,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 213,
+     "y": 88,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 202,
+     "y": 82,
+     "w": 12,
+     "h": 12
+    }
+   ],
+   "png": "Animation_Frames/13_Rotating_Barrier_Corridor/08.png"
+  },
+  {
+   "index": 9,
+   "phase": "inactive",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 64,
+     "y": 154,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 64,
+     "y": 142,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 64,
+     "y": 130,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 64,
+     "y": 118,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 64,
+     "y": 106,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 64,
+     "y": 94,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 64,
+     "y": 82,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 64,
+     "y": 70,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 64,
+     "y": 58,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 292,
+     "y": 106,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 280,
+     "y": 106,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 268,
+     "y": 106,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 256,
+     "y": 106,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 244,
+     "y": 106,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 232,
+     "y": 106,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 220,
+     "y": 106,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 208,
+     "y": 106,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 196,
+     "y": 106,
+     "w": 12,
+     "h": 12
+    }
+   ],
+   "png": "Animation_Frames/13_Rotating_Barrier_Corridor/09.png"
+  },
+  {
+   "index": 10,
+   "phase": "inactive",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 40,
+     "y": 148,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 46,
+     "y": 137,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 52,
+     "y": 127,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 58,
+     "y": 116,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 64,
+     "y": 106,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 70,
+     "y": 96,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 76,
+     "y": 85,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 82,
+     "y": 75,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 88,
+     "y": 64,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 286,
+     "y": 82,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 275,
+     "y": 88,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 265,
+     "y": 94,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 254,
+     "y": 100,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 244,
+     "y": 106,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 234,
+     "y": 112,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 223,
+     "y": 118,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 213,
+     "y": 124,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 202,
+     "y": 130,
+     "w": 12,
+     "h": 12
+    }
+   ],
+   "png": "Animation_Frames/13_Rotating_Barrier_Corridor/10.png"
+  },
+  {
+   "index": 11,
+   "phase": "reset",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 22,
+     "y": 130,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 33,
+     "y": 124,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 43,
+     "y": 118,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 54,
+     "y": 112,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 64,
+     "y": 106,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 74,
+     "y": 100,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 85,
+     "y": 94,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 95,
+     "y": 88,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 106,
+     "y": 82,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 268,
+     "y": 64,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 262,
+     "y": 75,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 256,
+     "y": 85,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 250,
+     "y": 96,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 244,
+     "y": 106,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 238,
+     "y": 116,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 232,
+     "y": 127,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 226,
+     "y": 137,
+     "w": 12,
+     "h": 12
+    },
+    {
+     "kind": "danger",
+     "x": 220,
+     "y": 148,
+     "w": 12,
+     "h": 12
+    }
+   ],
+   "png": "Animation_Frames/13_Rotating_Barrier_Corridor/11.png"
+  }
+ ]
+}

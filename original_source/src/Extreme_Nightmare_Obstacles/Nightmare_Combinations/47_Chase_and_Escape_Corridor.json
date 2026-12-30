@@ -1,0 +1,458 @@
+{
+ "id": 47,
+ "name": "Chase and Escape Corridor",
+ "category": "Nightmare_Combinations",
+ "tier": "Nearly Impossible",
+ "solution": "Clear the hurdles ahead of the hunter.",
+ "image": "Individual_PNG/47_Chase_and_Escape_Corridor.png",
+ "sheet": "Spritesheets/47_Chase_and_Escape_Corridor.png",
+ "frameSize": [
+  320,
+  192
+ ],
+ "previewFrame": 3,
+ "pivot": [
+  160,
+  144
+ ],
+ "activation": "88 px before centre",
+ "settings": {
+  "speed": 1,
+  "delayMs": 160,
+  "reset": "hold"
+ },
+ "frames": [
+  {
+   "index": 0,
+   "phase": "idle",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "hunter",
+     "x": 14,
+     "y": 36,
+     "w": 40,
+     "h": 108
+    },
+    {
+     "kind": "danger",
+     "x": 94,
+     "y": 116,
+     "w": 32,
+     "h": 28
+    },
+    {
+     "kind": "danger",
+     "x": 224,
+     "y": 116,
+     "w": 32,
+     "h": 28
+    }
+   ],
+   "png": "Animation_Frames/47_Chase_and_Escape_Corridor/00.png"
+  },
+  {
+   "index": 1,
+   "phase": "activation",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "hunter",
+     "x": 33,
+     "y": 36,
+     "w": 40,
+     "h": 108
+    },
+    {
+     "kind": "danger",
+     "x": 94,
+     "y": 116,
+     "w": 32,
+     "h": 28
+    },
+    {
+     "kind": "danger",
+     "x": 224,
+     "y": 116,
+     "w": 32,
+     "h": 28
+    }
+   ],
+   "png": "Animation_Frames/47_Chase_and_Escape_Corridor/01.png"
+  },
+  {
+   "index": 2,
+   "phase": "movement",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "hunter",
+     "x": 52,
+     "y": 36,
+     "w": 40,
+     "h": 108
+    },
+    {
+     "kind": "danger",
+     "x": 94,
+     "y": 116,
+     "w": 32,
+     "h": 28
+    },
+    {
+     "kind": "danger",
+     "x": 224,
+     "y": 116,
+     "w": 32,
+     "h": 28
+    }
+   ],
+   "png": "Animation_Frames/47_Chase_and_Escape_Corridor/02.png"
+  },
+  {
+   "index": 3,
+   "phase": "movement",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "hunter",
+     "x": 72,
+     "y": 36,
+     "w": 40,
+     "h": 108
+    },
+    {
+     "kind": "danger",
+     "x": 94,
+     "y": 116,
+     "w": 32,
+     "h": 28
+    },
+    {
+     "kind": "danger",
+     "x": 224,
+     "y": 116,
+     "w": 32,
+     "h": 28
+    }
+   ],
+   "png": "Animation_Frames/47_Chase_and_Escape_Corridor/03.png"
+  },
+  {
+   "index": 4,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "hunter",
+     "x": 91,
+     "y": 36,
+     "w": 40,
+     "h": 108
+    },
+    {
+     "kind": "danger",
+     "x": 94,
+     "y": 116,
+     "w": 32,
+     "h": 28
+    },
+    {
+     "kind": "danger",
+     "x": 224,
+     "y": 116,
+     "w": 32,
+     "h": 28
+    }
+   ],
+   "png": "Animation_Frames/47_Chase_and_Escape_Corridor/04.png"
+  },
+  {
+   "index": 5,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "hunter",
+     "x": 110,
+     "y": 36,
+     "w": 40,
+     "h": 108
+    },
+    {
+     "kind": "danger",
+     "x": 94,
+     "y": 116,
+     "w": 32,
+     "h": 28
+    },
+    {
+     "kind": "danger",
+     "x": 224,
+     "y": 116,
+     "w": 32,
+     "h": 28
+    }
+   ],
+   "png": "Animation_Frames/47_Chase_and_Escape_Corridor/05.png"
+  },
+  {
+   "index": 6,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "hunter",
+     "x": 129,
+     "y": 36,
+     "w": 40,
+     "h": 108
+    },
+    {
+     "kind": "danger",
+     "x": 94,
+     "y": 116,
+     "w": 32,
+     "h": 28
+    },
+    {
+     "kind": "danger",
+     "x": 224,
+     "y": 116,
+     "w": 32,
+     "h": 28
+    }
+   ],
+   "png": "Animation_Frames/47_Chase_and_Escape_Corridor/06.png"
+  },
+  {
+   "index": 7,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "hunter",
+     "x": 148,
+     "y": 36,
+     "w": 40,
+     "h": 108
+    },
+    {
+     "kind": "danger",
+     "x": 94,
+     "y": 116,
+     "w": 32,
+     "h": 28
+    },
+    {
+     "kind": "danger",
+     "x": 224,
+     "y": 116,
+     "w": 32,
+     "h": 28
+    }
+   ],
+   "png": "Animation_Frames/47_Chase_and_Escape_Corridor/07.png"
+  },
+  {
+   "index": 8,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "hunter",
+     "x": 167,
+     "y": 36,
+     "w": 40,
+     "h": 108
+    },
+    {
+     "kind": "danger",
+     "x": 94,
+     "y": 116,
+     "w": 32,
+     "h": 28
+    },
+    {
+     "kind": "danger",
+     "x": 224,
+     "y": 116,
+     "w": 32,
+     "h": 28
+    }
+   ],
+   "png": "Animation_Frames/47_Chase_and_Escape_Corridor/08.png"
+  },
+  {
+   "index": 9,
+   "phase": "inactive",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "hunter",
+     "x": 187,
+     "y": 36,
+     "w": 40,
+     "h": 108
+    },
+    {
+     "kind": "danger",
+     "x": 94,
+     "y": 116,
+     "w": 32,
+     "h": 28
+    },
+    {
+     "kind": "danger",
+     "x": 224,
+     "y": 116,
+     "w": 32,
+     "h": 28
+    }
+   ],
+   "png": "Animation_Frames/47_Chase_and_Escape_Corridor/09.png"
+  },
+  {
+   "index": 10,
+   "phase": "inactive",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "hunter",
+     "x": 206,
+     "y": 36,
+     "w": 40,
+     "h": 108
+    },
+    {
+     "kind": "danger",
+     "x": 94,
+     "y": 116,
+     "w": 32,
+     "h": 28
+    },
+    {
+     "kind": "danger",
+     "x": 224,
+     "y": 116,
+     "w": 32,
+     "h": 28
+    }
+   ],
+   "png": "Animation_Frames/47_Chase_and_Escape_Corridor/10.png"
+  },
+  {
+   "index": 11,
+   "phase": "reset",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "hunter",
+     "x": 225,
+     "y": 36,
+     "w": 40,
+     "h": 108
+    },
+    {
+     "kind": "danger",
+     "x": 94,
+     "y": 116,
+     "w": 32,
+     "h": 28
+    },
+    {
+     "kind": "danger",
+     "x": 224,
+     "y": 116,
+     "w": 32,
+     "h": 28
+    }
+   ],
+   "png": "Animation_Frames/47_Chase_and_Escape_Corridor/11.png"
+  }
+ ]
+}

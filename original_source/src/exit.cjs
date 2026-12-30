@@ -1,0 +1,26 @@
+module.exports=async({page,baseURL,outputDir})=>{
+ const fs=require('fs'),log=[]
+ const test=async (name,expr)=>{const ok=await page.evaluate(expr);log.push([name,ok]);fs.writeFileSync(outputDir+'/exit.json',JSON.stringify(log));if(!ok)throw Error(name)}
+ const shot=name=>page.screenshot({path:outputDir+'/'+name+'.png'})
+ const click=a=>page.click('[data-action="'+a+'"]:visible')
+ await page.setViewportSize({width:320,height:568})
+ await page.goto(baseURL)
+ await page.click('nav .pair:last-child button:first-child');await shot('settings')
+ await click('exit');await click('cancel-exit')
+ await test('cancel settings',"!!document.querySelector('#displayChoice')")
+ await click('exit');await click('confirm-exit');await shot('ended')
+ await test('exit settings',"closedSession&&document.querySelector('audio').paused")
+ await click('reopen')
+ await page.setViewportSize({width:844,height:390})
+ await page.click('nav .pair:last-child button:first-child');await shot('landscape')
+ await page.click('.exitRow button:last-child')
+ await click('start')
+ await page.evaluate(()=>{save.open=1;start(1);p.x=flags[0].x;p.y=flags[0].y;tick(1/120)})
+ await click('pause');await shot('pause')
+ await click('exit');await shot('confirm');await page.keyboard.press('Escape')
+ await test('cancel pause',"paused&&!exitPending")
+ await click('exit');await click('confirm-exit');await page.waitForTimeout(300)
+ await test('leave fullscreen',"!fullElement()&&closedSession&&!playing&&save.flag===1")
+ await page.reload();await click('start')
+ await test('reload',"n===1&&cp===1&&p.x===flags[0].x")
+}

@@ -1,0 +1,129 @@
+{
+ "id": 40,
+ "name": "Time Freeze Trap",
+ "image": "Magical_Traps/40_Time_Freeze_Trap.png",
+ "sheet": "Animation_Frames/40_Time_Freeze_Trap/40_Time_Freeze_Trap_sheet.png",
+ "previewFrame": 5,
+ "frameSize": [
+  128,
+  128
+ ],
+ "pivot": [
+  64,
+  0
+ ],
+ "frames": [
+  {
+   "index": 0,
+   "phase": "idle",
+   "ms": 80,
+   "colliders": [
+    {
+     "kind": "freeze",
+     "shape": "circle",
+     "x": 64,
+     "y": 64,
+     "r": 38
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "phase": "activation",
+   "ms": 80,
+   "colliders": [
+    {
+     "kind": "freeze",
+     "shape": "circle",
+     "x": 64,
+     "y": 64,
+     "r": 38
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "phase": "movement",
+   "ms": 80,
+   "colliders": [
+    {
+     "kind": "freeze",
+     "shape": "circle",
+     "x": 64,
+     "y": 64,
+     "r": 38
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "phase": "movement",
+   "ms": 80,
+   "colliders": [
+    {
+     "kind": "freeze",
+     "shape": "circle",
+     "x": 64,
+     "y": 64,
+     "r": 38
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "phase": "attack",
+   "ms": 80,
+   "colliders": [
+    {
+     "kind": "freeze",
+     "shape": "circle",
+     "x": 64,
+     "y": 64,
+     "r": 38
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "phase": "attack",
+   "ms": 80,
+   "colliders": [
+    {
+     "kind": "freeze",
+     "shape": "circle",
+     "x": 64,
+     "y": 64,
+     "r": 38
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "phase": "retraction",
+   "ms": 80,
+   "colliders": [
+    {
+     "kind": "freeze",
+     "shape": "circle",
+     "x": 64,
+     "y": 64,
+     "r": 38
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "phase": "deactivation",
+   "ms": 80,
+   "colliders": [
+    {
+     "kind": "freeze",
+     "shape": "circle",
+     "x": 64,
+     "y": 64,
+     "r": 38
+    }
+   ]
+  }
+ ]
+}

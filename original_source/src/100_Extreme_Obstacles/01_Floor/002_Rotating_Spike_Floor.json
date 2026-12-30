@@ -1,0 +1,375 @@
+{
+ "id": 2,
+ "gameID": 152,
+ "name": "Rotating Spike Floor",
+ "tier": "Very Hard",
+ "category": "01_Floor",
+ "solution": "Leap between the two hubs.",
+ "activation": "approach",
+ "settings": {
+  "reset": "cycle",
+  "speed": 1,
+  "delayMs": 120
+ },
+ "frameSize": [
+  320,
+  192
+ ],
+ "pivot": [
+  160,
+  144
+ ],
+ "previewFrame": 5,
+ "image": "Individual_PNG/002_Rotating_Spike_Floor.png",
+ "sheet": "Spritesheets/002_Rotating_Spike_Floor.png",
+ "frames": [
+  {
+   "index": 0,
+   "phase": "idle",
+   "ms": 130,
+   "png": "Animation_Frames/002_Rotating_Spike_Floor/00.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 76,
+     "y": 116,
+     "w": 39,
+     "h": 39
+    },
+    {
+     "kind": "danger",
+     "x": 204,
+     "y": 116,
+     "w": 39,
+     "h": 39
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "phase": "warning",
+   "ms": 130,
+   "png": "Animation_Frames/002_Rotating_Spike_Floor/01.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 76,
+     "y": 116,
+     "w": 39,
+     "h": 39
+    },
+    {
+     "kind": "danger",
+     "x": 204,
+     "y": 116,
+     "w": 39,
+     "h": 39
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "phase": "activation",
+   "ms": 130,
+   "png": "Animation_Frames/002_Rotating_Spike_Floor/02.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 76,
+     "y": 116,
+     "w": 39,
+     "h": 39
+    },
+    {
+     "kind": "danger",
+     "x": 204,
+     "y": 116,
+     "w": 39,
+     "h": 39
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "phase": "movement",
+   "ms": 130,
+   "png": "Animation_Frames/002_Rotating_Spike_Floor/03.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 76,
+     "y": 116,
+     "w": 39,
+     "h": 39
+    },
+    {
+     "kind": "danger",
+     "x": 204,
+     "y": 116,
+     "w": 39,
+     "h": 39
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "phase": "active",
+   "ms": 130,
+   "png": "Animation_Frames/002_Rotating_Spike_Floor/04.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 76,
+     "y": 116,
+     "w": 39,
+     "h": 39
+    },
+    {
+     "kind": "danger",
+     "x": 204,
+     "y": 116,
+     "w": 39,
+     "h": 39
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "phase": "attack",
+   "ms": 130,
+   "png": "Animation_Frames/002_Rotating_Spike_Floor/05.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 76,
+     "y": 116,
+     "w": 39,
+     "h": 39
+    },
+    {
+     "kind": "danger",
+     "x": 204,
+     "y": 116,
+     "w": 39,
+     "h": 39
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "phase": "attack",
+   "ms": 130,
+   "png": "Animation_Frames/002_Rotating_Spike_Floor/06.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 76,
+     "y": 116,
+     "w": 39,
+     "h": 39
+    },
+    {
+     "kind": "danger",
+     "x": 204,
+     "y": 116,
+     "w": 39,
+     "h": 39
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "phase": "active",
+   "ms": 130,
+   "png": "Animation_Frames/002_Rotating_Spike_Floor/07.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 76,
+     "y": 116,
+     "w": 39,
+     "h": 39
+    },
+    {
+     "kind": "danger",
+     "x": 204,
+     "y": 116,
+     "w": 39,
+     "h": 39
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "phase": "movement",
+   "ms": 130,
+   "png": "Animation_Frames/002_Rotating_Spike_Floor/08.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 76,
+     "y": 116,
+     "w": 39,
+     "h": 39
+    },
+    {
+     "kind": "danger",
+     "x": 204,
+     "y": 116,
+     "w": 39,
+     "h": 39
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "phase": "deactivation",
+   "ms": 130,
+   "png": "Animation_Frames/002_Rotating_Spike_Floor/09.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 76,
+     "y": 116,
+     "w": 39,
+     "h": 39
+    },
+    {
+     "kind": "danger",
+     "x": 204,
+     "y": 116,
+     "w": 39,
+     "h": 39
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "phase": "inactive",
+   "ms": 130,
+   "png": "Animation_Frames/002_Rotating_Spike_Floor/10.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 76,
+     "y": 116,
+     "w": 39,
+     "h": 39
+    },
+    {
+     "kind": "danger",
+     "x": 204,
+     "y": 116,
+     "w": 39,
+     "h": 39
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "phase": "reset",
+   "ms": 130,
+   "png": "Animation_Frames/002_Rotating_Spike_Floor/11.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 76,
+     "y": 116,
+     "w": 39,
+     "h": 39
+    },
+    {
+     "kind": "danger",
+     "x": 204,
+     "y": 116,
+     "w": 39,
+     "h": 39
+    }
+   ]
+  }
+ ]
+}

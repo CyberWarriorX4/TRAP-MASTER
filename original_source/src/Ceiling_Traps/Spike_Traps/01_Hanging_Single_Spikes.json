@@ -1,0 +1,42 @@
+{
+ "id": 1,
+ "name": "Hanging Single Spikes",
+ "image": "Spike_Traps/01_Hanging_Single_Spikes.png",
+ "sheet": "Spike_Traps/01_Hanging_Single_Spikes.png",
+ "previewFrame": 0,
+ "frameSize": [
+  128,
+  128
+ ],
+ "pivot": [
+  64,
+  0
+ ],
+ "frames": [
+  {
+   "index": 0,
+   "phase": "static",
+   "ms": 0,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "polygon",
+     "points": [
+      [
+       40,
+       34
+      ],
+      [
+       88,
+       34
+      ],
+      [
+       64,
+       112
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

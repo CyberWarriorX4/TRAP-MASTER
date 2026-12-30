@@ -1,0 +1,375 @@
+{
+ "id": 52,
+ "gameID": 202,
+ "name": "Moving Mechanical Piston Wall",
+ "tier": "Nightmare",
+ "category": "06_Mechanical",
+ "solution": "Follow the lower piston.",
+ "activation": "approach",
+ "settings": {
+  "reset": "cycle",
+  "speed": 1,
+  "delayMs": 120
+ },
+ "frameSize": [
+  320,
+  192
+ ],
+ "pivot": [
+  160,
+  144
+ ],
+ "previewFrame": 5,
+ "image": "Individual_PNG/052_Moving_Mechanical_Piston_Wall.png",
+ "sheet": "Spritesheets/052_Moving_Mechanical_Piston_Wall.png",
+ "frames": [
+  {
+   "index": 0,
+   "phase": "idle",
+   "ms": 118,
+   "png": "Animation_Frames/052_Moving_Mechanical_Piston_Wall/00.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 62,
+     "y": 42,
+     "w": 33,
+     "h": 33
+    },
+    {
+     "kind": "danger",
+     "x": 226,
+     "y": 98,
+     "w": 33,
+     "h": 33
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "phase": "warning",
+   "ms": 118,
+   "png": "Animation_Frames/052_Moving_Mechanical_Piston_Wall/01.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 40,
+     "y": 42,
+     "w": 33,
+     "h": 33
+    },
+    {
+     "kind": "danger",
+     "x": 248,
+     "y": 98,
+     "w": 33,
+     "h": 33
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "phase": "activation",
+   "ms": 118,
+   "png": "Animation_Frames/052_Moving_Mechanical_Piston_Wall/02.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 24,
+     "y": 42,
+     "w": 33,
+     "h": 33
+    },
+    {
+     "kind": "danger",
+     "x": 264,
+     "y": 98,
+     "w": 33,
+     "h": 33
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "phase": "movement",
+   "ms": 118,
+   "png": "Animation_Frames/052_Moving_Mechanical_Piston_Wall/03.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 18,
+     "y": 42,
+     "w": 33,
+     "h": 33
+    },
+    {
+     "kind": "danger",
+     "x": 270,
+     "y": 98,
+     "w": 33,
+     "h": 33
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "phase": "active",
+   "ms": 118,
+   "png": "Animation_Frames/052_Moving_Mechanical_Piston_Wall/04.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 24,
+     "y": 42,
+     "w": 33,
+     "h": 33
+    },
+    {
+     "kind": "danger",
+     "x": 264,
+     "y": 98,
+     "w": 33,
+     "h": 33
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "phase": "attack",
+   "ms": 118,
+   "png": "Animation_Frames/052_Moving_Mechanical_Piston_Wall/05.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 40,
+     "y": 42,
+     "w": 33,
+     "h": 33
+    },
+    {
+     "kind": "danger",
+     "x": 248,
+     "y": 98,
+     "w": 33,
+     "h": 33
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "phase": "attack",
+   "ms": 118,
+   "png": "Animation_Frames/052_Moving_Mechanical_Piston_Wall/06.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 62,
+     "y": 42,
+     "w": 33,
+     "h": 33
+    },
+    {
+     "kind": "danger",
+     "x": 226,
+     "y": 98,
+     "w": 33,
+     "h": 33
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "phase": "active",
+   "ms": 118,
+   "png": "Animation_Frames/052_Moving_Mechanical_Piston_Wall/07.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 84,
+     "y": 42,
+     "w": 33,
+     "h": 33
+    },
+    {
+     "kind": "danger",
+     "x": 204,
+     "y": 98,
+     "w": 33,
+     "h": 33
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "phase": "movement",
+   "ms": 118,
+   "png": "Animation_Frames/052_Moving_Mechanical_Piston_Wall/08.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 100,
+     "y": 42,
+     "w": 33,
+     "h": 33
+    },
+    {
+     "kind": "danger",
+     "x": 188,
+     "y": 98,
+     "w": 33,
+     "h": 33
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "phase": "deactivation",
+   "ms": 118,
+   "png": "Animation_Frames/052_Moving_Mechanical_Piston_Wall/09.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 106,
+     "y": 42,
+     "w": 33,
+     "h": 33
+    },
+    {
+     "kind": "danger",
+     "x": 182,
+     "y": 98,
+     "w": 33,
+     "h": 33
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "phase": "inactive",
+   "ms": 118,
+   "png": "Animation_Frames/052_Moving_Mechanical_Piston_Wall/10.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 100,
+     "y": 42,
+     "w": 33,
+     "h": 33
+    },
+    {
+     "kind": "danger",
+     "x": 188,
+     "y": 98,
+     "w": 33,
+     "h": 33
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "phase": "reset",
+   "ms": 118,
+   "png": "Animation_Frames/052_Moving_Mechanical_Piston_Wall/11.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 84,
+     "y": 42,
+     "w": 33,
+     "h": 33
+    },
+    {
+     "kind": "danger",
+     "x": 204,
+     "y": 98,
+     "w": 33,
+     "h": 33
+    }
+   ]
+  }
+ ]
+}

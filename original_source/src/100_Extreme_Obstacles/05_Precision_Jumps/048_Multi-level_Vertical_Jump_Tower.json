@@ -1,0 +1,375 @@
+{
+ "id": 48,
+ "gameID": 198,
+ "name": "Multi-level Vertical Jump Tower",
+ "tier": "Nightmare",
+ "category": "05_Precision_Jumps",
+ "solution": "Climb the three towers.",
+ "activation": "approach",
+ "settings": {
+  "reset": "cycle",
+  "speed": 1,
+  "delayMs": 120
+ },
+ "frameSize": [
+  320,
+  192
+ ],
+ "pivot": [
+  160,
+  144
+ ],
+ "previewFrame": 5,
+ "image": "Individual_PNG/048_Multi-level_Vertical_Jump_Tower.png",
+ "sheet": "Spritesheets/048_Multi-level_Vertical_Jump_Tower.png",
+ "frames": [
+  {
+   "index": 0,
+   "phase": "idle",
+   "ms": 118,
+   "png": "Animation_Frames/048_Multi-level_Vertical_Jump_Tower/00.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 28,
+     "y": 138,
+     "w": 48,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 138,
+     "y": 98,
+     "w": 40,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 248,
+     "y": 58,
+     "w": 32,
+     "h": 18
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "phase": "warning",
+   "ms": 118,
+   "png": "Animation_Frames/048_Multi-level_Vertical_Jump_Tower/01.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 28,
+     "y": 138,
+     "w": 48,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 138,
+     "y": 98,
+     "w": 40,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 248,
+     "y": 58,
+     "w": 32,
+     "h": 18
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "phase": "activation",
+   "ms": 118,
+   "png": "Animation_Frames/048_Multi-level_Vertical_Jump_Tower/02.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 28,
+     "y": 138,
+     "w": 48,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 138,
+     "y": 98,
+     "w": 40,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 248,
+     "y": 58,
+     "w": 32,
+     "h": 18
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "phase": "movement",
+   "ms": 118,
+   "png": "Animation_Frames/048_Multi-level_Vertical_Jump_Tower/03.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 28,
+     "y": 138,
+     "w": 48,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 138,
+     "y": 98,
+     "w": 40,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 248,
+     "y": 58,
+     "w": 32,
+     "h": 18
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "phase": "active",
+   "ms": 118,
+   "png": "Animation_Frames/048_Multi-level_Vertical_Jump_Tower/04.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 28,
+     "y": 138,
+     "w": 48,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 138,
+     "y": 98,
+     "w": 40,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 248,
+     "y": 58,
+     "w": 32,
+     "h": 18
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "phase": "attack",
+   "ms": 118,
+   "png": "Animation_Frames/048_Multi-level_Vertical_Jump_Tower/05.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 28,
+     "y": 138,
+     "w": 48,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 138,
+     "y": 98,
+     "w": 40,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 248,
+     "y": 58,
+     "w": 32,
+     "h": 18
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "phase": "attack",
+   "ms": 118,
+   "png": "Animation_Frames/048_Multi-level_Vertical_Jump_Tower/06.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 28,
+     "y": 138,
+     "w": 48,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 138,
+     "y": 98,
+     "w": 40,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 248,
+     "y": 58,
+     "w": 32,
+     "h": 18
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "phase": "active",
+   "ms": 118,
+   "png": "Animation_Frames/048_Multi-level_Vertical_Jump_Tower/07.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 28,
+     "y": 138,
+     "w": 48,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 138,
+     "y": 98,
+     "w": 40,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 248,
+     "y": 58,
+     "w": 32,
+     "h": 18
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "phase": "movement",
+   "ms": 118,
+   "png": "Animation_Frames/048_Multi-level_Vertical_Jump_Tower/08.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 28,
+     "y": 138,
+     "w": 48,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 138,
+     "y": 98,
+     "w": 40,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 248,
+     "y": 58,
+     "w": 32,
+     "h": 18
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "phase": "deactivation",
+   "ms": 118,
+   "png": "Animation_Frames/048_Multi-level_Vertical_Jump_Tower/09.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 28,
+     "y": 138,
+     "w": 48,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 138,
+     "y": 98,
+     "w": 40,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 248,
+     "y": 58,
+     "w": 32,
+     "h": 18
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "phase": "inactive",
+   "ms": 118,
+   "png": "Animation_Frames/048_Multi-level_Vertical_Jump_Tower/10.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 28,
+     "y": 138,
+     "w": 48,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 138,
+     "y": 98,
+     "w": 40,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 248,
+     "y": 58,
+     "w": 32,
+     "h": 18
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "phase": "reset",
+   "ms": 118,
+   "png": "Animation_Frames/048_Multi-level_Vertical_Jump_Tower/11.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 28,
+     "y": 138,
+     "w": 48,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 138,
+     "y": 98,
+     "w": 40,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 248,
+     "y": 58,
+     "w": 32,
+     "h": 18
+    }
+   ]
+  }
+ ]
+}

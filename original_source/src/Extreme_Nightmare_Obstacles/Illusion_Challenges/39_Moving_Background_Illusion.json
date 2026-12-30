@@ -1,0 +1,374 @@
+{
+ "id": 39,
+ "name": "Moving Background Illusion",
+ "category": "Illusion_Challenges",
+ "tier": "Insane",
+ "solution": "Keep your eyes on the brass studs.",
+ "image": "Individual_PNG/39_Moving_Background_Illusion.png",
+ "sheet": "Spritesheets/39_Moving_Background_Illusion.png",
+ "frameSize": [
+  320,
+  192
+ ],
+ "previewFrame": 4,
+ "pivot": [
+  160,
+  144
+ ],
+ "activation": "approach within 232 px of centre",
+ "settings": {
+  "speed": 1,
+  "delayMs": 160,
+  "reset": "cycle"
+ },
+ "frames": [
+  {
+   "index": 0,
+   "phase": "idle",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 18,
+     "y": 138,
+     "w": 58,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 134,
+     "y": 138,
+     "w": 58,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 246,
+     "y": 138,
+     "w": 58,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/39_Moving_Background_Illusion/00.png"
+  },
+  {
+   "index": 1,
+   "phase": "activation",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 18,
+     "y": 138,
+     "w": 58,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 134,
+     "y": 138,
+     "w": 58,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 246,
+     "y": 138,
+     "w": 58,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/39_Moving_Background_Illusion/01.png"
+  },
+  {
+   "index": 2,
+   "phase": "movement",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 18,
+     "y": 138,
+     "w": 58,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 134,
+     "y": 138,
+     "w": 58,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 246,
+     "y": 138,
+     "w": 58,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/39_Moving_Background_Illusion/02.png"
+  },
+  {
+   "index": 3,
+   "phase": "movement",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 18,
+     "y": 138,
+     "w": 58,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 134,
+     "y": 138,
+     "w": 58,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 246,
+     "y": 138,
+     "w": 58,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/39_Moving_Background_Illusion/03.png"
+  },
+  {
+   "index": 4,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 18,
+     "y": 138,
+     "w": 58,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 134,
+     "y": 138,
+     "w": 58,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 246,
+     "y": 138,
+     "w": 58,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/39_Moving_Background_Illusion/04.png"
+  },
+  {
+   "index": 5,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 18,
+     "y": 138,
+     "w": 58,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 134,
+     "y": 138,
+     "w": 58,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 246,
+     "y": 138,
+     "w": 58,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/39_Moving_Background_Illusion/05.png"
+  },
+  {
+   "index": 6,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 18,
+     "y": 138,
+     "w": 58,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 134,
+     "y": 138,
+     "w": 58,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 246,
+     "y": 138,
+     "w": 58,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/39_Moving_Background_Illusion/06.png"
+  },
+  {
+   "index": 7,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 18,
+     "y": 138,
+     "w": 58,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 134,
+     "y": 138,
+     "w": 58,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 246,
+     "y": 138,
+     "w": 58,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/39_Moving_Background_Illusion/07.png"
+  },
+  {
+   "index": 8,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 18,
+     "y": 138,
+     "w": 58,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 134,
+     "y": 138,
+     "w": 58,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 246,
+     "y": 138,
+     "w": 58,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/39_Moving_Background_Illusion/08.png"
+  },
+  {
+   "index": 9,
+   "phase": "inactive",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 18,
+     "y": 138,
+     "w": 58,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 134,
+     "y": 138,
+     "w": 58,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 246,
+     "y": 138,
+     "w": 58,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/39_Moving_Background_Illusion/09.png"
+  },
+  {
+   "index": 10,
+   "phase": "inactive",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 18,
+     "y": 138,
+     "w": 58,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 134,
+     "y": 138,
+     "w": 58,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 246,
+     "y": 138,
+     "w": 58,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/39_Moving_Background_Illusion/10.png"
+  },
+  {
+   "index": 11,
+   "phase": "reset",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 18,
+     "y": 138,
+     "w": 58,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 134,
+     "y": 138,
+     "w": 58,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 246,
+     "y": 138,
+     "w": 58,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/39_Moving_Background_Illusion/11.png"
+  }
+ ]
+}

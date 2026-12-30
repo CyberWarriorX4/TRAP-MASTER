@@ -1,0 +1,542 @@
+{
+ "id": 46,
+ "name": "Precision Portal Gauntlet",
+ "category": "Nightmare_Combinations",
+ "tier": "Nearly Impossible",
+ "solution": "Find the cyan portal while airborne.",
+ "image": "Individual_PNG/46_Precision_Portal_Gauntlet.png",
+ "sheet": "Spritesheets/46_Precision_Portal_Gauntlet.png",
+ "frameSize": [
+  320,
+  192
+ ],
+ "previewFrame": 4,
+ "pivot": [
+  160,
+  144
+ ],
+ "activation": "approach within 232 px of centre",
+ "settings": {
+  "speed": 1,
+  "delayMs": 125,
+  "reset": "cycle"
+ },
+ "frames": [
+  {
+   "index": 0,
+   "phase": "idle",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "back",
+     "x": 42,
+     "y": 36,
+     "w": 36,
+     "h": 56
+    },
+    {
+     "kind": "skip",
+     "x": 146,
+     "y": 46,
+     "w": 36,
+     "h": 56
+    },
+    {
+     "kind": "back",
+     "x": 250,
+     "y": 48,
+     "w": 36,
+     "h": 56
+    },
+    {
+     "kind": "danger",
+     "x": 218,
+     "y": 110,
+     "w": 68,
+     "h": 34
+    }
+   ],
+   "png": "Animation_Frames/46_Precision_Portal_Gauntlet/00.png"
+  },
+  {
+   "index": 1,
+   "phase": "activation",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "back",
+     "x": 42,
+     "y": 42,
+     "w": 36,
+     "h": 56
+    },
+    {
+     "kind": "skip",
+     "x": 146,
+     "y": 48,
+     "w": 36,
+     "h": 56
+    },
+    {
+     "kind": "back",
+     "x": 250,
+     "y": 44,
+     "w": 36,
+     "h": 56
+    },
+    {
+     "kind": "danger",
+     "x": 218,
+     "y": 110,
+     "w": 68,
+     "h": 34
+    }
+   ],
+   "png": "Animation_Frames/46_Precision_Portal_Gauntlet/01.png"
+  },
+  {
+   "index": 2,
+   "phase": "movement",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "back",
+     "x": 42,
+     "y": 48,
+     "w": 36,
+     "h": 56
+    },
+    {
+     "kind": "skip",
+     "x": 146,
+     "y": 48,
+     "w": 36,
+     "h": 56
+    },
+    {
+     "kind": "back",
+     "x": 250,
+     "y": 36,
+     "w": 36,
+     "h": 56
+    },
+    {
+     "kind": "danger",
+     "x": 218,
+     "y": 110,
+     "w": 68,
+     "h": 34
+    }
+   ],
+   "png": "Animation_Frames/46_Precision_Portal_Gauntlet/02.png"
+  },
+  {
+   "index": 3,
+   "phase": "movement",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "back",
+     "x": 42,
+     "y": 50,
+     "w": 36,
+     "h": 56
+    },
+    {
+     "kind": "skip",
+     "x": 146,
+     "y": 42,
+     "w": 36,
+     "h": 56
+    },
+    {
+     "kind": "back",
+     "x": 250,
+     "y": 32,
+     "w": 36,
+     "h": 56
+    },
+    {
+     "kind": "danger",
+     "x": 218,
+     "y": 110,
+     "w": 68,
+     "h": 34
+    }
+   ],
+   "png": "Animation_Frames/46_Precision_Portal_Gauntlet/03.png"
+  },
+  {
+   "index": 4,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "back",
+     "x": 42,
+     "y": 48,
+     "w": 36,
+     "h": 56
+    },
+    {
+     "kind": "back",
+     "x": 146,
+     "y": 36,
+     "w": 36,
+     "h": 56
+    },
+    {
+     "kind": "skip",
+     "x": 250,
+     "y": 26,
+     "w": 36,
+     "h": 56
+    },
+    {
+     "kind": "danger",
+     "x": 218,
+     "y": 110,
+     "w": 68,
+     "h": 34
+    }
+   ],
+   "png": "Animation_Frames/46_Precision_Portal_Gauntlet/04.png"
+  },
+  {
+   "index": 5,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "back",
+     "x": 42,
+     "y": 42,
+     "w": 36,
+     "h": 56
+    },
+    {
+     "kind": "back",
+     "x": 146,
+     "y": 30,
+     "w": 36,
+     "h": 56
+    },
+    {
+     "kind": "skip",
+     "x": 250,
+     "y": 24,
+     "w": 36,
+     "h": 56
+    },
+    {
+     "kind": "danger",
+     "x": 218,
+     "y": 110,
+     "w": 68,
+     "h": 34
+    }
+   ],
+   "png": "Animation_Frames/46_Precision_Portal_Gauntlet/05.png"
+  },
+  {
+   "index": 6,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "back",
+     "x": 42,
+     "y": 36,
+     "w": 36,
+     "h": 56
+    },
+    {
+     "kind": "back",
+     "x": 146,
+     "y": 26,
+     "w": 36,
+     "h": 56
+    },
+    {
+     "kind": "skip",
+     "x": 250,
+     "y": 24,
+     "w": 36,
+     "h": 56
+    },
+    {
+     "kind": "danger",
+     "x": 218,
+     "y": 110,
+     "w": 68,
+     "h": 34
+    }
+   ],
+   "png": "Animation_Frames/46_Precision_Portal_Gauntlet/06.png"
+  },
+  {
+   "index": 7,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "back",
+     "x": 42,
+     "y": 30,
+     "w": 36,
+     "h": 56
+    },
+    {
+     "kind": "back",
+     "x": 146,
+     "y": 24,
+     "w": 36,
+     "h": 56
+    },
+    {
+     "kind": "skip",
+     "x": 250,
+     "y": 28,
+     "w": 36,
+     "h": 56
+    },
+    {
+     "kind": "danger",
+     "x": 218,
+     "y": 110,
+     "w": 68,
+     "h": 34
+    }
+   ],
+   "png": "Animation_Frames/46_Precision_Portal_Gauntlet/07.png"
+  },
+  {
+   "index": 8,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "skip",
+     "x": 42,
+     "y": 24,
+     "w": 36,
+     "h": 56
+    },
+    {
+     "kind": "back",
+     "x": 146,
+     "y": 24,
+     "w": 36,
+     "h": 56
+    },
+    {
+     "kind": "back",
+     "x": 250,
+     "y": 36,
+     "w": 36,
+     "h": 56
+    },
+    {
+     "kind": "danger",
+     "x": 218,
+     "y": 110,
+     "w": 68,
+     "h": 34
+    }
+   ],
+   "png": "Animation_Frames/46_Precision_Portal_Gauntlet/08.png"
+  },
+  {
+   "index": 9,
+   "phase": "inactive",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "skip",
+     "x": 42,
+     "y": 22,
+     "w": 36,
+     "h": 56
+    },
+    {
+     "kind": "back",
+     "x": 146,
+     "y": 30,
+     "w": 36,
+     "h": 56
+    },
+    {
+     "kind": "back",
+     "x": 250,
+     "y": 40,
+     "w": 36,
+     "h": 56
+    },
+    {
+     "kind": "danger",
+     "x": 218,
+     "y": 110,
+     "w": 68,
+     "h": 34
+    }
+   ],
+   "png": "Animation_Frames/46_Precision_Portal_Gauntlet/09.png"
+  },
+  {
+   "index": 10,
+   "phase": "inactive",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "skip",
+     "x": 42,
+     "y": 24,
+     "w": 36,
+     "h": 56
+    },
+    {
+     "kind": "back",
+     "x": 146,
+     "y": 36,
+     "w": 36,
+     "h": 56
+    },
+    {
+     "kind": "back",
+     "x": 250,
+     "y": 46,
+     "w": 36,
+     "h": 56
+    },
+    {
+     "kind": "danger",
+     "x": 218,
+     "y": 110,
+     "w": 68,
+     "h": 34
+    }
+   ],
+   "png": "Animation_Frames/46_Precision_Portal_Gauntlet/10.png"
+  },
+  {
+   "index": 11,
+   "phase": "reset",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "skip",
+     "x": 42,
+     "y": 30,
+     "w": 36,
+     "h": 56
+    },
+    {
+     "kind": "back",
+     "x": 146,
+     "y": 42,
+     "w": 36,
+     "h": 56
+    },
+    {
+     "kind": "back",
+     "x": 250,
+     "y": 48,
+     "w": 36,
+     "h": 56
+    },
+    {
+     "kind": "danger",
+     "x": 218,
+     "y": 110,
+     "w": 68,
+     "h": 34
+    }
+   ],
+   "png": "Animation_Frames/46_Precision_Portal_Gauntlet/11.png"
+  }
+ ]
+}

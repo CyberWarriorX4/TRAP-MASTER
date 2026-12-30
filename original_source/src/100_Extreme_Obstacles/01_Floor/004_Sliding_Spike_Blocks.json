@@ -1,0 +1,543 @@
+{
+ "id": 4,
+ "gameID": 154,
+ "name": "Sliding Spike Blocks",
+ "tier": "Very Hard",
+ "category": "01_Floor",
+ "solution": "Cross when the sliders split.",
+ "activation": "approach",
+ "settings": {
+  "reset": "cycle",
+  "speed": 1,
+  "delayMs": 120
+ },
+ "frameSize": [
+  320,
+  192
+ ],
+ "pivot": [
+  160,
+  144
+ ],
+ "previewFrame": 5,
+ "image": "Individual_PNG/004_Sliding_Spike_Blocks.png",
+ "sheet": "Spritesheets/004_Sliding_Spike_Blocks.png",
+ "frames": [
+  {
+   "index": 0,
+   "phase": "idle",
+   "ms": 130,
+   "png": "Animation_Frames/004_Sliding_Spike_Blocks/00.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 72,
+     "y": 116,
+     "w": 24,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 72,
+     "y": 94,
+     "w": 24,
+     "h": 16
+    },
+    {
+     "kind": "danger",
+     "x": 224,
+     "y": 116,
+     "w": 24,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 224,
+     "y": 94,
+     "w": 24,
+     "h": 16
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "phase": "warning",
+   "ms": 130,
+   "png": "Animation_Frames/004_Sliding_Spike_Blocks/01.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 53,
+     "y": 116,
+     "w": 24,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 53,
+     "y": 94,
+     "w": 24,
+     "h": 16
+    },
+    {
+     "kind": "danger",
+     "x": 243,
+     "y": 116,
+     "w": 24,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 243,
+     "y": 94,
+     "w": 24,
+     "h": 16
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "phase": "activation",
+   "ms": 130,
+   "png": "Animation_Frames/004_Sliding_Spike_Blocks/02.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 39,
+     "y": 116,
+     "w": 24,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 39,
+     "y": 94,
+     "w": 24,
+     "h": 16
+    },
+    {
+     "kind": "danger",
+     "x": 257,
+     "y": 116,
+     "w": 24,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 257,
+     "y": 94,
+     "w": 24,
+     "h": 16
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "phase": "movement",
+   "ms": 130,
+   "png": "Animation_Frames/004_Sliding_Spike_Blocks/03.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 34,
+     "y": 116,
+     "w": 24,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 34,
+     "y": 94,
+     "w": 24,
+     "h": 16
+    },
+    {
+     "kind": "danger",
+     "x": 262,
+     "y": 116,
+     "w": 24,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 262,
+     "y": 94,
+     "w": 24,
+     "h": 16
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "phase": "active",
+   "ms": 130,
+   "png": "Animation_Frames/004_Sliding_Spike_Blocks/04.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 39,
+     "y": 116,
+     "w": 24,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 39,
+     "y": 94,
+     "w": 24,
+     "h": 16
+    },
+    {
+     "kind": "danger",
+     "x": 257,
+     "y": 116,
+     "w": 24,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 257,
+     "y": 94,
+     "w": 24,
+     "h": 16
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "phase": "attack",
+   "ms": 130,
+   "png": "Animation_Frames/004_Sliding_Spike_Blocks/05.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 53,
+     "y": 116,
+     "w": 24,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 53,
+     "y": 94,
+     "w": 24,
+     "h": 16
+    },
+    {
+     "kind": "danger",
+     "x": 243,
+     "y": 116,
+     "w": 24,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 243,
+     "y": 94,
+     "w": 24,
+     "h": 16
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "phase": "attack",
+   "ms": 130,
+   "png": "Animation_Frames/004_Sliding_Spike_Blocks/06.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 72,
+     "y": 116,
+     "w": 24,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 72,
+     "y": 94,
+     "w": 24,
+     "h": 16
+    },
+    {
+     "kind": "danger",
+     "x": 224,
+     "y": 116,
+     "w": 24,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 224,
+     "y": 94,
+     "w": 24,
+     "h": 16
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "phase": "active",
+   "ms": 130,
+   "png": "Animation_Frames/004_Sliding_Spike_Blocks/07.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 91,
+     "y": 116,
+     "w": 24,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 91,
+     "y": 94,
+     "w": 24,
+     "h": 16
+    },
+    {
+     "kind": "danger",
+     "x": 205,
+     "y": 116,
+     "w": 24,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 205,
+     "y": 94,
+     "w": 24,
+     "h": 16
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "phase": "movement",
+   "ms": 130,
+   "png": "Animation_Frames/004_Sliding_Spike_Blocks/08.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 105,
+     "y": 116,
+     "w": 24,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 105,
+     "y": 94,
+     "w": 24,
+     "h": 16
+    },
+    {
+     "kind": "danger",
+     "x": 191,
+     "y": 116,
+     "w": 24,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 191,
+     "y": 94,
+     "w": 24,
+     "h": 16
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "phase": "deactivation",
+   "ms": 130,
+   "png": "Animation_Frames/004_Sliding_Spike_Blocks/09.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 110,
+     "y": 116,
+     "w": 24,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 110,
+     "y": 94,
+     "w": 24,
+     "h": 16
+    },
+    {
+     "kind": "danger",
+     "x": 186,
+     "y": 116,
+     "w": 24,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 186,
+     "y": 94,
+     "w": 24,
+     "h": 16
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "phase": "inactive",
+   "ms": 130,
+   "png": "Animation_Frames/004_Sliding_Spike_Blocks/10.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 105,
+     "y": 116,
+     "w": 24,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 105,
+     "y": 94,
+     "w": 24,
+     "h": 16
+    },
+    {
+     "kind": "danger",
+     "x": 191,
+     "y": 116,
+     "w": 24,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 191,
+     "y": 94,
+     "w": 24,
+     "h": 16
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "phase": "reset",
+   "ms": 130,
+   "png": "Animation_Frames/004_Sliding_Spike_Blocks/11.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 91,
+     "y": 116,
+     "w": 24,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 91,
+     "y": 94,
+     "w": 24,
+     "h": 16
+    },
+    {
+     "kind": "danger",
+     "x": 205,
+     "y": 116,
+     "w": 24,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 205,
+     "y": 94,
+     "w": 24,
+     "h": 16
+    }
+   ]
+  }
+ ]
+}

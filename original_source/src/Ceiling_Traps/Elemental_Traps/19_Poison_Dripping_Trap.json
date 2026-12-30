@@ -1,0 +1,101 @@
+{
+ "id": 19,
+ "name": "Poison Dripping Trap",
+ "image": "Elemental_Traps/19_Poison_Dripping_Trap.png",
+ "sheet": "Animation_Frames/19_Poison_Dripping_Trap/19_Poison_Dripping_Trap_sheet.png",
+ "previewFrame": 4,
+ "frameSize": [
+  128,
+  128
+ ],
+ "pivot": [
+  64,
+  0
+ ],
+ "frames": [
+  {
+   "index": 0,
+   "phase": "idle",
+   "ms": 100,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "circle",
+     "x": 64,
+     "y": 70,
+     "r": 10
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "phase": "activation",
+   "ms": 100,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "circle",
+     "x": 64,
+     "y": 73,
+     "r": 10
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "phase": "movement",
+   "ms": 100,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "circle",
+     "x": 64,
+     "y": 84,
+     "r": 10
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "phase": "attack",
+   "ms": 100,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "circle",
+     "x": 64,
+     "y": 98,
+     "r": 10
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "phase": "retraction",
+   "ms": 100,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "circle",
+     "x": 64,
+     "y": 108,
+     "r": 10
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "phase": "deactivation",
+   "ms": 100,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "circle",
+     "x": 64,
+     "y": 87,
+     "r": 10
+    }
+   ]
+  }
+ ]
+}

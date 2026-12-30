@@ -1,0 +1,780 @@
+{
+ "id": 9,
+ "name": "Moving Gap",
+ "category": "Precision_Platforms",
+ "tier": "Very Hard",
+ "solution": "Stay with the travelling notch.",
+ "image": "Individual_PNG/09_Moving_Gap.png",
+ "sheet": "Spritesheets/09_Moving_Gap.png",
+ "frameSize": [
+  320,
+  192
+ ],
+ "previewFrame": 4,
+ "pivot": [
+  160,
+  144
+ ],
+ "activation": "approach within 232 px of centre",
+ "settings": {
+  "speed": 1,
+  "delayMs": 90,
+  "reset": "cycle"
+ },
+ "frames": [
+  {
+   "index": 0,
+   "phase": "idle",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "danger",
+     "x": 12,
+     "y": 132,
+     "w": 24,
+     "h": 28
+    },
+    {
+     "kind": "danger",
+     "x": 42,
+     "y": 132,
+     "w": 24,
+     "h": 28
+    },
+    {
+     "kind": "danger",
+     "x": 72,
+     "y": 132,
+     "w": 24,
+     "h": 28
+    },
+    {
+     "kind": "danger",
+     "x": 222,
+     "y": 132,
+     "w": 24,
+     "h": 28
+    },
+    {
+     "kind": "danger",
+     "x": 252,
+     "y": 132,
+     "w": 24,
+     "h": 28
+    },
+    {
+     "kind": "danger",
+     "x": 282,
+     "y": 132,
+     "w": 24,
+     "h": 28
+    },
+    {
+     "kind": "solid",
+     "x": 128,
+     "y": 128,
+     "w": 64,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/09_Moving_Gap/00.png"
+  },
+  {
+   "index": 1,
+   "phase": "activation",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "danger",
+     "x": 12,
+     "y": 132,
+     "w": 24,
+     "h": 28
+    },
+    {
+     "kind": "danger",
+     "x": 42,
+     "y": 132,
+     "w": 24,
+     "h": 28
+    },
+    {
+     "kind": "danger",
+     "x": 72,
+     "y": 132,
+     "w": 24,
+     "h": 28
+    },
+    {
+     "kind": "danger",
+     "x": 102,
+     "y": 132,
+     "w": 24,
+     "h": 28
+    },
+    {
+     "kind": "danger",
+     "x": 132,
+     "y": 132,
+     "w": 24,
+     "h": 28
+    },
+    {
+     "kind": "danger",
+     "x": 252,
+     "y": 132,
+     "w": 24,
+     "h": 28
+    },
+    {
+     "kind": "danger",
+     "x": 282,
+     "y": 132,
+     "w": 24,
+     "h": 28
+    },
+    {
+     "kind": "solid",
+     "x": 166,
+     "y": 128,
+     "w": 64,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/09_Moving_Gap/01.png"
+  },
+  {
+   "index": 2,
+   "phase": "movement",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "danger",
+     "x": 12,
+     "y": 132,
+     "w": 24,
+     "h": 28
+    },
+    {
+     "kind": "danger",
+     "x": 42,
+     "y": 132,
+     "w": 24,
+     "h": 28
+    },
+    {
+     "kind": "danger",
+     "x": 72,
+     "y": 132,
+     "w": 24,
+     "h": 28
+    },
+    {
+     "kind": "danger",
+     "x": 102,
+     "y": 132,
+     "w": 24,
+     "h": 28
+    },
+    {
+     "kind": "danger",
+     "x": 132,
+     "y": 132,
+     "w": 24,
+     "h": 28
+    },
+    {
+     "kind": "danger",
+     "x": 162,
+     "y": 132,
+     "w": 24,
+     "h": 28
+    },
+    {
+     "kind": "danger",
+     "x": 282,
+     "y": 132,
+     "w": 24,
+     "h": 28
+    },
+    {
+     "kind": "solid",
+     "x": 192,
+     "y": 128,
+     "w": 64,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/09_Moving_Gap/02.png"
+  },
+  {
+   "index": 3,
+   "phase": "movement",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "danger",
+     "x": 12,
+     "y": 132,
+     "w": 24,
+     "h": 28
+    },
+    {
+     "kind": "danger",
+     "x": 42,
+     "y": 132,
+     "w": 24,
+     "h": 28
+    },
+    {
+     "kind": "danger",
+     "x": 72,
+     "y": 132,
+     "w": 24,
+     "h": 28
+    },
+    {
+     "kind": "danger",
+     "x": 102,
+     "y": 132,
+     "w": 24,
+     "h": 28
+    },
+    {
+     "kind": "danger",
+     "x": 132,
+     "y": 132,
+     "w": 24,
+     "h": 28
+    },
+    {
+     "kind": "danger",
+     "x": 162,
+     "y": 132,
+     "w": 24,
+     "h": 28
+    },
+    {
+     "kind": "danger",
+     "x": 282,
+     "y": 132,
+     "w": 24,
+     "h": 28
+    },
+    {
+     "kind": "solid",
+     "x": 202,
+     "y": 128,
+     "w": 64,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/09_Moving_Gap/03.png"
+  },
+  {
+   "index": 4,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "danger",
+     "x": 12,
+     "y": 132,
+     "w": 24,
+     "h": 28
+    },
+    {
+     "kind": "danger",
+     "x": 42,
+     "y": 132,
+     "w": 24,
+     "h": 28
+    },
+    {
+     "kind": "danger",
+     "x": 72,
+     "y": 132,
+     "w": 24,
+     "h": 28
+    },
+    {
+     "kind": "danger",
+     "x": 102,
+     "y": 132,
+     "w": 24,
+     "h": 28
+    },
+    {
+     "kind": "danger",
+     "x": 132,
+     "y": 132,
+     "w": 24,
+     "h": 28
+    },
+    {
+     "kind": "danger",
+     "x": 162,
+     "y": 132,
+     "w": 24,
+     "h": 28
+    },
+    {
+     "kind": "danger",
+     "x": 282,
+     "y": 132,
+     "w": 24,
+     "h": 28
+    },
+    {
+     "kind": "solid",
+     "x": 192,
+     "y": 128,
+     "w": 64,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/09_Moving_Gap/04.png"
+  },
+  {
+   "index": 5,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "danger",
+     "x": 12,
+     "y": 132,
+     "w": 24,
+     "h": 28
+    },
+    {
+     "kind": "danger",
+     "x": 42,
+     "y": 132,
+     "w": 24,
+     "h": 28
+    },
+    {
+     "kind": "danger",
+     "x": 72,
+     "y": 132,
+     "w": 24,
+     "h": 28
+    },
+    {
+     "kind": "danger",
+     "x": 102,
+     "y": 132,
+     "w": 24,
+     "h": 28
+    },
+    {
+     "kind": "danger",
+     "x": 132,
+     "y": 132,
+     "w": 24,
+     "h": 28
+    },
+    {
+     "kind": "danger",
+     "x": 252,
+     "y": 132,
+     "w": 24,
+     "h": 28
+    },
+    {
+     "kind": "danger",
+     "x": 282,
+     "y": 132,
+     "w": 24,
+     "h": 28
+    },
+    {
+     "kind": "solid",
+     "x": 166,
+     "y": 128,
+     "w": 64,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/09_Moving_Gap/05.png"
+  },
+  {
+   "index": 6,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "danger",
+     "x": 12,
+     "y": 132,
+     "w": 24,
+     "h": 28
+    },
+    {
+     "kind": "danger",
+     "x": 42,
+     "y": 132,
+     "w": 24,
+     "h": 28
+    },
+    {
+     "kind": "danger",
+     "x": 72,
+     "y": 132,
+     "w": 24,
+     "h": 28
+    },
+    {
+     "kind": "danger",
+     "x": 222,
+     "y": 132,
+     "w": 24,
+     "h": 28
+    },
+    {
+     "kind": "danger",
+     "x": 252,
+     "y": 132,
+     "w": 24,
+     "h": 28
+    },
+    {
+     "kind": "danger",
+     "x": 282,
+     "y": 132,
+     "w": 24,
+     "h": 28
+    },
+    {
+     "kind": "solid",
+     "x": 128,
+     "y": 128,
+     "w": 64,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/09_Moving_Gap/06.png"
+  },
+  {
+   "index": 7,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "danger",
+     "x": 12,
+     "y": 132,
+     "w": 24,
+     "h": 28
+    },
+    {
+     "kind": "danger",
+     "x": 42,
+     "y": 132,
+     "w": 24,
+     "h": 28
+    },
+    {
+     "kind": "danger",
+     "x": 162,
+     "y": 132,
+     "w": 24,
+     "h": 28
+    },
+    {
+     "kind": "danger",
+     "x": 192,
+     "y": 132,
+     "w": 24,
+     "h": 28
+    },
+    {
+     "kind": "danger",
+     "x": 222,
+     "y": 132,
+     "w": 24,
+     "h": 28
+    },
+    {
+     "kind": "danger",
+     "x": 252,
+     "y": 132,
+     "w": 24,
+     "h": 28
+    },
+    {
+     "kind": "danger",
+     "x": 282,
+     "y": 132,
+     "w": 24,
+     "h": 28
+    },
+    {
+     "kind": "solid",
+     "x": 92,
+     "y": 128,
+     "w": 64,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/09_Moving_Gap/07.png"
+  },
+  {
+   "index": 8,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "danger",
+     "x": 12,
+     "y": 132,
+     "w": 24,
+     "h": 28
+    },
+    {
+     "kind": "danger",
+     "x": 132,
+     "y": 132,
+     "w": 24,
+     "h": 28
+    },
+    {
+     "kind": "danger",
+     "x": 162,
+     "y": 132,
+     "w": 24,
+     "h": 28
+    },
+    {
+     "kind": "danger",
+     "x": 192,
+     "y": 132,
+     "w": 24,
+     "h": 28
+    },
+    {
+     "kind": "danger",
+     "x": 222,
+     "y": 132,
+     "w": 24,
+     "h": 28
+    },
+    {
+     "kind": "danger",
+     "x": 252,
+     "y": 132,
+     "w": 24,
+     "h": 28
+    },
+    {
+     "kind": "danger",
+     "x": 282,
+     "y": 132,
+     "w": 24,
+     "h": 28
+    },
+    {
+     "kind": "solid",
+     "x": 64,
+     "y": 128,
+     "w": 64,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/09_Moving_Gap/08.png"
+  },
+  {
+   "index": 9,
+   "phase": "inactive",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "danger",
+     "x": 12,
+     "y": 132,
+     "w": 24,
+     "h": 28
+    },
+    {
+     "kind": "danger",
+     "x": 132,
+     "y": 132,
+     "w": 24,
+     "h": 28
+    },
+    {
+     "kind": "danger",
+     "x": 162,
+     "y": 132,
+     "w": 24,
+     "h": 28
+    },
+    {
+     "kind": "danger",
+     "x": 192,
+     "y": 132,
+     "w": 24,
+     "h": 28
+    },
+    {
+     "kind": "danger",
+     "x": 222,
+     "y": 132,
+     "w": 24,
+     "h": 28
+    },
+    {
+     "kind": "danger",
+     "x": 252,
+     "y": 132,
+     "w": 24,
+     "h": 28
+    },
+    {
+     "kind": "danger",
+     "x": 282,
+     "y": 132,
+     "w": 24,
+     "h": 28
+    },
+    {
+     "kind": "solid",
+     "x": 54,
+     "y": 128,
+     "w": 64,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/09_Moving_Gap/09.png"
+  },
+  {
+   "index": 10,
+   "phase": "inactive",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "danger",
+     "x": 12,
+     "y": 132,
+     "w": 24,
+     "h": 28
+    },
+    {
+     "kind": "danger",
+     "x": 132,
+     "y": 132,
+     "w": 24,
+     "h": 28
+    },
+    {
+     "kind": "danger",
+     "x": 162,
+     "y": 132,
+     "w": 24,
+     "h": 28
+    },
+    {
+     "kind": "danger",
+     "x": 192,
+     "y": 132,
+     "w": 24,
+     "h": 28
+    },
+    {
+     "kind": "danger",
+     "x": 222,
+     "y": 132,
+     "w": 24,
+     "h": 28
+    },
+    {
+     "kind": "danger",
+     "x": 252,
+     "y": 132,
+     "w": 24,
+     "h": 28
+    },
+    {
+     "kind": "danger",
+     "x": 282,
+     "y": 132,
+     "w": 24,
+     "h": 28
+    },
+    {
+     "kind": "solid",
+     "x": 64,
+     "y": 128,
+     "w": 64,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/09_Moving_Gap/10.png"
+  },
+  {
+   "index": 11,
+   "phase": "reset",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "danger",
+     "x": 12,
+     "y": 132,
+     "w": 24,
+     "h": 28
+    },
+    {
+     "kind": "danger",
+     "x": 42,
+     "y": 132,
+     "w": 24,
+     "h": 28
+    },
+    {
+     "kind": "danger",
+     "x": 162,
+     "y": 132,
+     "w": 24,
+     "h": 28
+    },
+    {
+     "kind": "danger",
+     "x": 192,
+     "y": 132,
+     "w": 24,
+     "h": 28
+    },
+    {
+     "kind": "danger",
+     "x": 222,
+     "y": 132,
+     "w": 24,
+     "h": 28
+    },
+    {
+     "kind": "danger",
+     "x": 252,
+     "y": 132,
+     "w": 24,
+     "h": 28
+    },
+    {
+     "kind": "danger",
+     "x": 282,
+     "y": 132,
+     "w": 24,
+     "h": 28
+    },
+    {
+     "kind": "solid",
+     "x": 90,
+     "y": 128,
+     "w": 64,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/09_Moving_Gap/11.png"
+  }
+ ]
+}

@@ -1,0 +1,138 @@
+{
+ "id": 24,
+ "name": "Electric Shock Ceiling",
+ "image": "Electric_Laser_Traps/24_Electric_Shock_Ceiling.png",
+ "sheet": "Animation_Frames/24_Electric_Shock_Ceiling/24_Electric_Shock_Ceiling_sheet.png",
+ "previewFrame": 3,
+ "frameSize": [
+  128,
+  128
+ ],
+ "pivot": [
+  64,
+  0
+ ],
+ "frames": [
+  {
+   "index": 0,
+   "phase": "idle",
+   "ms": 100,
+   "colliders": []
+  },
+  {
+   "index": 1,
+   "phase": "activation",
+   "ms": 100,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "rect",
+     "x": 19,
+     "y": 53,
+     "w": 90,
+     "h": 10
+    },
+    {
+     "kind": "damage",
+     "shape": "rect",
+     "x": 19,
+     "y": 59,
+     "w": 90,
+     "h": 10
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "phase": "movement",
+   "ms": 100,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "rect",
+     "x": 19,
+     "y": 53,
+     "w": 90,
+     "h": 10
+    },
+    {
+     "kind": "damage",
+     "shape": "rect",
+     "x": 19,
+     "y": 59,
+     "w": 90,
+     "h": 10
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "phase": "attack",
+   "ms": 100,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "rect",
+     "x": 19,
+     "y": 53,
+     "w": 90,
+     "h": 10
+    },
+    {
+     "kind": "damage",
+     "shape": "rect",
+     "x": 19,
+     "y": 59,
+     "w": 90,
+     "h": 10
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "phase": "retraction",
+   "ms": 100,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "rect",
+     "x": 19,
+     "y": 53,
+     "w": 90,
+     "h": 10
+    },
+    {
+     "kind": "damage",
+     "shape": "rect",
+     "x": 19,
+     "y": 59,
+     "w": 90,
+     "h": 10
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "phase": "deactivation",
+   "ms": 100,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "rect",
+     "x": 19,
+     "y": 53,
+     "w": 90,
+     "h": 10
+    },
+    {
+     "kind": "damage",
+     "shape": "rect",
+     "x": 19,
+     "y": 59,
+     "w": 90,
+     "h": 10
+    }
+   ]
+  }
+ ]
+}

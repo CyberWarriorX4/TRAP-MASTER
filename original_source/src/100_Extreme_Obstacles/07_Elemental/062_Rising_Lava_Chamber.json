@@ -1,0 +1,459 @@
+{
+ "id": 62,
+ "gameID": 212,
+ "name": "Rising Lava Chamber",
+ "tier": "Insane",
+ "category": "07_Elemental",
+ "solution": "Climb ahead of the molten tide.",
+ "activation": "approach",
+ "settings": {
+  "reset": "hold",
+  "speed": 1,
+  "delayMs": 120
+ },
+ "frameSize": [
+  320,
+  192
+ ],
+ "pivot": [
+  160,
+  144
+ ],
+ "previewFrame": 5,
+ "image": "Individual_PNG/062_Rising_Lava_Chamber.png",
+ "sheet": "Spritesheets/062_Rising_Lava_Chamber.png",
+ "frames": [
+  {
+   "index": 0,
+   "phase": "idle",
+   "ms": 112,
+   "png": "Animation_Frames/062_Rising_Lava_Chamber/00.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 34,
+     "y": 138,
+     "w": 48,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 134,
+     "y": 114,
+     "w": 48,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 234,
+     "y": 90,
+     "w": 48,
+     "h": 18
+    },
+    {
+     "kind": "danger",
+     "x": 0,
+     "y": 174,
+     "w": 320,
+     "h": 14
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "phase": "warning",
+   "ms": 112,
+   "png": "Animation_Frames/062_Rising_Lava_Chamber/01.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 34,
+     "y": 138,
+     "w": 48,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 134,
+     "y": 114,
+     "w": 48,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 234,
+     "y": 90,
+     "w": 48,
+     "h": 18
+    },
+    {
+     "kind": "danger",
+     "x": 0,
+     "y": 166,
+     "w": 320,
+     "h": 22
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "phase": "activation",
+   "ms": 112,
+   "png": "Animation_Frames/062_Rising_Lava_Chamber/02.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 34,
+     "y": 138,
+     "w": 48,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 134,
+     "y": 114,
+     "w": 48,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 234,
+     "y": 90,
+     "w": 48,
+     "h": 18
+    },
+    {
+     "kind": "danger",
+     "x": 0,
+     "y": 158,
+     "w": 320,
+     "h": 30
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "phase": "movement",
+   "ms": 112,
+   "png": "Animation_Frames/062_Rising_Lava_Chamber/03.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 34,
+     "y": 138,
+     "w": 48,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 134,
+     "y": 114,
+     "w": 48,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 234,
+     "y": 90,
+     "w": 48,
+     "h": 18
+    },
+    {
+     "kind": "danger",
+     "x": 0,
+     "y": 151,
+     "w": 320,
+     "h": 37
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "phase": "active",
+   "ms": 112,
+   "png": "Animation_Frames/062_Rising_Lava_Chamber/04.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 34,
+     "y": 138,
+     "w": 48,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 134,
+     "y": 114,
+     "w": 48,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 234,
+     "y": 90,
+     "w": 48,
+     "h": 18
+    },
+    {
+     "kind": "danger",
+     "x": 0,
+     "y": 143,
+     "w": 320,
+     "h": 45
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "phase": "attack",
+   "ms": 112,
+   "png": "Animation_Frames/062_Rising_Lava_Chamber/05.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 34,
+     "y": 138,
+     "w": 48,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 134,
+     "y": 114,
+     "w": 48,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 234,
+     "y": 90,
+     "w": 48,
+     "h": 18
+    },
+    {
+     "kind": "danger",
+     "x": 0,
+     "y": 135,
+     "w": 320,
+     "h": 53
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "phase": "attack",
+   "ms": 112,
+   "png": "Animation_Frames/062_Rising_Lava_Chamber/06.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 34,
+     "y": 138,
+     "w": 48,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 134,
+     "y": 114,
+     "w": 48,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 234,
+     "y": 90,
+     "w": 48,
+     "h": 18
+    },
+    {
+     "kind": "danger",
+     "x": 0,
+     "y": 127,
+     "w": 320,
+     "h": 61
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "phase": "active",
+   "ms": 112,
+   "png": "Animation_Frames/062_Rising_Lava_Chamber/07.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 34,
+     "y": 138,
+     "w": 48,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 134,
+     "y": 114,
+     "w": 48,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 234,
+     "y": 90,
+     "w": 48,
+     "h": 18
+    },
+    {
+     "kind": "danger",
+     "x": 0,
+     "y": 119,
+     "w": 320,
+     "h": 69
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "phase": "movement",
+   "ms": 112,
+   "png": "Animation_Frames/062_Rising_Lava_Chamber/08.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 34,
+     "y": 138,
+     "w": 48,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 134,
+     "y": 114,
+     "w": 48,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 234,
+     "y": 90,
+     "w": 48,
+     "h": 18
+    },
+    {
+     "kind": "danger",
+     "x": 0,
+     "y": 111,
+     "w": 320,
+     "h": 77
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "phase": "deactivation",
+   "ms": 112,
+   "png": "Animation_Frames/062_Rising_Lava_Chamber/09.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 34,
+     "y": 138,
+     "w": 48,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 134,
+     "y": 114,
+     "w": 48,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 234,
+     "y": 90,
+     "w": 48,
+     "h": 18
+    },
+    {
+     "kind": "danger",
+     "x": 0,
+     "y": 104,
+     "w": 320,
+     "h": 84
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "phase": "inactive",
+   "ms": 112,
+   "png": "Animation_Frames/062_Rising_Lava_Chamber/10.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 34,
+     "y": 138,
+     "w": 48,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 134,
+     "y": 114,
+     "w": 48,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 234,
+     "y": 90,
+     "w": 48,
+     "h": 18
+    },
+    {
+     "kind": "danger",
+     "x": 0,
+     "y": 96,
+     "w": 320,
+     "h": 92
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "phase": "reset",
+   "ms": 112,
+   "png": "Animation_Frames/062_Rising_Lava_Chamber/11.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 34,
+     "y": 138,
+     "w": 48,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 134,
+     "y": 114,
+     "w": 48,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 234,
+     "y": 90,
+     "w": 48,
+     "h": 18
+    },
+    {
+     "kind": "danger",
+     "x": 0,
+     "y": 88,
+     "w": 320,
+     "h": 100
+    }
+   ]
+  }
+ ]
+}

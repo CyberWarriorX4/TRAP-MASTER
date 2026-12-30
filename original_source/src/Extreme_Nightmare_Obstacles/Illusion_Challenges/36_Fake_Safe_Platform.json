@@ -1,0 +1,353 @@
+{
+ "id": 36,
+ "name": "Fake Safe Platform",
+ "category": "Illusion_Challenges",
+ "tier": "Insane",
+ "solution": "Leave the centre before the floor ignites.",
+ "image": "Individual_PNG/36_Fake_Safe_Platform.png",
+ "sheet": "Spritesheets/36_Fake_Safe_Platform.png",
+ "frameSize": [
+  320,
+  192
+ ],
+ "previewFrame": 7,
+ "pivot": [
+  160,
+  144
+ ],
+ "activation": "first landing",
+ "settings": {
+  "speed": 1,
+  "delayMs": 260,
+  "reset": "respawn"
+ },
+ "frames": [
+  {
+   "index": 0,
+   "phase": "idle",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 94,
+     "y": 138,
+     "w": 132,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/36_Fake_Safe_Platform/00.png"
+  },
+  {
+   "index": 1,
+   "phase": "activation",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 94,
+     "y": 138,
+     "w": 132,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/36_Fake_Safe_Platform/01.png"
+  },
+  {
+   "index": 2,
+   "phase": "movement",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 94,
+     "y": 138,
+     "w": 132,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/36_Fake_Safe_Platform/02.png"
+  },
+  {
+   "index": 3,
+   "phase": "movement",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 94,
+     "y": 138,
+     "w": 132,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/36_Fake_Safe_Platform/03.png"
+  },
+  {
+   "index": 4,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 94,
+     "y": 138,
+     "w": 132,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/36_Fake_Safe_Platform/04.png"
+  },
+  {
+   "index": 5,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 94,
+     "y": 138,
+     "w": 132,
+     "h": 18
+    },
+    {
+     "kind": "danger",
+     "x": 104,
+     "y": 100,
+     "w": 32,
+     "h": 38
+    },
+    {
+     "kind": "danger",
+     "x": 144,
+     "y": 100,
+     "w": 32,
+     "h": 38
+    },
+    {
+     "kind": "danger",
+     "x": 184,
+     "y": 100,
+     "w": 32,
+     "h": 38
+    }
+   ],
+   "png": "Animation_Frames/36_Fake_Safe_Platform/05.png"
+  },
+  {
+   "index": 6,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 94,
+     "y": 138,
+     "w": 132,
+     "h": 18
+    },
+    {
+     "kind": "danger",
+     "x": 104,
+     "y": 100,
+     "w": 32,
+     "h": 38
+    },
+    {
+     "kind": "danger",
+     "x": 144,
+     "y": 100,
+     "w": 32,
+     "h": 38
+    },
+    {
+     "kind": "danger",
+     "x": 184,
+     "y": 100,
+     "w": 32,
+     "h": 38
+    }
+   ],
+   "png": "Animation_Frames/36_Fake_Safe_Platform/06.png"
+  },
+  {
+   "index": 7,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 94,
+     "y": 138,
+     "w": 132,
+     "h": 18
+    },
+    {
+     "kind": "danger",
+     "x": 104,
+     "y": 100,
+     "w": 32,
+     "h": 38
+    },
+    {
+     "kind": "danger",
+     "x": 144,
+     "y": 100,
+     "w": 32,
+     "h": 38
+    },
+    {
+     "kind": "danger",
+     "x": 184,
+     "y": 100,
+     "w": 32,
+     "h": 38
+    }
+   ],
+   "png": "Animation_Frames/36_Fake_Safe_Platform/07.png"
+  },
+  {
+   "index": 8,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 94,
+     "y": 138,
+     "w": 132,
+     "h": 18
+    },
+    {
+     "kind": "danger",
+     "x": 104,
+     "y": 100,
+     "w": 32,
+     "h": 38
+    },
+    {
+     "kind": "danger",
+     "x": 144,
+     "y": 100,
+     "w": 32,
+     "h": 38
+    },
+    {
+     "kind": "danger",
+     "x": 184,
+     "y": 100,
+     "w": 32,
+     "h": 38
+    }
+   ],
+   "png": "Animation_Frames/36_Fake_Safe_Platform/08.png"
+  },
+  {
+   "index": 9,
+   "phase": "inactive",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 94,
+     "y": 138,
+     "w": 132,
+     "h": 18
+    },
+    {
+     "kind": "danger",
+     "x": 104,
+     "y": 100,
+     "w": 32,
+     "h": 38
+    },
+    {
+     "kind": "danger",
+     "x": 144,
+     "y": 100,
+     "w": 32,
+     "h": 38
+    },
+    {
+     "kind": "danger",
+     "x": 184,
+     "y": 100,
+     "w": 32,
+     "h": 38
+    }
+   ],
+   "png": "Animation_Frames/36_Fake_Safe_Platform/09.png"
+  },
+  {
+   "index": 10,
+   "phase": "inactive",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 94,
+     "y": 138,
+     "w": 132,
+     "h": 18
+    },
+    {
+     "kind": "danger",
+     "x": 104,
+     "y": 100,
+     "w": 32,
+     "h": 38
+    },
+    {
+     "kind": "danger",
+     "x": 144,
+     "y": 100,
+     "w": 32,
+     "h": 38
+    },
+    {
+     "kind": "danger",
+     "x": 184,
+     "y": 100,
+     "w": 32,
+     "h": 38
+    }
+   ],
+   "png": "Animation_Frames/36_Fake_Safe_Platform/10.png"
+  },
+  {
+   "index": 11,
+   "phase": "reset",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 94,
+     "y": 138,
+     "w": 132,
+     "h": 18
+    },
+    {
+     "kind": "danger",
+     "x": 104,
+     "y": 100,
+     "w": 32,
+     "h": 38
+    },
+    {
+     "kind": "danger",
+     "x": 144,
+     "y": 100,
+     "w": 32,
+     "h": 38
+    },
+    {
+     "kind": "danger",
+     "x": 184,
+     "y": 100,
+     "w": 32,
+     "h": 38
+    }
+   ],
+   "png": "Animation_Frames/36_Fake_Safe_Platform/11.png"
+  }
+ ]
+}

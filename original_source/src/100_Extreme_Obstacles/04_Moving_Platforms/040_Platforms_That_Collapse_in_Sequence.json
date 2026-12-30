@@ -1,0 +1,263 @@
+{
+ "id": 40,
+ "gameID": 190,
+ "name": "Platforms That Collapse in Sequence",
+ "tier": "Extreme",
+ "category": "04_Moving_Platforms",
+ "solution": "Jump before each link falls.",
+ "activation": "landing",
+ "settings": {
+  "reset": "hold",
+  "speed": 1,
+  "delayMs": 60
+ },
+ "frameSize": [
+  320,
+  192
+ ],
+ "pivot": [
+  160,
+  144
+ ],
+ "previewFrame": 5,
+ "image": "Individual_PNG/040_Platforms_That_Collapse_in_Sequence.png",
+ "sheet": "Spritesheets/040_Platforms_That_Collapse_in_Sequence.png",
+ "frames": [
+  {
+   "index": 0,
+   "phase": "idle",
+   "ms": 124,
+   "png": "Animation_Frames/040_Platforms_That_Collapse_in_Sequence/00.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 58,
+     "y": 128,
+     "w": 54,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 210,
+     "y": 128,
+     "w": 54,
+     "h": 18
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "phase": "warning",
+   "ms": 124,
+   "png": "Animation_Frames/040_Platforms_That_Collapse_in_Sequence/01.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 58,
+     "y": 128,
+     "w": 54,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 210,
+     "y": 128,
+     "w": 54,
+     "h": 18
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "phase": "activation",
+   "ms": 124,
+   "png": "Animation_Frames/040_Platforms_That_Collapse_in_Sequence/02.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 58,
+     "y": 128,
+     "w": 54,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 210,
+     "y": 128,
+     "w": 54,
+     "h": 18
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "phase": "movement",
+   "ms": 124,
+   "png": "Animation_Frames/040_Platforms_That_Collapse_in_Sequence/03.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 58,
+     "y": 128,
+     "w": 54,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 210,
+     "y": 128,
+     "w": 54,
+     "h": 18
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "phase": "active",
+   "ms": 124,
+   "png": "Animation_Frames/040_Platforms_That_Collapse_in_Sequence/04.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 58,
+     "y": 128,
+     "w": 54,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 210,
+     "y": 128,
+     "w": 54,
+     "h": 18
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "phase": "attack",
+   "ms": 124,
+   "png": "Animation_Frames/040_Platforms_That_Collapse_in_Sequence/05.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 58,
+     "y": 138,
+     "w": 54,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 210,
+     "y": 128,
+     "w": 54,
+     "h": 18
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "phase": "attack",
+   "ms": 124,
+   "png": "Animation_Frames/040_Platforms_That_Collapse_in_Sequence/06.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 58,
+     "y": 148,
+     "w": 54,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 210,
+     "y": 128,
+     "w": 54,
+     "h": 18
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "phase": "active",
+   "ms": 124,
+   "png": "Animation_Frames/040_Platforms_That_Collapse_in_Sequence/07.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 58,
+     "y": 158,
+     "w": 54,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 210,
+     "y": 128,
+     "w": 54,
+     "h": 18
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "phase": "movement",
+   "ms": 124,
+   "png": "Animation_Frames/040_Platforms_That_Collapse_in_Sequence/08.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 210,
+     "y": 128,
+     "w": 54,
+     "h": 18
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "phase": "deactivation",
+   "ms": 124,
+   "png": "Animation_Frames/040_Platforms_That_Collapse_in_Sequence/09.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 210,
+     "y": 138,
+     "w": 54,
+     "h": 18
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "phase": "inactive",
+   "ms": 124,
+   "png": "Animation_Frames/040_Platforms_That_Collapse_in_Sequence/10.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 210,
+     "y": 148,
+     "w": 54,
+     "h": 18
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "phase": "reset",
+   "ms": 124,
+   "png": "Animation_Frames/040_Platforms_That_Collapse_in_Sequence/11.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 210,
+     "y": 158,
+     "w": 54,
+     "h": 18
+    }
+   ]
+  }
+ ]
+}

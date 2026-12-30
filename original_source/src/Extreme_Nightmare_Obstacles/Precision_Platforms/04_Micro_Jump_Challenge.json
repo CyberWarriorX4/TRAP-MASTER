@@ -1,0 +1,626 @@
+{
+ "id": 4,
+ "name": "Micro Jump Challenge",
+ "category": "Precision_Platforms",
+ "tier": "Very Hard",
+ "solution": "Tap jump twice under the low beam.",
+ "image": "Individual_PNG/04_Micro_Jump_Challenge.png",
+ "sheet": "Spritesheets/04_Micro_Jump_Challenge.png",
+ "frameSize": [
+  320,
+  192
+ ],
+ "previewFrame": 4,
+ "pivot": [
+  160,
+  144
+ ],
+ "activation": "approach within 232 px of centre",
+ "settings": {
+  "speed": 1,
+  "delayMs": 195,
+  "reset": "cycle"
+ },
+ "frames": [
+  {
+   "index": 0,
+   "phase": "idle",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "danger",
+     "x": 12,
+     "y": 50,
+     "w": 296,
+     "h": 16
+    },
+    {
+     "kind": "solid",
+     "x": 26,
+     "y": 144,
+     "w": 64,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 128,
+     "y": 144,
+     "w": 64,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 230,
+     "y": 144,
+     "w": 64,
+     "h": 18
+    },
+    {
+     "kind": "danger",
+     "x": 96,
+     "y": 130,
+     "w": 16,
+     "h": 18
+    },
+    {
+     "kind": "danger",
+     "x": 204,
+     "y": 130,
+     "w": 16,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/04_Micro_Jump_Challenge/00.png"
+  },
+  {
+   "index": 1,
+   "phase": "activation",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "danger",
+     "x": 12,
+     "y": 50,
+     "w": 296,
+     "h": 16
+    },
+    {
+     "kind": "solid",
+     "x": 26,
+     "y": 144,
+     "w": 64,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 128,
+     "y": 144,
+     "w": 64,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 230,
+     "y": 144,
+     "w": 64,
+     "h": 18
+    },
+    {
+     "kind": "danger",
+     "x": 96,
+     "y": 130,
+     "w": 16,
+     "h": 18
+    },
+    {
+     "kind": "danger",
+     "x": 204,
+     "y": 130,
+     "w": 16,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/04_Micro_Jump_Challenge/01.png"
+  },
+  {
+   "index": 2,
+   "phase": "movement",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "danger",
+     "x": 12,
+     "y": 50,
+     "w": 296,
+     "h": 16
+    },
+    {
+     "kind": "solid",
+     "x": 26,
+     "y": 144,
+     "w": 64,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 128,
+     "y": 144,
+     "w": 64,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 230,
+     "y": 144,
+     "w": 64,
+     "h": 18
+    },
+    {
+     "kind": "danger",
+     "x": 96,
+     "y": 130,
+     "w": 16,
+     "h": 18
+    },
+    {
+     "kind": "danger",
+     "x": 204,
+     "y": 130,
+     "w": 16,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/04_Micro_Jump_Challenge/02.png"
+  },
+  {
+   "index": 3,
+   "phase": "movement",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "danger",
+     "x": 12,
+     "y": 50,
+     "w": 296,
+     "h": 16
+    },
+    {
+     "kind": "solid",
+     "x": 26,
+     "y": 144,
+     "w": 64,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 128,
+     "y": 144,
+     "w": 64,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 230,
+     "y": 144,
+     "w": 64,
+     "h": 18
+    },
+    {
+     "kind": "danger",
+     "x": 96,
+     "y": 130,
+     "w": 16,
+     "h": 18
+    },
+    {
+     "kind": "danger",
+     "x": 204,
+     "y": 130,
+     "w": 16,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/04_Micro_Jump_Challenge/03.png"
+  },
+  {
+   "index": 4,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "danger",
+     "x": 12,
+     "y": 50,
+     "w": 296,
+     "h": 16
+    },
+    {
+     "kind": "solid",
+     "x": 26,
+     "y": 144,
+     "w": 64,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 128,
+     "y": 144,
+     "w": 64,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 230,
+     "y": 144,
+     "w": 64,
+     "h": 18
+    },
+    {
+     "kind": "danger",
+     "x": 96,
+     "y": 130,
+     "w": 16,
+     "h": 18
+    },
+    {
+     "kind": "danger",
+     "x": 204,
+     "y": 130,
+     "w": 16,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/04_Micro_Jump_Challenge/04.png"
+  },
+  {
+   "index": 5,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "danger",
+     "x": 12,
+     "y": 50,
+     "w": 296,
+     "h": 16
+    },
+    {
+     "kind": "solid",
+     "x": 26,
+     "y": 144,
+     "w": 64,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 128,
+     "y": 144,
+     "w": 64,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 230,
+     "y": 144,
+     "w": 64,
+     "h": 18
+    },
+    {
+     "kind": "danger",
+     "x": 96,
+     "y": 130,
+     "w": 16,
+     "h": 18
+    },
+    {
+     "kind": "danger",
+     "x": 204,
+     "y": 130,
+     "w": 16,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/04_Micro_Jump_Challenge/05.png"
+  },
+  {
+   "index": 6,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "danger",
+     "x": 12,
+     "y": 50,
+     "w": 296,
+     "h": 16
+    },
+    {
+     "kind": "solid",
+     "x": 26,
+     "y": 144,
+     "w": 64,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 128,
+     "y": 144,
+     "w": 64,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 230,
+     "y": 144,
+     "w": 64,
+     "h": 18
+    },
+    {
+     "kind": "danger",
+     "x": 96,
+     "y": 130,
+     "w": 16,
+     "h": 18
+    },
+    {
+     "kind": "danger",
+     "x": 204,
+     "y": 130,
+     "w": 16,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/04_Micro_Jump_Challenge/06.png"
+  },
+  {
+   "index": 7,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "danger",
+     "x": 12,
+     "y": 50,
+     "w": 296,
+     "h": 16
+    },
+    {
+     "kind": "solid",
+     "x": 26,
+     "y": 144,
+     "w": 64,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 128,
+     "y": 144,
+     "w": 64,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 230,
+     "y": 144,
+     "w": 64,
+     "h": 18
+    },
+    {
+     "kind": "danger",
+     "x": 96,
+     "y": 130,
+     "w": 16,
+     "h": 18
+    },
+    {
+     "kind": "danger",
+     "x": 204,
+     "y": 130,
+     "w": 16,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/04_Micro_Jump_Challenge/07.png"
+  },
+  {
+   "index": 8,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "danger",
+     "x": 12,
+     "y": 50,
+     "w": 296,
+     "h": 16
+    },
+    {
+     "kind": "solid",
+     "x": 26,
+     "y": 144,
+     "w": 64,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 128,
+     "y": 144,
+     "w": 64,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 230,
+     "y": 144,
+     "w": 64,
+     "h": 18
+    },
+    {
+     "kind": "danger",
+     "x": 96,
+     "y": 130,
+     "w": 16,
+     "h": 18
+    },
+    {
+     "kind": "danger",
+     "x": 204,
+     "y": 130,
+     "w": 16,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/04_Micro_Jump_Challenge/08.png"
+  },
+  {
+   "index": 9,
+   "phase": "inactive",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "danger",
+     "x": 12,
+     "y": 50,
+     "w": 296,
+     "h": 16
+    },
+    {
+     "kind": "solid",
+     "x": 26,
+     "y": 144,
+     "w": 64,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 128,
+     "y": 144,
+     "w": 64,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 230,
+     "y": 144,
+     "w": 64,
+     "h": 18
+    },
+    {
+     "kind": "danger",
+     "x": 96,
+     "y": 130,
+     "w": 16,
+     "h": 18
+    },
+    {
+     "kind": "danger",
+     "x": 204,
+     "y": 130,
+     "w": 16,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/04_Micro_Jump_Challenge/09.png"
+  },
+  {
+   "index": 10,
+   "phase": "inactive",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "danger",
+     "x": 12,
+     "y": 50,
+     "w": 296,
+     "h": 16
+    },
+    {
+     "kind": "solid",
+     "x": 26,
+     "y": 144,
+     "w": 64,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 128,
+     "y": 144,
+     "w": 64,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 230,
+     "y": 144,
+     "w": 64,
+     "h": 18
+    },
+    {
+     "kind": "danger",
+     "x": 96,
+     "y": 130,
+     "w": 16,
+     "h": 18
+    },
+    {
+     "kind": "danger",
+     "x": 204,
+     "y": 130,
+     "w": 16,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/04_Micro_Jump_Challenge/10.png"
+  },
+  {
+   "index": 11,
+   "phase": "reset",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "danger",
+     "x": 12,
+     "y": 50,
+     "w": 296,
+     "h": 16
+    },
+    {
+     "kind": "solid",
+     "x": 26,
+     "y": 144,
+     "w": 64,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 128,
+     "y": 144,
+     "w": 64,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 230,
+     "y": 144,
+     "w": 64,
+     "h": 18
+    },
+    {
+     "kind": "danger",
+     "x": 96,
+     "y": 130,
+     "w": 16,
+     "h": 18
+    },
+    {
+     "kind": "danger",
+     "x": 204,
+     "y": 130,
+     "w": 16,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/04_Micro_Jump_Challenge/11.png"
+  }
+ ]
+}

@@ -1,0 +1,129 @@
+{
+ "id": 43,
+ "name": "Fake Safe Ceiling",
+ "image": "Surprise_Traps/43_Fake_Safe_Ceiling.png",
+ "sheet": "Animation_Frames/43_Fake_Safe_Ceiling/43_Fake_Safe_Ceiling_sheet.png",
+ "previewFrame": 4,
+ "frameSize": [
+  128,
+  128
+ ],
+ "pivot": [
+  64,
+  0
+ ],
+ "frames": [
+  {
+   "index": 0,
+   "phase": "idle",
+   "ms": 100,
+   "colliders": []
+  },
+  {
+   "index": 1,
+   "phase": "activation",
+   "ms": 100,
+   "colliders": []
+  },
+  {
+   "index": 2,
+   "phase": "movement",
+   "ms": 100,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "polygon",
+     "points": [
+      [
+       48,
+       30
+      ],
+      [
+       80,
+       30
+      ],
+      [
+       64,
+       60
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "phase": "attack",
+   "ms": 100,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "polygon",
+     "points": [
+      [
+       48,
+       30
+      ],
+      [
+       80,
+       30
+      ],
+      [
+       64,
+       88
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "phase": "retraction",
+   "ms": 100,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "polygon",
+     "points": [
+      [
+       48,
+       30
+      ],
+      [
+       80,
+       30
+      ],
+      [
+       64,
+       110
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "phase": "deactivation",
+   "ms": 100,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "polygon",
+     "points": [
+      [
+       48,
+       30
+      ],
+      [
+       80,
+       30
+      ],
+      [
+       64,
+       65
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

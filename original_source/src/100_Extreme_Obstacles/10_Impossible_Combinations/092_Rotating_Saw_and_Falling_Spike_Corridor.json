@@ -1,0 +1,459 @@
+{
+ "id": 92,
+ "gameID": 242,
+ "name": "Rotating Saw and Falling Spike Corridor",
+ "tier": "Impossible",
+ "category": "10_Impossible_Combinations",
+ "solution": "Jump the disc between drops.",
+ "activation": "approach",
+ "settings": {
+  "reset": "cycle",
+  "speed": 1,
+  "delayMs": 120
+ },
+ "frameSize": [
+  320,
+  192
+ ],
+ "pivot": [
+  160,
+  144
+ ],
+ "previewFrame": 5,
+ "image": "Individual_PNG/092_Rotating_Saw_and_Falling_Spike_Corridor.png",
+ "sheet": "Spritesheets/092_Rotating_Saw_and_Falling_Spike_Corridor.png",
+ "frames": [
+  {
+   "index": 0,
+   "phase": "idle",
+   "ms": 106,
+   "png": "Animation_Frames/092_Rotating_Saw_and_Falling_Spike_Corridor/00.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 144,
+     "y": 104,
+     "w": 31,
+     "h": 33
+    },
+    {
+     "kind": "danger",
+     "x": 45,
+     "y": 84,
+     "w": 34,
+     "h": 29
+    },
+    {
+     "kind": "danger",
+     "x": 241,
+     "y": 84,
+     "w": 34,
+     "h": 29
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "phase": "warning",
+   "ms": 106,
+   "png": "Animation_Frames/092_Rotating_Saw_and_Falling_Spike_Corridor/01.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 172,
+     "y": 104,
+     "w": 31,
+     "h": 33
+    },
+    {
+     "kind": "danger",
+     "x": 45,
+     "y": 75,
+     "w": 34,
+     "h": 29
+    },
+    {
+     "kind": "danger",
+     "x": 241,
+     "y": 75,
+     "w": 34,
+     "h": 29
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "phase": "activation",
+   "ms": 106,
+   "png": "Animation_Frames/092_Rotating_Saw_and_Falling_Spike_Corridor/02.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 193,
+     "y": 104,
+     "w": 31,
+     "h": 33
+    },
+    {
+     "kind": "danger",
+     "x": 45,
+     "y": 51,
+     "w": 34,
+     "h": 29
+    },
+    {
+     "kind": "danger",
+     "x": 241,
+     "y": 51,
+     "w": 34,
+     "h": 29
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "phase": "movement",
+   "ms": 106,
+   "png": "Animation_Frames/092_Rotating_Saw_and_Falling_Spike_Corridor/03.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 200,
+     "y": 104,
+     "w": 31,
+     "h": 33
+    },
+    {
+     "kind": "danger",
+     "x": 45,
+     "y": 18,
+     "w": 34,
+     "h": 29
+    },
+    {
+     "kind": "danger",
+     "x": 241,
+     "y": 18,
+     "w": 34,
+     "h": 29
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "phase": "active",
+   "ms": 106,
+   "png": "Animation_Frames/092_Rotating_Saw_and_Falling_Spike_Corridor/04.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 193,
+     "y": 104,
+     "w": 31,
+     "h": 33
+    },
+    {
+     "kind": "danger",
+     "x": 45,
+     "y": 18,
+     "w": 34,
+     "h": 29
+    },
+    {
+     "kind": "danger",
+     "x": 241,
+     "y": 18,
+     "w": 34,
+     "h": 29
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "phase": "attack",
+   "ms": 106,
+   "png": "Animation_Frames/092_Rotating_Saw_and_Falling_Spike_Corridor/05.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 172,
+     "y": 104,
+     "w": 31,
+     "h": 33
+    },
+    {
+     "kind": "danger",
+     "x": 45,
+     "y": 18,
+     "w": 34,
+     "h": 29
+    },
+    {
+     "kind": "danger",
+     "x": 241,
+     "y": 18,
+     "w": 34,
+     "h": 29
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "phase": "attack",
+   "ms": 106,
+   "png": "Animation_Frames/092_Rotating_Saw_and_Falling_Spike_Corridor/06.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 144,
+     "y": 104,
+     "w": 31,
+     "h": 33
+    },
+    {
+     "kind": "danger",
+     "x": 45,
+     "y": 18,
+     "w": 34,
+     "h": 29
+    },
+    {
+     "kind": "danger",
+     "x": 241,
+     "y": 18,
+     "w": 34,
+     "h": 29
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "phase": "active",
+   "ms": 106,
+   "png": "Animation_Frames/092_Rotating_Saw_and_Falling_Spike_Corridor/07.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 116,
+     "y": 104,
+     "w": 31,
+     "h": 33
+    },
+    {
+     "kind": "danger",
+     "x": 45,
+     "y": 18,
+     "w": 34,
+     "h": 29
+    },
+    {
+     "kind": "danger",
+     "x": 241,
+     "y": 18,
+     "w": 34,
+     "h": 29
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "phase": "movement",
+   "ms": 106,
+   "png": "Animation_Frames/092_Rotating_Saw_and_Falling_Spike_Corridor/08.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 96,
+     "y": 104,
+     "w": 31,
+     "h": 33
+    },
+    {
+     "kind": "danger",
+     "x": 45,
+     "y": 18,
+     "w": 34,
+     "h": 29
+    },
+    {
+     "kind": "danger",
+     "x": 241,
+     "y": 18,
+     "w": 34,
+     "h": 29
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "phase": "deactivation",
+   "ms": 106,
+   "png": "Animation_Frames/092_Rotating_Saw_and_Falling_Spike_Corridor/09.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 88,
+     "y": 104,
+     "w": 31,
+     "h": 33
+    },
+    {
+     "kind": "danger",
+     "x": 45,
+     "y": 18,
+     "w": 34,
+     "h": 29
+    },
+    {
+     "kind": "danger",
+     "x": 241,
+     "y": 18,
+     "w": 34,
+     "h": 29
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "phase": "inactive",
+   "ms": 106,
+   "png": "Animation_Frames/092_Rotating_Saw_and_Falling_Spike_Corridor/10.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 96,
+     "y": 104,
+     "w": 31,
+     "h": 33
+    },
+    {
+     "kind": "danger",
+     "x": 45,
+     "y": 51,
+     "w": 34,
+     "h": 29
+    },
+    {
+     "kind": "danger",
+     "x": 241,
+     "y": 51,
+     "w": 34,
+     "h": 29
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "phase": "reset",
+   "ms": 106,
+   "png": "Animation_Frames/092_Rotating_Saw_and_Falling_Spike_Corridor/11.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 116,
+     "y": 104,
+     "w": 31,
+     "h": 33
+    },
+    {
+     "kind": "danger",
+     "x": 45,
+     "y": 75,
+     "w": 34,
+     "h": 29
+    },
+    {
+     "kind": "danger",
+     "x": 241,
+     "y": 75,
+     "w": 34,
+     "h": 29
+    }
+   ]
+  }
+ ]
+}

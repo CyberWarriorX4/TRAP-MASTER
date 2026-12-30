@@ -1,0 +1,333 @@
+{
+ "id": 5,
+ "gameID": 155,
+ "name": "Retractable Spike Corridor",
+ "tier": "Very Hard",
+ "category": "01_Floor",
+ "solution": "Clear the centre while the ends retract.",
+ "activation": "approach",
+ "settings": {
+  "reset": "cycle",
+  "speed": 1,
+  "delayMs": 120
+ },
+ "frameSize": [
+  320,
+  192
+ ],
+ "pivot": [
+  160,
+  144
+ ],
+ "previewFrame": 5,
+ "image": "Individual_PNG/005_Retractable_Spike_Corridor.png",
+ "sheet": "Spritesheets/005_Retractable_Spike_Corridor.png",
+ "frames": [
+  {
+   "index": 0,
+   "phase": "idle",
+   "ms": 130,
+   "png": "Animation_Frames/005_Retractable_Spike_Corridor/00.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 38,
+     "y": 85,
+     "w": 44,
+     "h": 48
+    },
+    {
+     "kind": "danger",
+     "x": 238,
+     "y": 85,
+     "w": 44,
+     "h": 48
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "phase": "warning",
+   "ms": 130,
+   "png": "Animation_Frames/005_Retractable_Spike_Corridor/01.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 38,
+     "y": 92,
+     "w": 44,
+     "h": 42
+    },
+    {
+     "kind": "danger",
+     "x": 238,
+     "y": 92,
+     "w": 44,
+     "h": 42
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "phase": "activation",
+   "ms": 130,
+   "png": "Animation_Frames/005_Retractable_Spike_Corridor/02.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 38,
+     "y": 112,
+     "w": 44,
+     "h": 26
+    },
+    {
+     "kind": "danger",
+     "x": 238,
+     "y": 112,
+     "w": 44,
+     "h": 26
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "phase": "movement",
+   "ms": 130,
+   "png": "Animation_Frames/005_Retractable_Spike_Corridor/03.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 38,
+     "y": 139,
+     "w": 44,
+     "h": 4
+    },
+    {
+     "kind": "danger",
+     "x": 238,
+     "y": 139,
+     "w": 44,
+     "h": 4
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "phase": "active",
+   "ms": 130,
+   "png": "Animation_Frames/005_Retractable_Spike_Corridor/04.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 138,
+     "y": 112,
+     "w": 44,
+     "h": 26
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "phase": "attack",
+   "ms": 130,
+   "png": "Animation_Frames/005_Retractable_Spike_Corridor/05.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 138,
+     "y": 92,
+     "w": 44,
+     "h": 42
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "phase": "attack",
+   "ms": 130,
+   "png": "Animation_Frames/005_Retractable_Spike_Corridor/06.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 138,
+     "y": 85,
+     "w": 44,
+     "h": 48
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "phase": "active",
+   "ms": 130,
+   "png": "Animation_Frames/005_Retractable_Spike_Corridor/07.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 138,
+     "y": 92,
+     "w": 44,
+     "h": 42
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "phase": "movement",
+   "ms": 130,
+   "png": "Animation_Frames/005_Retractable_Spike_Corridor/08.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 138,
+     "y": 112,
+     "w": 44,
+     "h": 26
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "phase": "deactivation",
+   "ms": 130,
+   "png": "Animation_Frames/005_Retractable_Spike_Corridor/09.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 138,
+     "y": 139,
+     "w": 44,
+     "h": 4
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "phase": "inactive",
+   "ms": 130,
+   "png": "Animation_Frames/005_Retractable_Spike_Corridor/10.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 38,
+     "y": 112,
+     "w": 44,
+     "h": 26
+    },
+    {
+     "kind": "danger",
+     "x": 238,
+     "y": 112,
+     "w": 44,
+     "h": 26
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "phase": "reset",
+   "ms": 130,
+   "png": "Animation_Frames/005_Retractable_Spike_Corridor/11.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 38,
+     "y": 92,
+     "w": 44,
+     "h": 42
+    },
+    {
+     "kind": "danger",
+     "x": 238,
+     "y": 92,
+     "w": 44,
+     "h": 42
+    }
+   ]
+  }
+ ]
+}

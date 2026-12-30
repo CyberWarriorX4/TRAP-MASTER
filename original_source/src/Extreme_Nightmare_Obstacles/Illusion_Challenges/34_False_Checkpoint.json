@@ -1,0 +1,437 @@
+{
+ "id": 34,
+ "name": "False Checkpoint",
+ "category": "Illusion_Challenges",
+ "tier": "Insane",
+ "solution": "Jump over the banner or outrun its wake.",
+ "image": "Individual_PNG/34_False_Checkpoint.png",
+ "sheet": "Spritesheets/34_False_Checkpoint.png",
+ "frameSize": [
+  320,
+  192
+ ],
+ "previewFrame": 8,
+ "pivot": [
+  160,
+  144
+ ],
+ "activation": "flag contact",
+ "settings": {
+  "speed": 1,
+  "delayMs": 125,
+  "reset": "hold"
+ },
+ "frames": [
+  {
+   "index": 0,
+   "phase": "idle",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "flag",
+     "x": 78,
+     "y": 44,
+     "w": 20,
+     "h": 100
+    }
+   ],
+   "png": "Animation_Frames/34_False_Checkpoint/00.png"
+  },
+  {
+   "index": 1,
+   "phase": "activation",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "flag",
+     "x": 78,
+     "y": 44,
+     "w": 20,
+     "h": 100
+    }
+   ],
+   "png": "Animation_Frames/34_False_Checkpoint/01.png"
+  },
+  {
+   "index": 2,
+   "phase": "movement",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "flag",
+     "x": 78,
+     "y": 44,
+     "w": 20,
+     "h": 100
+    }
+   ],
+   "png": "Animation_Frames/34_False_Checkpoint/02.png"
+  },
+  {
+   "index": 3,
+   "phase": "movement",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "flag",
+     "x": 78,
+     "y": 44,
+     "w": 20,
+     "h": 100
+    }
+   ],
+   "png": "Animation_Frames/34_False_Checkpoint/03.png"
+  },
+  {
+   "index": 4,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "flag",
+     "x": 78,
+     "y": 44,
+     "w": 20,
+     "h": 100
+    }
+   ],
+   "png": "Animation_Frames/34_False_Checkpoint/04.png"
+  },
+  {
+   "index": 5,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "flag",
+     "x": 78,
+     "y": 44,
+     "w": 20,
+     "h": 100
+    },
+    {
+     "kind": "danger",
+     "x": 142,
+     "y": 108,
+     "w": 32,
+     "h": 36
+    },
+    {
+     "kind": "danger",
+     "x": 206,
+     "y": 108,
+     "w": 32,
+     "h": 36
+    },
+    {
+     "kind": "danger",
+     "x": 270,
+     "y": 108,
+     "w": 32,
+     "h": 36
+    }
+   ],
+   "png": "Animation_Frames/34_False_Checkpoint/05.png"
+  },
+  {
+   "index": 6,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "flag",
+     "x": 78,
+     "y": 44,
+     "w": 20,
+     "h": 100
+    },
+    {
+     "kind": "danger",
+     "x": 142,
+     "y": 108,
+     "w": 32,
+     "h": 36
+    },
+    {
+     "kind": "danger",
+     "x": 206,
+     "y": 108,
+     "w": 32,
+     "h": 36
+    },
+    {
+     "kind": "danger",
+     "x": 270,
+     "y": 108,
+     "w": 32,
+     "h": 36
+    }
+   ],
+   "png": "Animation_Frames/34_False_Checkpoint/06.png"
+  },
+  {
+   "index": 7,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "flag",
+     "x": 78,
+     "y": 44,
+     "w": 20,
+     "h": 100
+    },
+    {
+     "kind": "danger",
+     "x": 142,
+     "y": 108,
+     "w": 32,
+     "h": 36
+    },
+    {
+     "kind": "danger",
+     "x": 206,
+     "y": 108,
+     "w": 32,
+     "h": 36
+    },
+    {
+     "kind": "danger",
+     "x": 270,
+     "y": 108,
+     "w": 32,
+     "h": 36
+    }
+   ],
+   "png": "Animation_Frames/34_False_Checkpoint/07.png"
+  },
+  {
+   "index": 8,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "flag",
+     "x": 78,
+     "y": 44,
+     "w": 20,
+     "h": 100
+    },
+    {
+     "kind": "danger",
+     "x": 142,
+     "y": 108,
+     "w": 32,
+     "h": 36
+    },
+    {
+     "kind": "danger",
+     "x": 206,
+     "y": 108,
+     "w": 32,
+     "h": 36
+    },
+    {
+     "kind": "danger",
+     "x": 270,
+     "y": 108,
+     "w": 32,
+     "h": 36
+    }
+   ],
+   "png": "Animation_Frames/34_False_Checkpoint/08.png"
+  },
+  {
+   "index": 9,
+   "phase": "inactive",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "flag",
+     "x": 78,
+     "y": 44,
+     "w": 20,
+     "h": 100
+    },
+    {
+     "kind": "danger",
+     "x": 142,
+     "y": 108,
+     "w": 32,
+     "h": 36
+    },
+    {
+     "kind": "danger",
+     "x": 206,
+     "y": 108,
+     "w": 32,
+     "h": 36
+    },
+    {
+     "kind": "danger",
+     "x": 270,
+     "y": 108,
+     "w": 32,
+     "h": 36
+    }
+   ],
+   "png": "Animation_Frames/34_False_Checkpoint/09.png"
+  },
+  {
+   "index": 10,
+   "phase": "inactive",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "flag",
+     "x": 78,
+     "y": 44,
+     "w": 20,
+     "h": 100
+    },
+    {
+     "kind": "danger",
+     "x": 142,
+     "y": 108,
+     "w": 32,
+     "h": 36
+    },
+    {
+     "kind": "danger",
+     "x": 206,
+     "y": 108,
+     "w": 32,
+     "h": 36
+    },
+    {
+     "kind": "danger",
+     "x": 270,
+     "y": 108,
+     "w": 32,
+     "h": 36
+    }
+   ],
+   "png": "Animation_Frames/34_False_Checkpoint/10.png"
+  },
+  {
+   "index": 11,
+   "phase": "reset",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "flag",
+     "x": 78,
+     "y": 44,
+     "w": 20,
+     "h": 100
+    },
+    {
+     "kind": "danger",
+     "x": 142,
+     "y": 108,
+     "w": 32,
+     "h": 36
+    },
+    {
+     "kind": "danger",
+     "x": 206,
+     "y": 108,
+     "w": 32,
+     "h": 36
+    },
+    {
+     "kind": "danger",
+     "x": 270,
+     "y": 108,
+     "w": 32,
+     "h": 36
+    }
+   ],
+   "png": "Animation_Frames/34_False_Checkpoint/11.png"
+  }
+ ]
+}

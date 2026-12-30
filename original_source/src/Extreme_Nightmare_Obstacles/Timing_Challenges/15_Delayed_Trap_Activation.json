@@ -1,0 +1,290 @@
+{
+ "id": 15,
+ "name": "Delayed Trap Activation",
+ "category": "Timing_Challenges",
+ "tier": "Extreme",
+ "solution": "Move away from each pressure seal.",
+ "image": "Individual_PNG/15_Delayed_Trap_Activation.png",
+ "sheet": "Spritesheets/15_Delayed_Trap_Activation.png",
+ "frameSize": [
+  320,
+  192
+ ],
+ "previewFrame": 7,
+ "pivot": [
+  160,
+  144
+ ],
+ "activation": "approach within 232 px of centre",
+ "settings": {
+  "speed": 1,
+  "delayMs": 160,
+  "reset": "cycle"
+ },
+ "frames": [
+  {
+   "index": 0,
+   "phase": "idle",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    }
+   ],
+   "png": "Animation_Frames/15_Delayed_Trap_Activation/00.png"
+  },
+  {
+   "index": 1,
+   "phase": "activation",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    }
+   ],
+   "png": "Animation_Frames/15_Delayed_Trap_Activation/01.png"
+  },
+  {
+   "index": 2,
+   "phase": "movement",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    }
+   ],
+   "png": "Animation_Frames/15_Delayed_Trap_Activation/02.png"
+  },
+  {
+   "index": 3,
+   "phase": "movement",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    }
+   ],
+   "png": "Animation_Frames/15_Delayed_Trap_Activation/03.png"
+  },
+  {
+   "index": 4,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    }
+   ],
+   "png": "Animation_Frames/15_Delayed_Trap_Activation/04.png"
+  },
+  {
+   "index": 5,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 34,
+     "y": 72,
+     "w": 52,
+     "h": 72
+    }
+   ],
+   "png": "Animation_Frames/15_Delayed_Trap_Activation/05.png"
+  },
+  {
+   "index": 6,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 34,
+     "y": 72,
+     "w": 52,
+     "h": 72
+    },
+    {
+     "kind": "danger",
+     "x": 134,
+     "y": 72,
+     "w": 52,
+     "h": 72
+    }
+   ],
+   "png": "Animation_Frames/15_Delayed_Trap_Activation/06.png"
+  },
+  {
+   "index": 7,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 34,
+     "y": 72,
+     "w": 52,
+     "h": 72
+    },
+    {
+     "kind": "danger",
+     "x": 134,
+     "y": 72,
+     "w": 52,
+     "h": 72
+    },
+    {
+     "kind": "danger",
+     "x": 234,
+     "y": 72,
+     "w": 52,
+     "h": 72
+    }
+   ],
+   "png": "Animation_Frames/15_Delayed_Trap_Activation/07.png"
+  },
+  {
+   "index": 8,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 34,
+     "y": 72,
+     "w": 52,
+     "h": 72
+    },
+    {
+     "kind": "danger",
+     "x": 134,
+     "y": 72,
+     "w": 52,
+     "h": 72
+    },
+    {
+     "kind": "danger",
+     "x": 234,
+     "y": 72,
+     "w": 52,
+     "h": 72
+    }
+   ],
+   "png": "Animation_Frames/15_Delayed_Trap_Activation/08.png"
+  },
+  {
+   "index": 9,
+   "phase": "inactive",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 134,
+     "y": 72,
+     "w": 52,
+     "h": 72
+    },
+    {
+     "kind": "danger",
+     "x": 234,
+     "y": 72,
+     "w": 52,
+     "h": 72
+    }
+   ],
+   "png": "Animation_Frames/15_Delayed_Trap_Activation/09.png"
+  },
+  {
+   "index": 10,
+   "phase": "inactive",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 234,
+     "y": 72,
+     "w": 52,
+     "h": 72
+    }
+   ],
+   "png": "Animation_Frames/15_Delayed_Trap_Activation/10.png"
+  },
+  {
+   "index": 11,
+   "phase": "reset",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    }
+   ],
+   "png": "Animation_Frames/15_Delayed_Trap_Activation/11.png"
+  }
+ ]
+}

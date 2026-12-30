@@ -1,0 +1,879 @@
+{
+ "id": 64,
+ "gameID": 214,
+ "name": "Poison Gas Corridor",
+ "tier": "Insane",
+ "category": "07_Elemental",
+ "solution": "Leap over the poison vents.",
+ "activation": "approach",
+ "settings": {
+  "reset": "cycle",
+  "speed": 1,
+  "delayMs": 120
+ },
+ "frameSize": [
+  320,
+  192
+ ],
+ "pivot": [
+  160,
+  144
+ ],
+ "previewFrame": 5,
+ "image": "Individual_PNG/064_Poison_Gas_Corridor.png",
+ "sheet": "Spritesheets/064_Poison_Gas_Corridor.png",
+ "frames": [
+  {
+   "index": 0,
+   "phase": "idle",
+   "ms": 112,
+   "png": "Animation_Frames/064_Poison_Gas_Corridor/00.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 80,
+     "y": 120,
+     "w": 16,
+     "h": 16
+    },
+    {
+     "kind": "danger",
+     "x": 93,
+     "y": 96,
+     "w": 16,
+     "h": 16
+    },
+    {
+     "kind": "danger",
+     "x": 95,
+     "y": 72,
+     "w": 16,
+     "h": 16
+    },
+    {
+     "kind": "danger",
+     "x": 82,
+     "y": 48,
+     "w": 16,
+     "h": 16
+    },
+    {
+     "kind": "danger",
+     "x": 220,
+     "y": 80,
+     "w": 16,
+     "h": 16
+    },
+    {
+     "kind": "danger",
+     "x": 233,
+     "y": 56,
+     "w": 16,
+     "h": 16
+    },
+    {
+     "kind": "danger",
+     "x": 235,
+     "y": 32,
+     "w": 16,
+     "h": 16
+    },
+    {
+     "kind": "danger",
+     "x": 222,
+     "y": 104,
+     "w": 16,
+     "h": 16
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "phase": "warning",
+   "ms": 112,
+   "png": "Animation_Frames/064_Poison_Gas_Corridor/01.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 88,
+     "y": 112,
+     "w": 16,
+     "h": 16
+    },
+    {
+     "kind": "danger",
+     "x": 96,
+     "y": 88,
+     "w": 16,
+     "h": 16
+    },
+    {
+     "kind": "danger",
+     "x": 89,
+     "y": 64,
+     "w": 16,
+     "h": 16
+    },
+    {
+     "kind": "danger",
+     "x": 74,
+     "y": 40,
+     "w": 16,
+     "h": 16
+    },
+    {
+     "kind": "danger",
+     "x": 228,
+     "y": 72,
+     "w": 16,
+     "h": 16
+    },
+    {
+     "kind": "danger",
+     "x": 236,
+     "y": 48,
+     "w": 16,
+     "h": 16
+    },
+    {
+     "kind": "danger",
+     "x": 229,
+     "y": 120,
+     "w": 16,
+     "h": 16
+    },
+    {
+     "kind": "danger",
+     "x": 214,
+     "y": 96,
+     "w": 16,
+     "h": 16
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "phase": "activation",
+   "ms": 112,
+   "png": "Animation_Frames/064_Poison_Gas_Corridor/02.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 94,
+     "y": 104,
+     "w": 16,
+     "h": 16
+    },
+    {
+     "kind": "danger",
+     "x": 94,
+     "y": 80,
+     "w": 16,
+     "h": 16
+    },
+    {
+     "kind": "danger",
+     "x": 82,
+     "y": 56,
+     "w": 16,
+     "h": 16
+    },
+    {
+     "kind": "danger",
+     "x": 67,
+     "y": 32,
+     "w": 16,
+     "h": 16
+    },
+    {
+     "kind": "danger",
+     "x": 234,
+     "y": 64,
+     "w": 16,
+     "h": 16
+    },
+    {
+     "kind": "danger",
+     "x": 234,
+     "y": 40,
+     "w": 16,
+     "h": 16
+    },
+    {
+     "kind": "danger",
+     "x": 222,
+     "y": 112,
+     "w": 16,
+     "h": 16
+    },
+    {
+     "kind": "danger",
+     "x": 207,
+     "y": 88,
+     "w": 16,
+     "h": 16
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "phase": "movement",
+   "ms": 112,
+   "png": "Animation_Frames/064_Poison_Gas_Corridor/03.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 96,
+     "y": 96,
+     "w": 16,
+     "h": 16
+    },
+    {
+     "kind": "danger",
+     "x": 89,
+     "y": 72,
+     "w": 16,
+     "h": 16
+    },
+    {
+     "kind": "danger",
+     "x": 73,
+     "y": 48,
+     "w": 16,
+     "h": 16
+    },
+    {
+     "kind": "danger",
+     "x": 64,
+     "y": 120,
+     "w": 16,
+     "h": 16
+    },
+    {
+     "kind": "danger",
+     "x": 236,
+     "y": 56,
+     "w": 16,
+     "h": 16
+    },
+    {
+     "kind": "danger",
+     "x": 229,
+     "y": 32,
+     "w": 16,
+     "h": 16
+    },
+    {
+     "kind": "danger",
+     "x": 213,
+     "y": 104,
+     "w": 16,
+     "h": 16
+    },
+    {
+     "kind": "danger",
+     "x": 204,
+     "y": 80,
+     "w": 16,
+     "h": 16
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "phase": "active",
+   "ms": 112,
+   "png": "Animation_Frames/064_Poison_Gas_Corridor/04.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 94,
+     "y": 88,
+     "w": 16,
+     "h": 16
+    },
+    {
+     "kind": "danger",
+     "x": 81,
+     "y": 64,
+     "w": 16,
+     "h": 16
+    },
+    {
+     "kind": "danger",
+     "x": 67,
+     "y": 40,
+     "w": 16,
+     "h": 16
+    },
+    {
+     "kind": "danger",
+     "x": 65,
+     "y": 112,
+     "w": 16,
+     "h": 16
+    },
+    {
+     "kind": "danger",
+     "x": 234,
+     "y": 48,
+     "w": 16,
+     "h": 16
+    },
+    {
+     "kind": "danger",
+     "x": 221,
+     "y": 120,
+     "w": 16,
+     "h": 16
+    },
+    {
+     "kind": "danger",
+     "x": 207,
+     "y": 96,
+     "w": 16,
+     "h": 16
+    },
+    {
+     "kind": "danger",
+     "x": 205,
+     "y": 72,
+     "w": 16,
+     "h": 16
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "phase": "attack",
+   "ms": 112,
+   "png": "Animation_Frames/064_Poison_Gas_Corridor/05.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 88,
+     "y": 80,
+     "w": 16,
+     "h": 16
+    },
+    {
+     "kind": "danger",
+     "x": 73,
+     "y": 56,
+     "w": 16,
+     "h": 16
+    },
+    {
+     "kind": "danger",
+     "x": 64,
+     "y": 32,
+     "w": 16,
+     "h": 16
+    },
+    {
+     "kind": "danger",
+     "x": 70,
+     "y": 104,
+     "w": 16,
+     "h": 16
+    },
+    {
+     "kind": "danger",
+     "x": 228,
+     "y": 40,
+     "w": 16,
+     "h": 16
+    },
+    {
+     "kind": "danger",
+     "x": 213,
+     "y": 112,
+     "w": 16,
+     "h": 16
+    },
+    {
+     "kind": "danger",
+     "x": 204,
+     "y": 88,
+     "w": 16,
+     "h": 16
+    },
+    {
+     "kind": "danger",
+     "x": 210,
+     "y": 64,
+     "w": 16,
+     "h": 16
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "phase": "attack",
+   "ms": 112,
+   "png": "Animation_Frames/064_Poison_Gas_Corridor/06.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 80,
+     "y": 72,
+     "w": 16,
+     "h": 16
+    },
+    {
+     "kind": "danger",
+     "x": 67,
+     "y": 48,
+     "w": 16,
+     "h": 16
+    },
+    {
+     "kind": "danger",
+     "x": 65,
+     "y": 120,
+     "w": 16,
+     "h": 16
+    },
+    {
+     "kind": "danger",
+     "x": 78,
+     "y": 96,
+     "w": 16,
+     "h": 16
+    },
+    {
+     "kind": "danger",
+     "x": 220,
+     "y": 32,
+     "w": 16,
+     "h": 16
+    },
+    {
+     "kind": "danger",
+     "x": 207,
+     "y": 104,
+     "w": 16,
+     "h": 16
+    },
+    {
+     "kind": "danger",
+     "x": 205,
+     "y": 80,
+     "w": 16,
+     "h": 16
+    },
+    {
+     "kind": "danger",
+     "x": 218,
+     "y": 56,
+     "w": 16,
+     "h": 16
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "phase": "active",
+   "ms": 112,
+   "png": "Animation_Frames/064_Poison_Gas_Corridor/07.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 72,
+     "y": 64,
+     "w": 16,
+     "h": 16
+    },
+    {
+     "kind": "danger",
+     "x": 64,
+     "y": 40,
+     "w": 16,
+     "h": 16
+    },
+    {
+     "kind": "danger",
+     "x": 71,
+     "y": 112,
+     "w": 16,
+     "h": 16
+    },
+    {
+     "kind": "danger",
+     "x": 86,
+     "y": 88,
+     "w": 16,
+     "h": 16
+    },
+    {
+     "kind": "danger",
+     "x": 212,
+     "y": 120,
+     "w": 16,
+     "h": 16
+    },
+    {
+     "kind": "danger",
+     "x": 204,
+     "y": 96,
+     "w": 16,
+     "h": 16
+    },
+    {
+     "kind": "danger",
+     "x": 211,
+     "y": 72,
+     "w": 16,
+     "h": 16
+    },
+    {
+     "kind": "danger",
+     "x": 226,
+     "y": 48,
+     "w": 16,
+     "h": 16
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "phase": "movement",
+   "ms": 112,
+   "png": "Animation_Frames/064_Poison_Gas_Corridor/08.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 66,
+     "y": 56,
+     "w": 16,
+     "h": 16
+    },
+    {
+     "kind": "danger",
+     "x": 66,
+     "y": 32,
+     "w": 16,
+     "h": 16
+    },
+    {
+     "kind": "danger",
+     "x": 78,
+     "y": 104,
+     "w": 16,
+     "h": 16
+    },
+    {
+     "kind": "danger",
+     "x": 93,
+     "y": 80,
+     "w": 16,
+     "h": 16
+    },
+    {
+     "kind": "danger",
+     "x": 206,
+     "y": 112,
+     "w": 16,
+     "h": 16
+    },
+    {
+     "kind": "danger",
+     "x": 206,
+     "y": 88,
+     "w": 16,
+     "h": 16
+    },
+    {
+     "kind": "danger",
+     "x": 218,
+     "y": 64,
+     "w": 16,
+     "h": 16
+    },
+    {
+     "kind": "danger",
+     "x": 233,
+     "y": 40,
+     "w": 16,
+     "h": 16
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "phase": "deactivation",
+   "ms": 112,
+   "png": "Animation_Frames/064_Poison_Gas_Corridor/09.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 64,
+     "y": 48,
+     "w": 16,
+     "h": 16
+    },
+    {
+     "kind": "danger",
+     "x": 71,
+     "y": 120,
+     "w": 16,
+     "h": 16
+    },
+    {
+     "kind": "danger",
+     "x": 87,
+     "y": 96,
+     "w": 16,
+     "h": 16
+    },
+    {
+     "kind": "danger",
+     "x": 96,
+     "y": 72,
+     "w": 16,
+     "h": 16
+    },
+    {
+     "kind": "danger",
+     "x": 204,
+     "y": 104,
+     "w": 16,
+     "h": 16
+    },
+    {
+     "kind": "danger",
+     "x": 211,
+     "y": 80,
+     "w": 16,
+     "h": 16
+    },
+    {
+     "kind": "danger",
+     "x": 227,
+     "y": 56,
+     "w": 16,
+     "h": 16
+    },
+    {
+     "kind": "danger",
+     "x": 236,
+     "y": 32,
+     "w": 16,
+     "h": 16
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "phase": "inactive",
+   "ms": 112,
+   "png": "Animation_Frames/064_Poison_Gas_Corridor/10.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 66,
+     "y": 40,
+     "w": 16,
+     "h": 16
+    },
+    {
+     "kind": "danger",
+     "x": 79,
+     "y": 112,
+     "w": 16,
+     "h": 16
+    },
+    {
+     "kind": "danger",
+     "x": 93,
+     "y": 88,
+     "w": 16,
+     "h": 16
+    },
+    {
+     "kind": "danger",
+     "x": 95,
+     "y": 64,
+     "w": 16,
+     "h": 16
+    },
+    {
+     "kind": "danger",
+     "x": 206,
+     "y": 96,
+     "w": 16,
+     "h": 16
+    },
+    {
+     "kind": "danger",
+     "x": 219,
+     "y": 72,
+     "w": 16,
+     "h": 16
+    },
+    {
+     "kind": "danger",
+     "x": 233,
+     "y": 48,
+     "w": 16,
+     "h": 16
+    },
+    {
+     "kind": "danger",
+     "x": 235,
+     "y": 120,
+     "w": 16,
+     "h": 16
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "phase": "reset",
+   "ms": 112,
+   "png": "Animation_Frames/064_Poison_Gas_Corridor/11.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 72,
+     "y": 32,
+     "w": 16,
+     "h": 16
+    },
+    {
+     "kind": "danger",
+     "x": 87,
+     "y": 104,
+     "w": 16,
+     "h": 16
+    },
+    {
+     "kind": "danger",
+     "x": 96,
+     "y": 80,
+     "w": 16,
+     "h": 16
+    },
+    {
+     "kind": "danger",
+     "x": 90,
+     "y": 56,
+     "w": 16,
+     "h": 16
+    },
+    {
+     "kind": "danger",
+     "x": 212,
+     "y": 88,
+     "w": 16,
+     "h": 16
+    },
+    {
+     "kind": "danger",
+     "x": 227,
+     "y": 64,
+     "w": 16,
+     "h": 16
+    },
+    {
+     "kind": "danger",
+     "x": 236,
+     "y": 40,
+     "w": 16,
+     "h": 16
+    },
+    {
+     "kind": "danger",
+     "x": 230,
+     "y": 112,
+     "w": 16,
+     "h": 16
+    }
+   ]
+  }
+ ]
+}

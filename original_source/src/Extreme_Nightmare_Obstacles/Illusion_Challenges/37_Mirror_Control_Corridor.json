@@ -1,0 +1,374 @@
+{
+ "id": 37,
+ "name": "Mirror Control Corridor",
+ "category": "Illusion_Challenges",
+ "tier": "Insane",
+ "solution": "Swap direction between the mirrors.",
+ "image": "Individual_PNG/37_Mirror_Control_Corridor.png",
+ "sheet": "Spritesheets/37_Mirror_Control_Corridor.png",
+ "frameSize": [
+  320,
+  192
+ ],
+ "previewFrame": 4,
+ "pivot": [
+  160,
+  144
+ ],
+ "activation": "approach within 232 px of centre",
+ "settings": {
+  "speed": 1,
+  "delayMs": 90,
+  "reset": "cycle"
+ },
+ "frames": [
+  {
+   "index": 0,
+   "phase": "idle",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "mirror",
+     "x": 52,
+     "y": 0,
+     "w": 216,
+     "h": 160
+    },
+    {
+     "kind": "danger",
+     "x": 142,
+     "y": 116,
+     "w": 36,
+     "h": 28
+    }
+   ],
+   "png": "Animation_Frames/37_Mirror_Control_Corridor/00.png"
+  },
+  {
+   "index": 1,
+   "phase": "activation",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "mirror",
+     "x": 52,
+     "y": 0,
+     "w": 216,
+     "h": 160
+    },
+    {
+     "kind": "danger",
+     "x": 142,
+     "y": 116,
+     "w": 36,
+     "h": 28
+    }
+   ],
+   "png": "Animation_Frames/37_Mirror_Control_Corridor/01.png"
+  },
+  {
+   "index": 2,
+   "phase": "movement",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "mirror",
+     "x": 52,
+     "y": 0,
+     "w": 216,
+     "h": 160
+    },
+    {
+     "kind": "danger",
+     "x": 142,
+     "y": 116,
+     "w": 36,
+     "h": 28
+    }
+   ],
+   "png": "Animation_Frames/37_Mirror_Control_Corridor/02.png"
+  },
+  {
+   "index": 3,
+   "phase": "movement",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "mirror",
+     "x": 52,
+     "y": 0,
+     "w": 216,
+     "h": 160
+    },
+    {
+     "kind": "danger",
+     "x": 142,
+     "y": 116,
+     "w": 36,
+     "h": 28
+    }
+   ],
+   "png": "Animation_Frames/37_Mirror_Control_Corridor/03.png"
+  },
+  {
+   "index": 4,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "mirror",
+     "x": 52,
+     "y": 0,
+     "w": 216,
+     "h": 160
+    },
+    {
+     "kind": "danger",
+     "x": 142,
+     "y": 116,
+     "w": 36,
+     "h": 28
+    }
+   ],
+   "png": "Animation_Frames/37_Mirror_Control_Corridor/04.png"
+  },
+  {
+   "index": 5,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "mirror",
+     "x": 52,
+     "y": 0,
+     "w": 216,
+     "h": 160
+    },
+    {
+     "kind": "danger",
+     "x": 142,
+     "y": 116,
+     "w": 36,
+     "h": 28
+    }
+   ],
+   "png": "Animation_Frames/37_Mirror_Control_Corridor/05.png"
+  },
+  {
+   "index": 6,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "mirror",
+     "x": 52,
+     "y": 0,
+     "w": 216,
+     "h": 160
+    },
+    {
+     "kind": "danger",
+     "x": 142,
+     "y": 116,
+     "w": 36,
+     "h": 28
+    }
+   ],
+   "png": "Animation_Frames/37_Mirror_Control_Corridor/06.png"
+  },
+  {
+   "index": 7,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "mirror",
+     "x": 52,
+     "y": 0,
+     "w": 216,
+     "h": 160
+    },
+    {
+     "kind": "danger",
+     "x": 142,
+     "y": 116,
+     "w": 36,
+     "h": 28
+    }
+   ],
+   "png": "Animation_Frames/37_Mirror_Control_Corridor/07.png"
+  },
+  {
+   "index": 8,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "mirror",
+     "x": 52,
+     "y": 0,
+     "w": 216,
+     "h": 160
+    },
+    {
+     "kind": "danger",
+     "x": 142,
+     "y": 116,
+     "w": 36,
+     "h": 28
+    }
+   ],
+   "png": "Animation_Frames/37_Mirror_Control_Corridor/08.png"
+  },
+  {
+   "index": 9,
+   "phase": "inactive",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "mirror",
+     "x": 52,
+     "y": 0,
+     "w": 216,
+     "h": 160
+    },
+    {
+     "kind": "danger",
+     "x": 142,
+     "y": 116,
+     "w": 36,
+     "h": 28
+    }
+   ],
+   "png": "Animation_Frames/37_Mirror_Control_Corridor/09.png"
+  },
+  {
+   "index": 10,
+   "phase": "inactive",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "mirror",
+     "x": 52,
+     "y": 0,
+     "w": 216,
+     "h": 160
+    },
+    {
+     "kind": "danger",
+     "x": 142,
+     "y": 116,
+     "w": 36,
+     "h": 28
+    }
+   ],
+   "png": "Animation_Frames/37_Mirror_Control_Corridor/10.png"
+  },
+  {
+   "index": 11,
+   "phase": "reset",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "mirror",
+     "x": 52,
+     "y": 0,
+     "w": 216,
+     "h": 160
+    },
+    {
+     "kind": "danger",
+     "x": 142,
+     "y": 116,
+     "w": 36,
+     "h": 28
+    }
+   ],
+   "png": "Animation_Frames/37_Mirror_Control_Corridor/11.png"
+  }
+ ]
+}

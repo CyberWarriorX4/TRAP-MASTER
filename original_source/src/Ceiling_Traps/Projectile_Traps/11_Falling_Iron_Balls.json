@@ -1,0 +1,143 @@
+{
+ "id": 11,
+ "name": "Falling Iron Balls",
+ "image": "Projectile_Traps/11_Falling_Iron_Balls.png",
+ "sheet": "Animation_Frames/11_Falling_Iron_Balls/11_Falling_Iron_Balls_sheet.png",
+ "previewFrame": 4,
+ "frameSize": [
+  128,
+  128
+ ],
+ "pivot": [
+  64,
+  0
+ ],
+ "frames": [
+  {
+   "index": 0,
+   "phase": "idle",
+   "ms": 100,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "circle",
+     "x": 42,
+     "y": 44,
+     "r": 16
+    },
+    {
+     "kind": "damage",
+     "shape": "circle",
+     "x": 86,
+     "y": 65,
+     "r": 16
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "phase": "activation",
+   "ms": 100,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "circle",
+     "x": 42,
+     "y": 48,
+     "r": 16
+    },
+    {
+     "kind": "damage",
+     "shape": "circle",
+     "x": 86,
+     "y": 85,
+     "r": 16
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "phase": "movement",
+   "ms": 100,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "circle",
+     "x": 42,
+     "y": 65,
+     "r": 16
+    },
+    {
+     "kind": "damage",
+     "shape": "circle",
+     "x": 86,
+     "y": 100,
+     "r": 16
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "phase": "attack",
+   "ms": 100,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "circle",
+     "x": 42,
+     "y": 85,
+     "r": 16
+    },
+    {
+     "kind": "damage",
+     "shape": "circle",
+     "x": 86,
+     "y": 69,
+     "r": 16
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "phase": "retraction",
+   "ms": 100,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "circle",
+     "x": 42,
+     "y": 100,
+     "r": 16
+    },
+    {
+     "kind": "damage",
+     "shape": "circle",
+     "x": 86,
+     "y": 44,
+     "r": 16
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "phase": "deactivation",
+   "ms": 100,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "circle",
+     "x": 42,
+     "y": 69,
+     "r": 16
+    },
+    {
+     "kind": "damage",
+     "shape": "circle",
+     "x": 86,
+     "y": 48,
+     "r": 16
+    }
+   ]
+  }
+ ]
+}

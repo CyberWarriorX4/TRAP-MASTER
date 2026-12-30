@@ -1,0 +1,291 @@
+{
+ "id": 36,
+ "gameID": 186,
+ "name": "Platforms That Move Vertically",
+ "tier": "Extreme",
+ "category": "04_Moving_Platforms",
+ "solution": "Jump from the peak.",
+ "activation": "approach",
+ "settings": {
+  "reset": "cycle",
+  "speed": 1,
+  "delayMs": 120
+ },
+ "frameSize": [
+  320,
+  192
+ ],
+ "pivot": [
+  160,
+  144
+ ],
+ "previewFrame": 5,
+ "image": "Individual_PNG/036_Platforms_That_Move_Vertically.png",
+ "sheet": "Spritesheets/036_Platforms_That_Move_Vertically.png",
+ "frames": [
+  {
+   "index": 0,
+   "phase": "idle",
+   "ms": 124,
+   "png": "Animation_Frames/036_Platforms_That_Move_Vertically/00.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 58,
+     "y": 100,
+     "w": 54,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 210,
+     "y": 156,
+     "w": 54,
+     "h": 18
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "phase": "warning",
+   "ms": 124,
+   "png": "Animation_Frames/036_Platforms_That_Move_Vertically/01.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 58,
+     "y": 112,
+     "w": 54,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 210,
+     "y": 162,
+     "w": 54,
+     "h": 18
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "phase": "activation",
+   "ms": 124,
+   "png": "Animation_Frames/036_Platforms_That_Move_Vertically/02.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 58,
+     "y": 130,
+     "w": 54,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 210,
+     "y": 158,
+     "w": 54,
+     "h": 18
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "phase": "movement",
+   "ms": 124,
+   "png": "Animation_Frames/036_Platforms_That_Move_Vertically/03.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 58,
+     "y": 146,
+     "w": 54,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 210,
+     "y": 146,
+     "w": 54,
+     "h": 18
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "phase": "active",
+   "ms": 124,
+   "png": "Animation_Frames/036_Platforms_That_Move_Vertically/04.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 58,
+     "y": 158,
+     "w": 54,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 210,
+     "y": 130,
+     "w": 54,
+     "h": 18
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "phase": "attack",
+   "ms": 124,
+   "png": "Animation_Frames/036_Platforms_That_Move_Vertically/05.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 58,
+     "y": 162,
+     "w": 54,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 210,
+     "y": 112,
+     "w": 54,
+     "h": 18
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "phase": "attack",
+   "ms": 124,
+   "png": "Animation_Frames/036_Platforms_That_Move_Vertically/06.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 58,
+     "y": 156,
+     "w": 54,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 210,
+     "y": 100,
+     "w": 54,
+     "h": 18
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "phase": "active",
+   "ms": 124,
+   "png": "Animation_Frames/036_Platforms_That_Move_Vertically/07.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 58,
+     "y": 144,
+     "w": 54,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 210,
+     "y": 94,
+     "w": 54,
+     "h": 18
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "phase": "movement",
+   "ms": 124,
+   "png": "Animation_Frames/036_Platforms_That_Move_Vertically/08.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 58,
+     "y": 126,
+     "w": 54,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 210,
+     "y": 98,
+     "w": 54,
+     "h": 18
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "phase": "deactivation",
+   "ms": 124,
+   "png": "Animation_Frames/036_Platforms_That_Move_Vertically/09.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 58,
+     "y": 110,
+     "w": 54,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 210,
+     "y": 110,
+     "w": 54,
+     "h": 18
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "phase": "inactive",
+   "ms": 124,
+   "png": "Animation_Frames/036_Platforms_That_Move_Vertically/10.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 58,
+     "y": 98,
+     "w": 54,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 210,
+     "y": 126,
+     "w": 54,
+     "h": 18
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "phase": "reset",
+   "ms": 124,
+   "png": "Animation_Frames/036_Platforms_That_Move_Vertically/11.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 58,
+     "y": 94,
+     "w": 54,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 210,
+     "y": 144,
+     "w": 54,
+     "h": 18
+    }
+   ]
+  }
+ ]
+}

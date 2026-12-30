@@ -1,0 +1,174 @@
+{
+ "id": 2,
+ "name": "Disappearing Landing",
+ "category": "Precision_Platforms",
+ "tier": "Very Hard",
+ "solution": "Jump again as soon as the landing lights.",
+ "image": "Individual_PNG/02_Disappearing_Landing.png",
+ "sheet": "Spritesheets/02_Disappearing_Landing.png",
+ "frameSize": [
+  320,
+  192
+ ],
+ "previewFrame": 4,
+ "pivot": [
+  160,
+  144
+ ],
+ "activation": "first landing",
+ "settings": {
+  "speed": 1,
+  "delayMs": 260,
+  "reset": "respawn"
+ },
+ "frames": [
+  {
+   "index": 0,
+   "phase": "idle",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "crumb",
+     "x": 124,
+     "y": 140,
+     "w": 72,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/02_Disappearing_Landing/00.png"
+  },
+  {
+   "index": 1,
+   "phase": "activation",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "crumb",
+     "x": 124,
+     "y": 140,
+     "w": 72,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/02_Disappearing_Landing/01.png"
+  },
+  {
+   "index": 2,
+   "phase": "movement",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "crumb",
+     "x": 124,
+     "y": 140,
+     "w": 72,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/02_Disappearing_Landing/02.png"
+  },
+  {
+   "index": 3,
+   "phase": "movement",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "crumb",
+     "x": 124,
+     "y": 140,
+     "w": 72,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/02_Disappearing_Landing/03.png"
+  },
+  {
+   "index": 4,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "crumb",
+     "x": 124,
+     "y": 140,
+     "w": 72,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/02_Disappearing_Landing/04.png"
+  },
+  {
+   "index": 5,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "crumb",
+     "x": 124,
+     "y": 140,
+     "w": 72,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/02_Disappearing_Landing/05.png"
+  },
+  {
+   "index": 6,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "crumb",
+     "x": 124,
+     "y": 140,
+     "w": 72,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/02_Disappearing_Landing/06.png"
+  },
+  {
+   "index": 7,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "crumb",
+     "x": 124,
+     "y": 140,
+     "w": 72,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/02_Disappearing_Landing/07.png"
+  },
+  {
+   "index": 8,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [],
+   "png": "Animation_Frames/02_Disappearing_Landing/08.png"
+  },
+  {
+   "index": 9,
+   "phase": "inactive",
+   "ms": 120,
+   "colliders": [],
+   "png": "Animation_Frames/02_Disappearing_Landing/09.png"
+  },
+  {
+   "index": 10,
+   "phase": "inactive",
+   "ms": 120,
+   "colliders": [],
+   "png": "Animation_Frames/02_Disappearing_Landing/10.png"
+  },
+  {
+   "index": 11,
+   "phase": "reset",
+   "ms": 120,
+   "colliders": [],
+   "png": "Animation_Frames/02_Disappearing_Landing/11.png"
+  }
+ ]
+}

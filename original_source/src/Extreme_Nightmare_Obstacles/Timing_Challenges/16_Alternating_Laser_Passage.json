@@ -1,0 +1,318 @@
+{
+ "id": 16,
+ "name": "Alternating Laser Passage",
+ "category": "Timing_Challenges",
+ "tier": "Extreme",
+ "solution": "Watch the floor sockets for the next beam.",
+ "image": "Individual_PNG/16_Alternating_Laser_Passage.png",
+ "sheet": "Spritesheets/16_Alternating_Laser_Passage.png",
+ "frameSize": [
+  320,
+  192
+ ],
+ "previewFrame": 4,
+ "pivot": [
+  160,
+  144
+ ],
+ "activation": "approach within 232 px of centre",
+ "settings": {
+  "speed": 1,
+  "delayMs": 195,
+  "reset": "cycle"
+ },
+ "frames": [
+  {
+   "index": 0,
+   "phase": "idle",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 38,
+     "y": 28,
+     "w": 14,
+     "h": 108
+    },
+    {
+     "kind": "danger",
+     "x": 270,
+     "y": 28,
+     "w": 14,
+     "h": 108
+    }
+   ],
+   "png": "Animation_Frames/16_Alternating_Laser_Passage/00.png"
+  },
+  {
+   "index": 1,
+   "phase": "activation",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 38,
+     "y": 28,
+     "w": 14,
+     "h": 108
+    }
+   ],
+   "png": "Animation_Frames/16_Alternating_Laser_Passage/01.png"
+  },
+  {
+   "index": 2,
+   "phase": "movement",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 38,
+     "y": 28,
+     "w": 14,
+     "h": 108
+    }
+   ],
+   "png": "Animation_Frames/16_Alternating_Laser_Passage/02.png"
+  },
+  {
+   "index": 3,
+   "phase": "movement",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 38,
+     "y": 28,
+     "w": 14,
+     "h": 108
+    },
+    {
+     "kind": "danger",
+     "x": 114,
+     "y": 28,
+     "w": 14,
+     "h": 108
+    }
+   ],
+   "png": "Animation_Frames/16_Alternating_Laser_Passage/03.png"
+  },
+  {
+   "index": 4,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 114,
+     "y": 28,
+     "w": 14,
+     "h": 108
+    }
+   ],
+   "png": "Animation_Frames/16_Alternating_Laser_Passage/04.png"
+  },
+  {
+   "index": 5,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 114,
+     "y": 28,
+     "w": 14,
+     "h": 108
+    }
+   ],
+   "png": "Animation_Frames/16_Alternating_Laser_Passage/05.png"
+  },
+  {
+   "index": 6,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 114,
+     "y": 28,
+     "w": 14,
+     "h": 108
+    },
+    {
+     "kind": "danger",
+     "x": 194,
+     "y": 28,
+     "w": 14,
+     "h": 108
+    }
+   ],
+   "png": "Animation_Frames/16_Alternating_Laser_Passage/06.png"
+  },
+  {
+   "index": 7,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 194,
+     "y": 28,
+     "w": 14,
+     "h": 108
+    }
+   ],
+   "png": "Animation_Frames/16_Alternating_Laser_Passage/07.png"
+  },
+  {
+   "index": 8,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 194,
+     "y": 28,
+     "w": 14,
+     "h": 108
+    }
+   ],
+   "png": "Animation_Frames/16_Alternating_Laser_Passage/08.png"
+  },
+  {
+   "index": 9,
+   "phase": "inactive",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 194,
+     "y": 28,
+     "w": 14,
+     "h": 108
+    },
+    {
+     "kind": "danger",
+     "x": 270,
+     "y": 28,
+     "w": 14,
+     "h": 108
+    }
+   ],
+   "png": "Animation_Frames/16_Alternating_Laser_Passage/09.png"
+  },
+  {
+   "index": 10,
+   "phase": "inactive",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 270,
+     "y": 28,
+     "w": 14,
+     "h": 108
+    }
+   ],
+   "png": "Animation_Frames/16_Alternating_Laser_Passage/10.png"
+  },
+  {
+   "index": 11,
+   "phase": "reset",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 270,
+     "y": 28,
+     "w": 14,
+     "h": 108
+    }
+   ],
+   "png": "Animation_Frames/16_Alternating_Laser_Passage/11.png"
+  }
+ ]
+}

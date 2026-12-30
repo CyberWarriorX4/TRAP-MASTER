@@ -1,0 +1,107 @@
+{
+ "id": 8,
+ "name": "Heavy Iron Crusher",
+ "image": "Mechanical_Traps/08_Heavy_Iron_Crusher.png",
+ "sheet": "Animation_Frames/08_Heavy_Iron_Crusher/08_Heavy_Iron_Crusher_sheet.png",
+ "previewFrame": 4,
+ "frameSize": [
+  128,
+  128
+ ],
+ "pivot": [
+  64,
+  0
+ ],
+ "frames": [
+  {
+   "index": 0,
+   "phase": "idle",
+   "ms": 100,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "rect",
+     "x": 29,
+     "y": 20,
+     "w": 70,
+     "h": 48
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "phase": "activation",
+   "ms": 100,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "rect",
+     "x": 29,
+     "y": 24,
+     "w": 70,
+     "h": 48
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "phase": "movement",
+   "ms": 100,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "rect",
+     "x": 29,
+     "y": 38,
+     "w": 70,
+     "h": 48
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "phase": "attack",
+   "ms": 100,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "rect",
+     "x": 29,
+     "y": 55,
+     "w": 70,
+     "h": 48
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "phase": "retraction",
+   "ms": 100,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "rect",
+     "x": 29,
+     "y": 68,
+     "w": 70,
+     "h": 48
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "phase": "deactivation",
+   "ms": 100,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "rect",
+     "x": 29,
+     "y": 41,
+     "w": 70,
+     "h": 48
+    }
+   ]
+  }
+ ]
+}

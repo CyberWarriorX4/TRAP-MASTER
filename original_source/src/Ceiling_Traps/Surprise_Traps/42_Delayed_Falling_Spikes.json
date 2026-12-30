@@ -1,0 +1,361 @@
+{
+ "id": 42,
+ "name": "Delayed Falling Spikes",
+ "image": "Surprise_Traps/42_Delayed_Falling_Spikes.png",
+ "sheet": "Animation_Frames/42_Delayed_Falling_Spikes/42_Delayed_Falling_Spikes_sheet.png",
+ "previewFrame": 7,
+ "frameSize": [
+  128,
+  128
+ ],
+ "pivot": [
+  64,
+  0
+ ],
+ "frames": [
+  {
+   "index": 0,
+   "phase": "idle",
+   "ms": 80,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "polygon",
+     "points": [
+      [
+       23,
+       36
+      ],
+      [
+       57,
+       36
+      ],
+      [
+       40,
+       68
+      ]
+     ]
+    },
+    {
+     "kind": "damage",
+     "shape": "polygon",
+     "points": [
+      [
+       71,
+       36
+      ],
+      [
+       105,
+       36
+      ],
+      [
+       88,
+       68
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "phase": "activation",
+   "ms": 80,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "polygon",
+     "points": [
+      [
+       23,
+       36
+      ],
+      [
+       57,
+       36
+      ],
+      [
+       40,
+       68
+      ]
+     ]
+    },
+    {
+     "kind": "damage",
+     "shape": "polygon",
+     "points": [
+      [
+       71,
+       36
+      ],
+      [
+       105,
+       36
+      ],
+      [
+       88,
+       68
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "phase": "movement",
+   "ms": 80,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "polygon",
+     "points": [
+      [
+       23,
+       36
+      ],
+      [
+       57,
+       36
+      ],
+      [
+       40,
+       68
+      ]
+     ]
+    },
+    {
+     "kind": "damage",
+     "shape": "polygon",
+     "points": [
+      [
+       71,
+       36
+      ],
+      [
+       105,
+       36
+      ],
+      [
+       88,
+       68
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "phase": "movement",
+   "ms": 80,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "polygon",
+     "points": [
+      [
+       23,
+       46
+      ],
+      [
+       57,
+       46
+      ],
+      [
+       40,
+       78
+      ]
+     ]
+    },
+    {
+     "kind": "damage",
+     "shape": "polygon",
+     "points": [
+      [
+       71,
+       36
+      ],
+      [
+       105,
+       36
+      ],
+      [
+       88,
+       68
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "phase": "attack",
+   "ms": 80,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "polygon",
+     "points": [
+      [
+       23,
+       57
+      ],
+      [
+       57,
+       57
+      ],
+      [
+       40,
+       89
+      ]
+     ]
+    },
+    {
+     "kind": "damage",
+     "shape": "polygon",
+     "points": [
+      [
+       71,
+       49
+      ],
+      [
+       105,
+       49
+      ],
+      [
+       88,
+       81
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "phase": "attack",
+   "ms": 80,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "polygon",
+     "points": [
+      [
+       23,
+       67
+      ],
+      [
+       57,
+       67
+      ],
+      [
+       40,
+       99
+      ]
+     ]
+    },
+    {
+     "kind": "damage",
+     "shape": "polygon",
+     "points": [
+      [
+       71,
+       62
+      ],
+      [
+       105,
+       62
+      ],
+      [
+       88,
+       94
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "phase": "retraction",
+   "ms": 80,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "polygon",
+     "points": [
+      [
+       23,
+       78
+      ],
+      [
+       57,
+       78
+      ],
+      [
+       40,
+       110
+      ]
+     ]
+    },
+    {
+     "kind": "damage",
+     "shape": "polygon",
+     "points": [
+      [
+       71,
+       75
+      ],
+      [
+       105,
+       75
+      ],
+      [
+       88,
+       107
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "phase": "deactivation",
+   "ms": 80,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "polygon",
+     "points": [
+      [
+       23,
+       88
+      ],
+      [
+       57,
+       88
+      ],
+      [
+       40,
+       120
+      ]
+     ]
+    },
+    {
+     "kind": "damage",
+     "shape": "polygon",
+     "points": [
+      [
+       71,
+       88
+      ],
+      [
+       105,
+       88
+      ],
+      [
+       88,
+       120
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

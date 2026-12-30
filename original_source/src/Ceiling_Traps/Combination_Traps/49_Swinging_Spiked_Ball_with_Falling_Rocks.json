@@ -1,0 +1,241 @@
+{
+ "id": 49,
+ "name": "Swinging Spiked Ball with Falling Rocks",
+ "image": "Combination_Traps/49_Swinging_Spiked_Ball_with_Falling_Rocks.png",
+ "sheet": "Animation_Frames/49_Swinging_Spiked_Ball_with_Falling_Rocks/49_Swinging_Spiked_Ball_with_Falling_Rocks_sheet.png",
+ "previewFrame": 1,
+ "frameSize": [
+  128,
+  128
+ ],
+ "pivot": [
+  64,
+  0
+ ],
+ "frames": [
+  {
+   "index": 0,
+   "phase": "idle",
+   "ms": 80,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "circle",
+     "x": 64,
+     "y": 86,
+     "r": 18
+    },
+    {
+     "kind": "damage",
+     "shape": "circle",
+     "x": 16,
+     "y": 28,
+     "r": 9
+    },
+    {
+     "kind": "damage",
+     "shape": "circle",
+     "x": 112,
+     "y": 84,
+     "r": 9
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "phase": "activation",
+   "ms": 80,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "circle",
+     "x": 90,
+     "y": 80,
+     "r": 18
+    },
+    {
+     "kind": "damage",
+     "shape": "circle",
+     "x": 16,
+     "y": 32,
+     "r": 9
+    },
+    {
+     "kind": "damage",
+     "shape": "circle",
+     "x": 112,
+     "y": 108,
+     "r": 9
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "phase": "movement",
+   "ms": 80,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "circle",
+     "x": 100,
+     "y": 74,
+     "r": 18
+    },
+    {
+     "kind": "damage",
+     "shape": "circle",
+     "x": 16,
+     "y": 41,
+     "r": 9
+    },
+    {
+     "kind": "damage",
+     "shape": "circle",
+     "x": 112,
+     "y": 88,
+     "r": 9
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "phase": "movement",
+   "ms": 80,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "circle",
+     "x": 90,
+     "y": 80,
+     "r": 18
+    },
+    {
+     "kind": "damage",
+     "shape": "circle",
+     "x": 16,
+     "y": 59,
+     "r": 9
+    },
+    {
+     "kind": "damage",
+     "shape": "circle",
+     "x": 112,
+     "y": 47,
+     "r": 9
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "phase": "attack",
+   "ms": 80,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "circle",
+     "x": 64,
+     "y": 86,
+     "r": 18
+    },
+    {
+     "kind": "damage",
+     "shape": "circle",
+     "x": 16,
+     "y": 84,
+     "r": 9
+    },
+    {
+     "kind": "damage",
+     "shape": "circle",
+     "x": 112,
+     "y": 28,
+     "r": 9
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "phase": "attack",
+   "ms": 80,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "circle",
+     "x": 38,
+     "y": 80,
+     "r": 18
+    },
+    {
+     "kind": "damage",
+     "shape": "circle",
+     "x": 16,
+     "y": 108,
+     "r": 9
+    },
+    {
+     "kind": "damage",
+     "shape": "circle",
+     "x": 112,
+     "y": 32,
+     "r": 9
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "phase": "retraction",
+   "ms": 80,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "circle",
+     "x": 28,
+     "y": 74,
+     "r": 18
+    },
+    {
+     "kind": "damage",
+     "shape": "circle",
+     "x": 16,
+     "y": 88,
+     "r": 9
+    },
+    {
+     "kind": "damage",
+     "shape": "circle",
+     "x": 112,
+     "y": 41,
+     "r": 9
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "phase": "deactivation",
+   "ms": 80,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "circle",
+     "x": 38,
+     "y": 80,
+     "r": 18
+    },
+    {
+     "kind": "damage",
+     "shape": "circle",
+     "x": 16,
+     "y": 47,
+     "r": 9
+    },
+    {
+     "kind": "damage",
+     "shape": "circle",
+     "x": 112,
+     "y": 59,
+     "r": 9
+    }
+   ]
+  }
+ ]
+}

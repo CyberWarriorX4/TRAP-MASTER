@@ -1,0 +1,339 @@
+{
+ "id": 41,
+ "name": "Perfect Timing Gauntlet",
+ "category": "Nightmare_Combinations",
+ "tier": "Nearly Impossible",
+ "solution": "Time the beam and land on the travelling ledge.",
+ "image": "Individual_PNG/41_Perfect_Timing_Gauntlet.png",
+ "sheet": "Spritesheets/41_Perfect_Timing_Gauntlet.png",
+ "frameSize": [
+  320,
+  192
+ ],
+ "previewFrame": 8,
+ "pivot": [
+  160,
+  144
+ ],
+ "activation": "approach within 232 px of centre",
+ "settings": {
+  "speed": 1,
+  "delayMs": 90,
+  "reset": "cycle"
+ },
+ "frames": [
+  {
+   "index": 0,
+   "phase": "idle",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 72,
+     "y": 128,
+     "w": 54,
+     "h": 18
+    },
+    {
+     "kind": "crumb",
+     "x": 212,
+     "y": 140,
+     "w": 62,
+     "h": 18
+    },
+    {
+     "kind": "danger",
+     "x": 162,
+     "y": 24,
+     "w": 14,
+     "h": 122
+    }
+   ],
+   "png": "Animation_Frames/41_Perfect_Timing_Gauntlet/00.png"
+  },
+  {
+   "index": 1,
+   "phase": "activation",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 88,
+     "y": 128,
+     "w": 54,
+     "h": 18
+    },
+    {
+     "kind": "crumb",
+     "x": 212,
+     "y": 140,
+     "w": 62,
+     "h": 18
+    },
+    {
+     "kind": "danger",
+     "x": 162,
+     "y": 24,
+     "w": 14,
+     "h": 122
+    }
+   ],
+   "png": "Animation_Frames/41_Perfect_Timing_Gauntlet/01.png"
+  },
+  {
+   "index": 2,
+   "phase": "movement",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 100,
+     "y": 128,
+     "w": 54,
+     "h": 18
+    },
+    {
+     "kind": "crumb",
+     "x": 212,
+     "y": 140,
+     "w": 62,
+     "h": 18
+    },
+    {
+     "kind": "danger",
+     "x": 162,
+     "y": 24,
+     "w": 14,
+     "h": 122
+    }
+   ],
+   "png": "Animation_Frames/41_Perfect_Timing_Gauntlet/02.png"
+  },
+  {
+   "index": 3,
+   "phase": "movement",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 104,
+     "y": 128,
+     "w": 54,
+     "h": 18
+    },
+    {
+     "kind": "crumb",
+     "x": 212,
+     "y": 140,
+     "w": 62,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/41_Perfect_Timing_Gauntlet/03.png"
+  },
+  {
+   "index": 4,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 100,
+     "y": 128,
+     "w": 54,
+     "h": 18
+    },
+    {
+     "kind": "crumb",
+     "x": 212,
+     "y": 140,
+     "w": 62,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/41_Perfect_Timing_Gauntlet/04.png"
+  },
+  {
+   "index": 5,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 88,
+     "y": 128,
+     "w": 54,
+     "h": 18
+    },
+    {
+     "kind": "crumb",
+     "x": 212,
+     "y": 140,
+     "w": 62,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/41_Perfect_Timing_Gauntlet/05.png"
+  },
+  {
+   "index": 6,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 72,
+     "y": 128,
+     "w": 54,
+     "h": 18
+    },
+    {
+     "kind": "crumb",
+     "x": 212,
+     "y": 140,
+     "w": 62,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/41_Perfect_Timing_Gauntlet/06.png"
+  },
+  {
+   "index": 7,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 56,
+     "y": 128,
+     "w": 54,
+     "h": 18
+    },
+    {
+     "kind": "crumb",
+     "x": 212,
+     "y": 140,
+     "w": 62,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/41_Perfect_Timing_Gauntlet/07.png"
+  },
+  {
+   "index": 8,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 44,
+     "y": 128,
+     "w": 54,
+     "h": 18
+    },
+    {
+     "kind": "crumb",
+     "x": 212,
+     "y": 140,
+     "w": 62,
+     "h": 18
+    },
+    {
+     "kind": "danger",
+     "x": 162,
+     "y": 24,
+     "w": 14,
+     "h": 122
+    }
+   ],
+   "png": "Animation_Frames/41_Perfect_Timing_Gauntlet/08.png"
+  },
+  {
+   "index": 9,
+   "phase": "inactive",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 40,
+     "y": 128,
+     "w": 54,
+     "h": 18
+    },
+    {
+     "kind": "crumb",
+     "x": 212,
+     "y": 140,
+     "w": 62,
+     "h": 18
+    },
+    {
+     "kind": "danger",
+     "x": 162,
+     "y": 24,
+     "w": 14,
+     "h": 122
+    }
+   ],
+   "png": "Animation_Frames/41_Perfect_Timing_Gauntlet/09.png"
+  },
+  {
+   "index": 10,
+   "phase": "inactive",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 44,
+     "y": 128,
+     "w": 54,
+     "h": 18
+    },
+    {
+     "kind": "crumb",
+     "x": 212,
+     "y": 140,
+     "w": 62,
+     "h": 18
+    },
+    {
+     "kind": "danger",
+     "x": 162,
+     "y": 24,
+     "w": 14,
+     "h": 122
+    }
+   ],
+   "png": "Animation_Frames/41_Perfect_Timing_Gauntlet/10.png"
+  },
+  {
+   "index": 11,
+   "phase": "reset",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 56,
+     "y": 128,
+     "w": 54,
+     "h": 18
+    },
+    {
+     "kind": "crumb",
+     "x": 212,
+     "y": 140,
+     "w": 62,
+     "h": 18
+    },
+    {
+     "kind": "danger",
+     "x": 162,
+     "y": 24,
+     "w": 14,
+     "h": 122
+    }
+   ],
+   "png": "Animation_Frames/41_Perfect_Timing_Gauntlet/11.png"
+  }
+ ]
+}

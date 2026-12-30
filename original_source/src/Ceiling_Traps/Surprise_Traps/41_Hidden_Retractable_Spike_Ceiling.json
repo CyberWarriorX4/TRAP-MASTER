@@ -1,0 +1,206 @@
+{
+ "id": 41,
+ "name": "Hidden Retractable Spike Ceiling",
+ "image": "Surprise_Traps/41_Hidden_Retractable_Spike_Ceiling.png",
+ "sheet": "Animation_Frames/41_Hidden_Retractable_Spike_Ceiling/41_Hidden_Retractable_Spike_Ceiling_sheet.png",
+ "previewFrame": 2,
+ "frameSize": [
+  128,
+  128
+ ],
+ "pivot": [
+  64,
+  0
+ ],
+ "frames": [
+  {
+   "index": 0,
+   "phase": "idle",
+   "ms": 100,
+   "colliders": []
+  },
+  {
+   "index": 1,
+   "phase": "activation",
+   "ms": 100,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "polygon",
+     "points": [
+      [
+       18,
+       36
+      ],
+      [
+       46,
+       36
+      ],
+      [
+       32,
+       60
+      ]
+     ]
+    },
+    {
+     "kind": "damage",
+     "shape": "polygon",
+     "points": [
+      [
+       50,
+       36
+      ],
+      [
+       78,
+       36
+      ],
+      [
+       64,
+       60
+      ]
+     ]
+    },
+    {
+     "kind": "damage",
+     "shape": "polygon",
+     "points": [
+      [
+       82,
+       36
+      ],
+      [
+       110,
+       36
+      ],
+      [
+       96,
+       60
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "phase": "attack",
+   "ms": 100,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "polygon",
+     "points": [
+      [
+       18,
+       36
+      ],
+      [
+       46,
+       36
+      ],
+      [
+       32,
+       98
+      ]
+     ]
+    },
+    {
+     "kind": "damage",
+     "shape": "polygon",
+     "points": [
+      [
+       50,
+       36
+      ],
+      [
+       78,
+       36
+      ],
+      [
+       64,
+       98
+      ]
+     ]
+    },
+    {
+     "kind": "damage",
+     "shape": "polygon",
+     "points": [
+      [
+       82,
+       36
+      ],
+      [
+       110,
+       36
+      ],
+      [
+       96,
+       98
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "phase": "deactivation",
+   "ms": 100,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "polygon",
+     "points": [
+      [
+       18,
+       36
+      ],
+      [
+       46,
+       36
+      ],
+      [
+       32,
+       52
+      ]
+     ]
+    },
+    {
+     "kind": "damage",
+     "shape": "polygon",
+     "points": [
+      [
+       50,
+       36
+      ],
+      [
+       78,
+       36
+      ],
+      [
+       64,
+       52
+      ]
+     ]
+    },
+    {
+     "kind": "damage",
+     "shape": "polygon",
+     "points": [
+      [
+       82,
+       36
+      ],
+      [
+       110,
+       36
+      ],
+      [
+       96,
+       52
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

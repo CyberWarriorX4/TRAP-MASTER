@@ -1,0 +1,266 @@
+{
+ "id": 6,
+ "gameID": 156,
+ "name": "Cracked Floor Trap",
+ "tier": "Very Hard",
+ "category": "01_Floor",
+ "solution": "Avoid landing twice on cracked stone.",
+ "activation": "second landing",
+ "settings": {
+  "reset": "hold",
+  "speed": 1,
+  "delayMs": 60
+ },
+ "frameSize": [
+  320,
+  192
+ ],
+ "pivot": [
+  160,
+  144
+ ],
+ "previewFrame": 5,
+ "image": "Individual_PNG/006_Cracked_Floor_Trap.png",
+ "sheet": "Spritesheets/006_Cracked_Floor_Trap.png",
+ "frames": [
+  {
+   "index": 0,
+   "phase": "idle",
+   "ms": 130,
+   "png": "Animation_Frames/006_Cracked_Floor_Trap/00.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 20,
+     "y": 144,
+     "w": 88,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 116,
+     "y": 144,
+     "w": 88,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 212,
+     "y": 144,
+     "w": 88,
+     "h": 18
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "phase": "warning",
+   "ms": 130,
+   "png": "Animation_Frames/006_Cracked_Floor_Trap/01.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 20,
+     "y": 144,
+     "w": 88,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 116,
+     "y": 144,
+     "w": 88,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 212,
+     "y": 144,
+     "w": 88,
+     "h": 18
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "phase": "activation",
+   "ms": 130,
+   "png": "Animation_Frames/006_Cracked_Floor_Trap/02.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 20,
+     "y": 144,
+     "w": 88,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 116,
+     "y": 144,
+     "w": 88,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 212,
+     "y": 144,
+     "w": 88,
+     "h": 18
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "phase": "movement",
+   "ms": 130,
+   "png": "Animation_Frames/006_Cracked_Floor_Trap/03.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 20,
+     "y": 144,
+     "w": 88,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 116,
+     "y": 144,
+     "w": 88,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 212,
+     "y": 144,
+     "w": 88,
+     "h": 18
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "phase": "active",
+   "ms": 130,
+   "png": "Animation_Frames/006_Cracked_Floor_Trap/04.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 20,
+     "y": 144,
+     "w": 88,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 116,
+     "y": 144,
+     "w": 88,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 212,
+     "y": 144,
+     "w": 88,
+     "h": 18
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "phase": "attack",
+   "ms": 130,
+   "png": "Animation_Frames/006_Cracked_Floor_Trap/05.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 20,
+     "y": 144,
+     "w": 88,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 116,
+     "y": 144,
+     "w": 88,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 212,
+     "y": 144,
+     "w": 88,
+     "h": 18
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "phase": "attack",
+   "ms": 130,
+   "png": "Animation_Frames/006_Cracked_Floor_Trap/06.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 116,
+     "y": 144,
+     "w": 88,
+     "h": 18
+    },
+    {
+     "kind": "solid",
+     "x": 212,
+     "y": 144,
+     "w": 88,
+     "h": 18
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "phase": "active",
+   "ms": 130,
+   "png": "Animation_Frames/006_Cracked_Floor_Trap/07.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 212,
+     "y": 144,
+     "w": 88,
+     "h": 18
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "phase": "movement",
+   "ms": 130,
+   "png": "Animation_Frames/006_Cracked_Floor_Trap/08.png",
+   "colliders": []
+  },
+  {
+   "index": 9,
+   "phase": "deactivation",
+   "ms": 130,
+   "png": "Animation_Frames/006_Cracked_Floor_Trap/09.png",
+   "colliders": []
+  },
+  {
+   "index": 10,
+   "phase": "inactive",
+   "ms": 130,
+   "png": "Animation_Frames/006_Cracked_Floor_Trap/10.png",
+   "colliders": []
+  },
+  {
+   "index": 11,
+   "phase": "reset",
+   "ms": 130,
+   "png": "Animation_Frames/006_Cracked_Floor_Trap/11.png",
+   "colliders": []
+  }
+ ]
+}

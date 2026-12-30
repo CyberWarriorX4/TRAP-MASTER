@@ -1,0 +1,203 @@
+{
+ "id": 35,
+ "name": "Falling Metal Plates",
+ "image": "Environmental_Traps/35_Falling_Metal_Plates.png",
+ "sheet": "Animation_Frames/35_Falling_Metal_Plates/35_Falling_Metal_Plates_sheet.png",
+ "previewFrame": 4,
+ "frameSize": [
+  128,
+  128
+ ],
+ "pivot": [
+  64,
+  0
+ ],
+ "frames": [
+  {
+   "index": 0,
+   "phase": "idle",
+   "ms": 100,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "rect",
+     "x": 19,
+     "y": 23,
+     "w": 90,
+     "h": 14
+    },
+    {
+     "kind": "damage",
+     "shape": "rect",
+     "x": 28,
+     "y": 43,
+     "w": 72,
+     "h": 14
+    },
+    {
+     "kind": "damage",
+     "shape": "rect",
+     "x": 36,
+     "y": 63,
+     "w": 56,
+     "h": 14
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "phase": "activation",
+   "ms": 100,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "rect",
+     "x": 19,
+     "y": 26,
+     "w": 90,
+     "h": 14
+    },
+    {
+     "kind": "damage",
+     "shape": "rect",
+     "x": 28,
+     "y": 46,
+     "w": 72,
+     "h": 14
+    },
+    {
+     "kind": "damage",
+     "shape": "rect",
+     "x": 36,
+     "y": 66,
+     "w": 56,
+     "h": 14
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "phase": "movement",
+   "ms": 100,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "rect",
+     "x": 19,
+     "y": 35,
+     "w": 90,
+     "h": 14
+    },
+    {
+     "kind": "damage",
+     "shape": "rect",
+     "x": 28,
+     "y": 57,
+     "w": 72,
+     "h": 14
+    },
+    {
+     "kind": "damage",
+     "shape": "rect",
+     "x": 36,
+     "y": 78,
+     "w": 56,
+     "h": 14
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "phase": "attack",
+   "ms": 100,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "rect",
+     "x": 19,
+     "y": 46,
+     "w": 90,
+     "h": 14
+    },
+    {
+     "kind": "damage",
+     "shape": "rect",
+     "x": 28,
+     "y": 69,
+     "w": 72,
+     "h": 14
+    },
+    {
+     "kind": "damage",
+     "shape": "rect",
+     "x": 36,
+     "y": 92,
+     "w": 56,
+     "h": 14
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "phase": "retraction",
+   "ms": 100,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "rect",
+     "x": 19,
+     "y": 55,
+     "w": 90,
+     "h": 14
+    },
+    {
+     "kind": "damage",
+     "shape": "rect",
+     "x": 28,
+     "y": 79,
+     "w": 72,
+     "h": 14
+    },
+    {
+     "kind": "damage",
+     "shape": "rect",
+     "x": 36,
+     "y": 103,
+     "w": 56,
+     "h": 14
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "phase": "deactivation",
+   "ms": 100,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "rect",
+     "x": 19,
+     "y": 37,
+     "w": 90,
+     "h": 14
+    },
+    {
+     "kind": "damage",
+     "shape": "rect",
+     "x": 28,
+     "y": 59,
+     "w": 72,
+     "h": 14
+    },
+    {
+     "kind": "damage",
+     "shape": "rect",
+     "x": 36,
+     "y": 81,
+     "w": 56,
+     "h": 14
+    }
+   ]
+  }
+ ]
+}

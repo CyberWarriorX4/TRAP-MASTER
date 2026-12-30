@@ -1,0 +1,392 @@
+{
+ "id": 10,
+ "name": "Collapsing Bridge Sequence",
+ "category": "Precision_Platforms",
+ "tier": "Very Hard",
+ "solution": "Run as the links drop behind you.",
+ "image": "Individual_PNG/10_Collapsing_Bridge_Sequence.png",
+ "sheet": "Spritesheets/10_Collapsing_Bridge_Sequence.png",
+ "frameSize": [
+  320,
+  192
+ ],
+ "previewFrame": 4,
+ "pivot": [
+  160,
+  144
+ ],
+ "activation": "first landing",
+ "settings": {
+  "speed": 1,
+  "delayMs": 260,
+  "reset": "respawn"
+ },
+ "frames": [
+  {
+   "index": 0,
+   "phase": "idle",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "link",
+     "x": 6,
+     "y": 136,
+     "w": 48,
+     "h": 18
+    },
+    {
+     "kind": "link",
+     "x": 58,
+     "y": 136,
+     "w": 48,
+     "h": 18
+    },
+    {
+     "kind": "link",
+     "x": 110,
+     "y": 136,
+     "w": 48,
+     "h": 18
+    },
+    {
+     "kind": "link",
+     "x": 162,
+     "y": 136,
+     "w": 48,
+     "h": 18
+    },
+    {
+     "kind": "link",
+     "x": 214,
+     "y": 136,
+     "w": 48,
+     "h": 18
+    },
+    {
+     "kind": "link",
+     "x": 266,
+     "y": 136,
+     "w": 48,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/10_Collapsing_Bridge_Sequence/00.png"
+  },
+  {
+   "index": 1,
+   "phase": "activation",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "link",
+     "x": 6,
+     "y": 136,
+     "w": 48,
+     "h": 18
+    },
+    {
+     "kind": "link",
+     "x": 58,
+     "y": 136,
+     "w": 48,
+     "h": 18
+    },
+    {
+     "kind": "link",
+     "x": 110,
+     "y": 136,
+     "w": 48,
+     "h": 18
+    },
+    {
+     "kind": "link",
+     "x": 162,
+     "y": 136,
+     "w": 48,
+     "h": 18
+    },
+    {
+     "kind": "link",
+     "x": 214,
+     "y": 136,
+     "w": 48,
+     "h": 18
+    },
+    {
+     "kind": "link",
+     "x": 266,
+     "y": 136,
+     "w": 48,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/10_Collapsing_Bridge_Sequence/01.png"
+  },
+  {
+   "index": 2,
+   "phase": "movement",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "link",
+     "x": 6,
+     "y": 136,
+     "w": 48,
+     "h": 18
+    },
+    {
+     "kind": "link",
+     "x": 58,
+     "y": 136,
+     "w": 48,
+     "h": 18
+    },
+    {
+     "kind": "link",
+     "x": 110,
+     "y": 136,
+     "w": 48,
+     "h": 18
+    },
+    {
+     "kind": "link",
+     "x": 162,
+     "y": 136,
+     "w": 48,
+     "h": 18
+    },
+    {
+     "kind": "link",
+     "x": 214,
+     "y": 136,
+     "w": 48,
+     "h": 18
+    },
+    {
+     "kind": "link",
+     "x": 266,
+     "y": 136,
+     "w": 48,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/10_Collapsing_Bridge_Sequence/02.png"
+  },
+  {
+   "index": 3,
+   "phase": "movement",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "link",
+     "x": 6,
+     "y": 136,
+     "w": 48,
+     "h": 18
+    },
+    {
+     "kind": "link",
+     "x": 58,
+     "y": 136,
+     "w": 48,
+     "h": 18
+    },
+    {
+     "kind": "link",
+     "x": 110,
+     "y": 136,
+     "w": 48,
+     "h": 18
+    },
+    {
+     "kind": "link",
+     "x": 162,
+     "y": 136,
+     "w": 48,
+     "h": 18
+    },
+    {
+     "kind": "link",
+     "x": 214,
+     "y": 136,
+     "w": 48,
+     "h": 18
+    },
+    {
+     "kind": "link",
+     "x": 266,
+     "y": 136,
+     "w": 48,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/10_Collapsing_Bridge_Sequence/03.png"
+  },
+  {
+   "index": 4,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "link",
+     "x": 58,
+     "y": 136,
+     "w": 48,
+     "h": 18
+    },
+    {
+     "kind": "link",
+     "x": 110,
+     "y": 136,
+     "w": 48,
+     "h": 18
+    },
+    {
+     "kind": "link",
+     "x": 162,
+     "y": 136,
+     "w": 48,
+     "h": 18
+    },
+    {
+     "kind": "link",
+     "x": 214,
+     "y": 136,
+     "w": 48,
+     "h": 18
+    },
+    {
+     "kind": "link",
+     "x": 266,
+     "y": 136,
+     "w": 48,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/10_Collapsing_Bridge_Sequence/04.png"
+  },
+  {
+   "index": 5,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "link",
+     "x": 110,
+     "y": 136,
+     "w": 48,
+     "h": 18
+    },
+    {
+     "kind": "link",
+     "x": 162,
+     "y": 136,
+     "w": 48,
+     "h": 18
+    },
+    {
+     "kind": "link",
+     "x": 214,
+     "y": 136,
+     "w": 48,
+     "h": 18
+    },
+    {
+     "kind": "link",
+     "x": 266,
+     "y": 136,
+     "w": 48,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/10_Collapsing_Bridge_Sequence/05.png"
+  },
+  {
+   "index": 6,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "link",
+     "x": 162,
+     "y": 136,
+     "w": 48,
+     "h": 18
+    },
+    {
+     "kind": "link",
+     "x": 214,
+     "y": 136,
+     "w": 48,
+     "h": 18
+    },
+    {
+     "kind": "link",
+     "x": 266,
+     "y": 136,
+     "w": 48,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/10_Collapsing_Bridge_Sequence/06.png"
+  },
+  {
+   "index": 7,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "link",
+     "x": 214,
+     "y": 136,
+     "w": 48,
+     "h": 18
+    },
+    {
+     "kind": "link",
+     "x": 266,
+     "y": 136,
+     "w": 48,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/10_Collapsing_Bridge_Sequence/07.png"
+  },
+  {
+   "index": 8,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "link",
+     "x": 266,
+     "y": 136,
+     "w": 48,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/10_Collapsing_Bridge_Sequence/08.png"
+  },
+  {
+   "index": 9,
+   "phase": "inactive",
+   "ms": 120,
+   "colliders": [],
+   "png": "Animation_Frames/10_Collapsing_Bridge_Sequence/09.png"
+  },
+  {
+   "index": 10,
+   "phase": "inactive",
+   "ms": 120,
+   "colliders": [],
+   "png": "Animation_Frames/10_Collapsing_Bridge_Sequence/10.png"
+  },
+  {
+   "index": 11,
+   "phase": "reset",
+   "ms": 120,
+   "colliders": [],
+   "png": "Animation_Frames/10_Collapsing_Bridge_Sequence/11.png"
+  }
+ ]
+}

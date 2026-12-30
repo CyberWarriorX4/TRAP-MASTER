@@ -1,0 +1,107 @@
+{
+ "id": 33,
+ "name": "Falling Stone Columns",
+ "image": "Environmental_Traps/33_Falling_Stone_Columns.png",
+ "sheet": "Animation_Frames/33_Falling_Stone_Columns/33_Falling_Stone_Columns_sheet.png",
+ "previewFrame": 4,
+ "frameSize": [
+  128,
+  128
+ ],
+ "pivot": [
+  64,
+  0
+ ],
+ "frames": [
+  {
+   "index": 0,
+   "phase": "idle",
+   "ms": 100,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "rect",
+     "x": 39,
+     "y": 22,
+     "w": 50,
+     "h": 60
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "phase": "activation",
+   "ms": 100,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "rect",
+     "x": 39,
+     "y": 25,
+     "w": 50,
+     "h": 60
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "phase": "movement",
+   "ms": 100,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "rect",
+     "x": 39,
+     "y": 37,
+     "w": 50,
+     "h": 60
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "phase": "attack",
+   "ms": 100,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "rect",
+     "x": 39,
+     "y": 51,
+     "w": 50,
+     "h": 60
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "phase": "retraction",
+   "ms": 100,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "rect",
+     "x": 39,
+     "y": 62,
+     "w": 50,
+     "h": 60
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "phase": "deactivation",
+   "ms": 100,
+   "colliders": [
+    {
+     "kind": "damage",
+     "shape": "rect",
+     "x": 39,
+     "y": 40,
+     "w": 50,
+     "h": 60
+    }
+   ]
+  }
+ ]
+}

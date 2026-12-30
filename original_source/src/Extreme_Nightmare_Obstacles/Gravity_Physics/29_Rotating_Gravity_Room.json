@@ -1,0 +1,374 @@
+{
+ "id": 29,
+ "name": "Rotating Gravity Room",
+ "category": "Gravity_Physics",
+ "tier": "Nightmare",
+ "solution": "Follow the rotating pull across the centre.",
+ "image": "Individual_PNG/29_Rotating_Gravity_Room.png",
+ "sheet": "Spritesheets/29_Rotating_Gravity_Room.png",
+ "frameSize": [
+  320,
+  192
+ ],
+ "previewFrame": 4,
+ "pivot": [
+  160,
+  144
+ ],
+ "activation": "approach within 232 px of centre",
+ "settings": {
+  "speed": 1,
+  "delayMs": 90,
+  "reset": "cycle"
+ },
+ "frames": [
+  {
+   "index": 0,
+   "phase": "idle",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "spin",
+     "x": 8,
+     "y": 0,
+     "w": 304,
+     "h": 144
+    },
+    {
+     "kind": "danger",
+     "x": 209,
+     "y": 120,
+     "w": 34,
+     "h": 24
+    }
+   ],
+   "png": "Animation_Frames/29_Rotating_Gravity_Room/00.png"
+  },
+  {
+   "index": 1,
+   "phase": "activation",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "spin",
+     "x": 8,
+     "y": 0,
+     "w": 304,
+     "h": 144
+    },
+    {
+     "kind": "danger",
+     "x": 209,
+     "y": 120,
+     "w": 34,
+     "h": 24
+    }
+   ],
+   "png": "Animation_Frames/29_Rotating_Gravity_Room/01.png"
+  },
+  {
+   "index": 2,
+   "phase": "movement",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "spin",
+     "x": 8,
+     "y": 0,
+     "w": 304,
+     "h": 144
+    },
+    {
+     "kind": "danger",
+     "x": 209,
+     "y": 120,
+     "w": 34,
+     "h": 24
+    }
+   ],
+   "png": "Animation_Frames/29_Rotating_Gravity_Room/02.png"
+  },
+  {
+   "index": 3,
+   "phase": "movement",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "spin",
+     "x": 8,
+     "y": 0,
+     "w": 304,
+     "h": 144
+    },
+    {
+     "kind": "danger",
+     "x": 209,
+     "y": 120,
+     "w": 34,
+     "h": 24
+    }
+   ],
+   "png": "Animation_Frames/29_Rotating_Gravity_Room/03.png"
+  },
+  {
+   "index": 4,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "spin",
+     "x": 8,
+     "y": 0,
+     "w": 304,
+     "h": 144
+    },
+    {
+     "kind": "danger",
+     "x": 209,
+     "y": 120,
+     "w": 34,
+     "h": 24
+    }
+   ],
+   "png": "Animation_Frames/29_Rotating_Gravity_Room/04.png"
+  },
+  {
+   "index": 5,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "spin",
+     "x": 8,
+     "y": 0,
+     "w": 304,
+     "h": 144
+    },
+    {
+     "kind": "danger",
+     "x": 209,
+     "y": 120,
+     "w": 34,
+     "h": 24
+    }
+   ],
+   "png": "Animation_Frames/29_Rotating_Gravity_Room/05.png"
+  },
+  {
+   "index": 6,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "spin",
+     "x": 8,
+     "y": 0,
+     "w": 304,
+     "h": 144
+    },
+    {
+     "kind": "danger",
+     "x": 209,
+     "y": 120,
+     "w": 34,
+     "h": 24
+    }
+   ],
+   "png": "Animation_Frames/29_Rotating_Gravity_Room/06.png"
+  },
+  {
+   "index": 7,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "spin",
+     "x": 8,
+     "y": 0,
+     "w": 304,
+     "h": 144
+    },
+    {
+     "kind": "danger",
+     "x": 209,
+     "y": 120,
+     "w": 34,
+     "h": 24
+    }
+   ],
+   "png": "Animation_Frames/29_Rotating_Gravity_Room/07.png"
+  },
+  {
+   "index": 8,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "spin",
+     "x": 8,
+     "y": 0,
+     "w": 304,
+     "h": 144
+    },
+    {
+     "kind": "danger",
+     "x": 209,
+     "y": 120,
+     "w": 34,
+     "h": 24
+    }
+   ],
+   "png": "Animation_Frames/29_Rotating_Gravity_Room/08.png"
+  },
+  {
+   "index": 9,
+   "phase": "inactive",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "spin",
+     "x": 8,
+     "y": 0,
+     "w": 304,
+     "h": 144
+    },
+    {
+     "kind": "danger",
+     "x": 209,
+     "y": 120,
+     "w": 34,
+     "h": 24
+    }
+   ],
+   "png": "Animation_Frames/29_Rotating_Gravity_Room/09.png"
+  },
+  {
+   "index": 10,
+   "phase": "inactive",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "spin",
+     "x": 8,
+     "y": 0,
+     "w": 304,
+     "h": 144
+    },
+    {
+     "kind": "danger",
+     "x": 209,
+     "y": 120,
+     "w": 34,
+     "h": 24
+    }
+   ],
+   "png": "Animation_Frames/29_Rotating_Gravity_Room/10.png"
+  },
+  {
+   "index": 11,
+   "phase": "reset",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "spin",
+     "x": 8,
+     "y": 0,
+     "w": 304,
+     "h": 144
+    },
+    {
+     "kind": "danger",
+     "x": 209,
+     "y": 120,
+     "w": 34,
+     "h": 24
+    }
+   ],
+   "png": "Animation_Frames/29_Rotating_Gravity_Room/11.png"
+  }
+ ]
+}

@@ -1,0 +1,206 @@
+{
+ "id": 1,
+ "name": "Needle Platform",
+ "category": "Precision_Platforms",
+ "tier": "Very Hard",
+ "solution": "Land on the centre pin.",
+ "image": "Individual_PNG/01_Needle_Platform.png",
+ "sheet": "Spritesheets/01_Needle_Platform.png",
+ "frameSize": [
+  320,
+  192
+ ],
+ "previewFrame": 4,
+ "pivot": [
+  160,
+  144
+ ],
+ "activation": "approach within 232 px of centre",
+ "settings": {
+  "speed": 1,
+  "delayMs": 90,
+  "reset": "cycle"
+ },
+ "frames": [
+  {
+   "index": 0,
+   "phase": "idle",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 150,
+     "y": 126,
+     "w": 20,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/01_Needle_Platform/00.png"
+  },
+  {
+   "index": 1,
+   "phase": "activation",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 150,
+     "y": 126,
+     "w": 20,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/01_Needle_Platform/01.png"
+  },
+  {
+   "index": 2,
+   "phase": "movement",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 150,
+     "y": 126,
+     "w": 20,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/01_Needle_Platform/02.png"
+  },
+  {
+   "index": 3,
+   "phase": "movement",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 150,
+     "y": 126,
+     "w": 20,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/01_Needle_Platform/03.png"
+  },
+  {
+   "index": 4,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 150,
+     "y": 126,
+     "w": 20,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/01_Needle_Platform/04.png"
+  },
+  {
+   "index": 5,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 150,
+     "y": 126,
+     "w": 20,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/01_Needle_Platform/05.png"
+  },
+  {
+   "index": 6,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 150,
+     "y": 126,
+     "w": 20,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/01_Needle_Platform/06.png"
+  },
+  {
+   "index": 7,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 150,
+     "y": 126,
+     "w": 20,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/01_Needle_Platform/07.png"
+  },
+  {
+   "index": 8,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 150,
+     "y": 126,
+     "w": 20,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/01_Needle_Platform/08.png"
+  },
+  {
+   "index": 9,
+   "phase": "inactive",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 150,
+     "y": 126,
+     "w": 20,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/01_Needle_Platform/09.png"
+  },
+  {
+   "index": 10,
+   "phase": "inactive",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 150,
+     "y": 126,
+     "w": 20,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/01_Needle_Platform/10.png"
+  },
+  {
+   "index": 11,
+   "phase": "reset",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 150,
+     "y": 126,
+     "w": 20,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/01_Needle_Platform/11.png"
+  }
+ ]
+}

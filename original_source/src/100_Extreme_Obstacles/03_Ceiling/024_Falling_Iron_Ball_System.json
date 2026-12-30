@@ -1,0 +1,396 @@
+{
+ "id": 24,
+ "gameID": 174,
+ "name": "Falling Iron Ball System",
+ "tier": "Extreme",
+ "category": "03_Ceiling",
+ "solution": "Follow the first impact.",
+ "activation": "approach",
+ "settings": {
+  "reset": "cycle",
+  "speed": 1,
+  "delayMs": 120
+ },
+ "frameSize": [
+  320,
+  192
+ ],
+ "pivot": [
+  160,
+  144
+ ],
+ "previewFrame": 5,
+ "image": "Individual_PNG/024_Falling_Iron_Ball_System.png",
+ "sheet": "Spritesheets/024_Falling_Iron_Ball_System.png",
+ "frames": [
+  {
+   "index": 0,
+   "phase": "idle",
+   "ms": 124,
+   "png": "Animation_Frames/024_Falling_Iron_Ball_System/00.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 150,
+     "y": 108,
+     "w": 20,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 254,
+     "y": 48,
+     "w": 20,
+     "h": 24
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "phase": "warning",
+   "ms": 124,
+   "png": "Animation_Frames/024_Falling_Iron_Ball_System/01.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 150,
+     "y": 108,
+     "w": 20,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 254,
+     "y": 76,
+     "w": 20,
+     "h": 24
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "phase": "activation",
+   "ms": 124,
+   "png": "Animation_Frames/024_Falling_Iron_Ball_System/02.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 150,
+     "y": 108,
+     "w": 20,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 254,
+     "y": 108,
+     "w": 20,
+     "h": 24
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "phase": "movement",
+   "ms": 124,
+   "png": "Animation_Frames/024_Falling_Iron_Ball_System/03.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 46,
+     "y": 12,
+     "w": 20,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 254,
+     "y": 108,
+     "w": 20,
+     "h": 24
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "phase": "active",
+   "ms": 124,
+   "png": "Animation_Frames/024_Falling_Iron_Ball_System/04.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 46,
+     "y": 16,
+     "w": 20,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 254,
+     "y": 108,
+     "w": 20,
+     "h": 24
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "phase": "attack",
+   "ms": 124,
+   "png": "Animation_Frames/024_Falling_Iron_Ball_System/05.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 46,
+     "y": 28,
+     "w": 20,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 254,
+     "y": 108,
+     "w": 20,
+     "h": 24
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "phase": "attack",
+   "ms": 124,
+   "png": "Animation_Frames/024_Falling_Iron_Ball_System/06.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 46,
+     "y": 48,
+     "w": 20,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 150,
+     "y": 12,
+     "w": 20,
+     "h": 24
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "phase": "active",
+   "ms": 124,
+   "png": "Animation_Frames/024_Falling_Iron_Ball_System/07.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 46,
+     "y": 76,
+     "w": 20,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 150,
+     "y": 16,
+     "w": 20,
+     "h": 24
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "phase": "movement",
+   "ms": 124,
+   "png": "Animation_Frames/024_Falling_Iron_Ball_System/08.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 46,
+     "y": 108,
+     "w": 20,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 150,
+     "y": 28,
+     "w": 20,
+     "h": 24
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "phase": "deactivation",
+   "ms": 124,
+   "png": "Animation_Frames/024_Falling_Iron_Ball_System/09.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 46,
+     "y": 108,
+     "w": 20,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 150,
+     "y": 48,
+     "w": 20,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 254,
+     "y": 12,
+     "w": 20,
+     "h": 24
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "phase": "inactive",
+   "ms": 124,
+   "png": "Animation_Frames/024_Falling_Iron_Ball_System/10.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 46,
+     "y": 108,
+     "w": 20,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 150,
+     "y": 76,
+     "w": 20,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 254,
+     "y": 16,
+     "w": 20,
+     "h": 24
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "phase": "reset",
+   "ms": 124,
+   "png": "Animation_Frames/024_Falling_Iron_Ball_System/11.png",
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 46,
+     "y": 108,
+     "w": 20,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 150,
+     "y": 108,
+     "w": 20,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 254,
+     "y": 28,
+     "w": 20,
+     "h": 24
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,374 @@
+{
+ "id": 28,
+ "name": "Bouncing Floor Maze",
+ "category": "Gravity_Physics",
+ "tier": "Nightmare",
+ "solution": "Use alternating spring strengths.",
+ "image": "Individual_PNG/28_Bouncing_Floor_Maze.png",
+ "sheet": "Spritesheets/28_Bouncing_Floor_Maze.png",
+ "frameSize": [
+  320,
+  192
+ ],
+ "previewFrame": 4,
+ "pivot": [
+  160,
+  144
+ ],
+ "activation": "approach within 232 px of centre",
+ "settings": {
+  "speed": 1,
+  "delayMs": 195,
+  "reset": "cycle"
+ },
+ "frames": [
+  {
+   "index": 0,
+   "phase": "idle",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "spring",
+     "x": 14,
+     "y": 128,
+     "w": 70,
+     "h": 18
+    },
+    {
+     "kind": "strong",
+     "x": 124,
+     "y": 136,
+     "w": 70,
+     "h": 18
+    },
+    {
+     "kind": "spring",
+     "x": 236,
+     "y": 138,
+     "w": 70,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/28_Bouncing_Floor_Maze/00.png"
+  },
+  {
+   "index": 1,
+   "phase": "activation",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "spring",
+     "x": 14,
+     "y": 134,
+     "w": 70,
+     "h": 18
+    },
+    {
+     "kind": "strong",
+     "x": 124,
+     "y": 138,
+     "w": 70,
+     "h": 18
+    },
+    {
+     "kind": "spring",
+     "x": 236,
+     "y": 134,
+     "w": 70,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/28_Bouncing_Floor_Maze/01.png"
+  },
+  {
+   "index": 2,
+   "phase": "movement",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "spring",
+     "x": 14,
+     "y": 136,
+     "w": 70,
+     "h": 18
+    },
+    {
+     "kind": "strong",
+     "x": 124,
+     "y": 136,
+     "w": 70,
+     "h": 18
+    },
+    {
+     "kind": "spring",
+     "x": 236,
+     "y": 128,
+     "w": 70,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/28_Bouncing_Floor_Maze/02.png"
+  },
+  {
+   "index": 3,
+   "phase": "movement",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "spring",
+     "x": 14,
+     "y": 138,
+     "w": 70,
+     "h": 18
+    },
+    {
+     "kind": "strong",
+     "x": 124,
+     "y": 134,
+     "w": 70,
+     "h": 18
+    },
+    {
+     "kind": "spring",
+     "x": 236,
+     "y": 124,
+     "w": 70,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/28_Bouncing_Floor_Maze/03.png"
+  },
+  {
+   "index": 4,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "spring",
+     "x": 14,
+     "y": 136,
+     "w": 70,
+     "h": 18
+    },
+    {
+     "kind": "strong",
+     "x": 124,
+     "y": 128,
+     "w": 70,
+     "h": 18
+    },
+    {
+     "kind": "spring",
+     "x": 236,
+     "y": 120,
+     "w": 70,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/28_Bouncing_Floor_Maze/04.png"
+  },
+  {
+   "index": 5,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "spring",
+     "x": 14,
+     "y": 134,
+     "w": 70,
+     "h": 18
+    },
+    {
+     "kind": "strong",
+     "x": 124,
+     "y": 124,
+     "w": 70,
+     "h": 18
+    },
+    {
+     "kind": "spring",
+     "x": 236,
+     "y": 118,
+     "w": 70,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/28_Bouncing_Floor_Maze/05.png"
+  },
+  {
+   "index": 6,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "spring",
+     "x": 14,
+     "y": 128,
+     "w": 70,
+     "h": 18
+    },
+    {
+     "kind": "strong",
+     "x": 124,
+     "y": 120,
+     "w": 70,
+     "h": 18
+    },
+    {
+     "kind": "spring",
+     "x": 236,
+     "y": 118,
+     "w": 70,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/28_Bouncing_Floor_Maze/06.png"
+  },
+  {
+   "index": 7,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "spring",
+     "x": 14,
+     "y": 124,
+     "w": 70,
+     "h": 18
+    },
+    {
+     "kind": "strong",
+     "x": 124,
+     "y": 118,
+     "w": 70,
+     "h": 18
+    },
+    {
+     "kind": "spring",
+     "x": 236,
+     "y": 122,
+     "w": 70,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/28_Bouncing_Floor_Maze/07.png"
+  },
+  {
+   "index": 8,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "spring",
+     "x": 14,
+     "y": 120,
+     "w": 70,
+     "h": 18
+    },
+    {
+     "kind": "strong",
+     "x": 124,
+     "y": 120,
+     "w": 70,
+     "h": 18
+    },
+    {
+     "kind": "spring",
+     "x": 236,
+     "y": 128,
+     "w": 70,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/28_Bouncing_Floor_Maze/08.png"
+  },
+  {
+   "index": 9,
+   "phase": "inactive",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "spring",
+     "x": 14,
+     "y": 118,
+     "w": 70,
+     "h": 18
+    },
+    {
+     "kind": "strong",
+     "x": 124,
+     "y": 122,
+     "w": 70,
+     "h": 18
+    },
+    {
+     "kind": "spring",
+     "x": 236,
+     "y": 132,
+     "w": 70,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/28_Bouncing_Floor_Maze/09.png"
+  },
+  {
+   "index": 10,
+   "phase": "inactive",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "spring",
+     "x": 14,
+     "y": 120,
+     "w": 70,
+     "h": 18
+    },
+    {
+     "kind": "strong",
+     "x": 124,
+     "y": 128,
+     "w": 70,
+     "h": 18
+    },
+    {
+     "kind": "spring",
+     "x": 236,
+     "y": 136,
+     "w": 70,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/28_Bouncing_Floor_Maze/10.png"
+  },
+  {
+   "index": 11,
+   "phase": "reset",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "spring",
+     "x": 14,
+     "y": 124,
+     "w": 70,
+     "h": 18
+    },
+    {
+     "kind": "strong",
+     "x": 124,
+     "y": 132,
+     "w": 70,
+     "h": 18
+    },
+    {
+     "kind": "spring",
+     "x": 236,
+     "y": 138,
+     "w": 70,
+     "h": 18
+    }
+   ],
+   "png": "Animation_Frames/28_Bouncing_Floor_Maze/11.png"
+  }
+ ]
+}

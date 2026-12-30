@@ -1,0 +1,458 @@
+{
+ "id": 43,
+ "name": "Multi-Direction Hazard Room",
+ "category": "Nightmare_Combinations",
+ "tier": "Nearly Impossible",
+ "solution": "Thread the incoming crossfire.",
+ "image": "Individual_PNG/43_Multi_Direction_Hazard_Room.png",
+ "sheet": "Spritesheets/43_Multi_Direction_Hazard_Room.png",
+ "frameSize": [
+  320,
+  192
+ ],
+ "previewFrame": 4,
+ "pivot": [
+  160,
+  144
+ ],
+ "activation": "approach within 232 px of centre",
+ "settings": {
+  "speed": 1,
+  "delayMs": 160,
+  "reset": "cycle"
+ },
+ "frames": [
+  {
+   "index": 0,
+   "phase": "idle",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 54,
+     "y": 86,
+     "w": 32,
+     "h": 32
+    },
+    {
+     "kind": "danger",
+     "x": 144,
+     "y": 100,
+     "w": 32,
+     "h": 32
+    },
+    {
+     "kind": "danger",
+     "x": 234,
+     "y": 90,
+     "w": 32,
+     "h": 32
+    }
+   ],
+   "png": "Animation_Frames/43_Multi_Direction_Hazard_Room/00.png"
+  },
+  {
+   "index": 1,
+   "phase": "activation",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 73,
+     "y": 86,
+     "w": 32,
+     "h": 32
+    },
+    {
+     "kind": "danger",
+     "x": 144,
+     "y": 94,
+     "w": 32,
+     "h": 32
+    },
+    {
+     "kind": "danger",
+     "x": 217,
+     "y": 90,
+     "w": 32,
+     "h": 32
+    }
+   ],
+   "png": "Animation_Frames/43_Multi_Direction_Hazard_Room/01.png"
+  },
+  {
+   "index": 2,
+   "phase": "movement",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 87,
+     "y": 86,
+     "w": 32,
+     "h": 32
+    },
+    {
+     "kind": "danger",
+     "x": 144,
+     "y": 78,
+     "w": 32,
+     "h": 32
+    },
+    {
+     "kind": "danger",
+     "x": 205,
+     "y": 90,
+     "w": 32,
+     "h": 32
+    }
+   ],
+   "png": "Animation_Frames/43_Multi_Direction_Hazard_Room/02.png"
+  },
+  {
+   "index": 3,
+   "phase": "movement",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 92,
+     "y": 86,
+     "w": 32,
+     "h": 32
+    },
+    {
+     "kind": "danger",
+     "x": 144,
+     "y": 56,
+     "w": 32,
+     "h": 32
+    },
+    {
+     "kind": "danger",
+     "x": 200,
+     "y": 90,
+     "w": 32,
+     "h": 32
+    }
+   ],
+   "png": "Animation_Frames/43_Multi_Direction_Hazard_Room/03.png"
+  },
+  {
+   "index": 4,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 87,
+     "y": 86,
+     "w": 32,
+     "h": 32
+    },
+    {
+     "kind": "danger",
+     "x": 144,
+     "y": 34,
+     "w": 32,
+     "h": 32
+    },
+    {
+     "kind": "danger",
+     "x": 205,
+     "y": 90,
+     "w": 32,
+     "h": 32
+    }
+   ],
+   "png": "Animation_Frames/43_Multi_Direction_Hazard_Room/04.png"
+  },
+  {
+   "index": 5,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 73,
+     "y": 86,
+     "w": 32,
+     "h": 32
+    },
+    {
+     "kind": "danger",
+     "x": 144,
+     "y": 18,
+     "w": 32,
+     "h": 32
+    },
+    {
+     "kind": "danger",
+     "x": 217,
+     "y": 90,
+     "w": 32,
+     "h": 32
+    }
+   ],
+   "png": "Animation_Frames/43_Multi_Direction_Hazard_Room/05.png"
+  },
+  {
+   "index": 6,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 54,
+     "y": 86,
+     "w": 32,
+     "h": 32
+    },
+    {
+     "kind": "danger",
+     "x": 144,
+     "y": 12,
+     "w": 32,
+     "h": 32
+    },
+    {
+     "kind": "danger",
+     "x": 234,
+     "y": 90,
+     "w": 32,
+     "h": 32
+    }
+   ],
+   "png": "Animation_Frames/43_Multi_Direction_Hazard_Room/06.png"
+  },
+  {
+   "index": 7,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 35,
+     "y": 86,
+     "w": 32,
+     "h": 32
+    },
+    {
+     "kind": "danger",
+     "x": 144,
+     "y": 18,
+     "w": 32,
+     "h": 32
+    },
+    {
+     "kind": "danger",
+     "x": 251,
+     "y": 90,
+     "w": 32,
+     "h": 32
+    }
+   ],
+   "png": "Animation_Frames/43_Multi_Direction_Hazard_Room/07.png"
+  },
+  {
+   "index": 8,
+   "phase": "active",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 21,
+     "y": 86,
+     "w": 32,
+     "h": 32
+    },
+    {
+     "kind": "danger",
+     "x": 144,
+     "y": 34,
+     "w": 32,
+     "h": 32
+    },
+    {
+     "kind": "danger",
+     "x": 263,
+     "y": 90,
+     "w": 32,
+     "h": 32
+    }
+   ],
+   "png": "Animation_Frames/43_Multi_Direction_Hazard_Room/08.png"
+  },
+  {
+   "index": 9,
+   "phase": "inactive",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 16,
+     "y": 86,
+     "w": 32,
+     "h": 32
+    },
+    {
+     "kind": "danger",
+     "x": 144,
+     "y": 56,
+     "w": 32,
+     "h": 32
+    },
+    {
+     "kind": "danger",
+     "x": 268,
+     "y": 90,
+     "w": 32,
+     "h": 32
+    }
+   ],
+   "png": "Animation_Frames/43_Multi_Direction_Hazard_Room/09.png"
+  },
+  {
+   "index": 10,
+   "phase": "inactive",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 21,
+     "y": 86,
+     "w": 32,
+     "h": 32
+    },
+    {
+     "kind": "danger",
+     "x": 144,
+     "y": 78,
+     "w": 32,
+     "h": 32
+    },
+    {
+     "kind": "danger",
+     "x": 263,
+     "y": 90,
+     "w": 32,
+     "h": 32
+    }
+   ],
+   "png": "Animation_Frames/43_Multi_Direction_Hazard_Room/10.png"
+  },
+  {
+   "index": 11,
+   "phase": "reset",
+   "ms": 120,
+   "colliders": [
+    {
+     "kind": "solid",
+     "x": 0,
+     "y": 144,
+     "w": 320,
+     "h": 24
+    },
+    {
+     "kind": "danger",
+     "x": 35,
+     "y": 86,
+     "w": 32,
+     "h": 32
+    },
+    {
+     "kind": "danger",
+     "x": 144,
+     "y": 94,
+     "w": 32,
+     "h": 32
+    },
+    {
+     "kind": "danger",
+     "x": 251,
+     "y": 90,
+     "w": 32,
+     "h": 32
+    }
+   ],
+   "png": "Animation_Frames/43_Multi_Direction_Hazard_Room/11.png"
+  }
+ ]
+}
